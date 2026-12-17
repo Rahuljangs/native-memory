@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="492" viewBox="0 0 1180 492" role="img" aria-labelledby="title description">
+<title id="title">How Native Memory answers a policy question</title>
+<desc id="description">Mira may normally publish, but a higher priority freeze overrides that rule. A compiler preserves the source records and derives a denial. Tacit-4B saves a 322-token prefix as native key-value state. Reopening it and processing 41 new tokens returns DENY, the same choice as a fresh replay.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#78899d"/></marker>
+  <marker id="teal" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#138478"/></marker>
+  <style>
+  text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+  .label {font-size:17px;font-weight:700;letter-spacing:2.2px;fill:#5146a4}
+  .head {font-size:23px;font-weight:700;fill:#172b49}
+  .body {font-size:19px;fill:#42526b}
+  .icon {stroke-width:2.5;fill:none;stroke-linejoin:round;stroke-linecap:round;stroke:#6253bc}
+  .card {fill:#fff;stroke:#d6dce9;stroke-width:1.5}
+  </style>
+</defs>
+<rect width="1180" height="492" rx="22" fill="#f6f7fc"/>
+<text class="label" x="32" y="41">01   /   PREPARE THE POLICY ONCE</text>
+<path d="M397 35H1148" stroke="#d5dceb" stroke-width="1.5"/>
+<g class="card">
+  <rect x="32" y="63" width="334" height="150" rx="15"/>
+  <rect x="423" y="63" width="334" height="150" rx="15"/>
+  <rect x="814" y="63" width="334" height="150" rx="15"/>
+  <rect x="32" y="310" width="334" height="150" rx="15"/>
+  <rect x="423" y="310" width="334" height="150" rx="15"/>
+</g>
+<rect x="814" y="310" width="334" height="150" rx="15" fill="#133d43"/>
+<g fill="none" stroke="#78899d" stroke-width="2.5" marker-end="url(#arrow)">
+  <path d="M374 138H415"/><path d="M765 138H806"/>
+  <path d="M374 385H415"/><path d="M765 385H806"/>
+</g>
+<g class="icon">
+ <path transform="translate(56 91)" d="M1 0H18L25 7V28H1ZM17 0V8H25M7 14H19M7 20H16"/>
+ <g transform="translate(447 91)"><circle cx="4" cy="4" r="4"/><circle cx="4" cy="24" r="4"/><circle cx="25" cy="14" r="4"/><path d="M8 4Q14 4 14 10V18Q14 24 8 24M14 14H21"/></g>
+ <g transform="translate(839 91)"><ellipse cx="13" cy="5" rx="13" ry="5"/><path d="M0 5V23A13 5 0 0 0 26 23V5M0 14A13 5 0 0 0 26 14"/></g>
+</g>
+<g class="head">
+ <text x="96" y="113">Source records</text><text x="489" y="113">Compile facts</text><text x="879" y="113">Save KV state</text>
+</g>
+<g class="body">
+ <text x="56" y="153">Mira can publish releases.</text><text x="56" y="181">A freeze takes priority.</text>
+ <text x="447" y="153">Derive DENY and retain the</text><text x="447" y="181">records behind the decision.</text>
+ <text x="838" y="153">Run the 322-token prefix</text><text x="838" y="181">once. Store it on disk.</text>
+</g>
+<path d="M981 214V252Q981 264 969 264H602Q590 264 590 276V302" fill="none" stroke="#138478" stroke-width="2.8" marker-end="url(#teal)"/>
+<text x="650" y="252" font-size="17" font-weight="600" fill="#096d62">Restore after reopening</text>
+<text class="label" style="fill:#096d62" x="32" y="277">02   /   ANSWER EACH QUESTION</text>
+<g stroke="#138478" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <path transform="translate(56 339)" d="M1 0H28V20H14L6 27V20H1ZM7 7H22M7 13H17"/>
+ <g transform="translate(447 339)"><rect x="3" y="3" width="22" height="22" rx="3"/><rect x="10" y="10" width="8" height="8" rx="1"/><path d="M9 0V3M19 0V3M9 25V28M19 25V28M0 9H3M0 19H3M25 9H28M25 19H28"/></g>
+</g>
+<text class="head" x="96" y="361">New input</text><text class="head" x="489" y="361">Score options</text>
+<g class="body">
+ <text x="56" y="400">May Mira publish?</text><text x="56" y="428" style="font-size:17px;font-weight:600">ALLOW  /  DENY  /  UNKNOWN</text>
+ <text x="447" y="400">Tacit-4B processes just</text><text x="447" y="428">41 new tokens in one pass.</text>
+</g>
+<g transform="translate(838 338)" stroke="#71e1c2" stroke-width="2.5" fill="none"><circle cx="14" cy="14" r="13"/><path d="M7 14L12 19L21 9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text class="head" x="879" y="361" style="fill:#fff">DENY</text>
+<text x="838" y="400" font-size="19" fill="#d7f6ee">Matches fresh replay.</text>
+<text x="838" y="428" font-size="19" fill="#d7f6ee">Zero tokens generated.</text>
+</svg>

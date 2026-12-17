@@ -1,0 +1,6 @@
+# Optional inference environment on Apple Silicon, Python 3.12.
+mlx==0.32.4
+mlx-lm==0.32.2
+transformers==5.22.1
+huggingface-hub==2.4.0
+numpy==2.5.4
