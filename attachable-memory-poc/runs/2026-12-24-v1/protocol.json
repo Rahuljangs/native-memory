@@ -1,0 +1,42 @@
+{
+  "facts": {
+    "launch_word": "cobalt",
+    "base_city": "Porto",
+    "delivery_day": "Thursday",
+    "project_name": "Juniper"
+  },
+  "questions": {
+    "launch_word": "What is my launch word? Reply with only the word.",
+    "base_city": "What is my base city? Reply with only the city.",
+    "delivery_day": "What is my delivery day? Reply with only the day.",
+    "project_name": "What is my project name? Reply with only the name."
+  },
+  "max_new_tokens": 24,
+  "models": [
+    {
+      "name": "smollm2-135m",
+      "path": "HuggingFaceTB/SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac"
+    },
+    {
+      "name": "tacit-4b",
+      "path": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5"
+    }
+  ],
+  "source_hashes": {
+    "experiments/run_poc.py": "2f82690ae4c79516774222800fa9e353bb04de7f5c1de27d0171318d056e8c3a",
+    "src/attachable_memory/__init__.py": "5ca29cc87196508cd02e20a835dbfd177a9e6d03fe41edaa19c2e6c36190f2e0",
+    "src/attachable_memory/__main__.py": "f7e2e6e6f50b41f875d00c4e81752b9de1b4689c7f1a3b10491af65e67bf4c64",
+    "src/attachable_memory/host.py": "bfacd4b979ef31a08edb45a5903e41813f71cab71c05572007420973dc508c21",
+    "src/attachable_memory/store.py": "9701bcdd64844a54ebb40a078a860b47663490478b211c1549228822864655b6",
+    "tests/test_store.py": "0bbc5820cfdc40defd0da539b5f0c279892decd7759bc25db64f984fb9e00443"
+  },
+  "scope": "Small fixed synthetic functional test, not a general-memory benchmark",
+  "timing_scope": "Warm loaded model; request includes snapshot/render/read or build plus generation. Startup separate.",
+  "controls": [
+    "unattached",
+    "identical-context fresh",
+    "disk",
+    "native hot RAM",
+    "separate-process restart"
+  ]
+}

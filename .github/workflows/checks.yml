@@ -16,3 +16,8 @@ jobs:
       - run: python -S -m unittest discover
       - run: python -S examples/compile_policy.py --show-ledger
       - run: python -S tools/verify_results.py
+      - name: Attachable memory offline tests
+        working-directory: attachable-memory-poc
+        env:
+          PYTHONPATH: src
+        run: python -S -m unittest discover -s tests -v

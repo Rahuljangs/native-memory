@@ -1,0 +1,125 @@
+{
+  "stage": "restart",
+  "pid": 54425,
+  "model": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+  "startup_seconds": 3.9179087500087917,
+  "architecture": "mlx_lm.models.qwen3.Model",
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.22.1"
+  },
+  "rows": [
+    {
+      "case": "launch_word",
+      "mode": "restart",
+      "expected": "cobalt",
+      "exact_correct": true,
+      "text": "cobalt",
+      "token_ids": [
+        85556,
+        3145,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.00786579109262675,
+        "restore_or_prefill_seconds": 0.023986959015019238,
+        "generate_seconds": 0.22694599989335984,
+        "request_seconds": 0.25879875000100583
+      }
+    },
+    {
+      "case": "base_city",
+      "mode": "restart",
+      "expected": "Porto",
+      "exact_correct": true,
+      "text": "Porto",
+      "token_ids": [
+        7084,
+        78,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007432079873979092,
+        "restore_or_prefill_seconds": 0.016804874991066754,
+        "generate_seconds": 0.21876912494190037,
+        "request_seconds": 0.23631720792036504
+      }
+    },
+    {
+      "case": "delivery_day",
+      "mode": "restart",
+      "expected": "Thursday",
+      "exact_correct": true,
+      "text": "Thursday",
+      "token_ids": [
+        37788,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0006869580829516053,
+        "restore_or_prefill_seconds": 0.014107583905570209,
+        "generate_seconds": 0.18406804103869945,
+        "request_seconds": 0.19886258302722126
+      }
+    },
+    {
+      "case": "project_name",
+      "mode": "restart",
+      "expected": "Juniper",
+      "exact_correct": true,
+      "text": "Juniper",
+      "token_ids": [
+        35590,
+        12858,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007273750379681587,
+        "restore_or_prefill_seconds": 0.014330999925732613,
+        "generate_seconds": 0.21838166704401374,
+        "request_seconds": 0.2334400420077145
+      }
+    }
+  ]
+}

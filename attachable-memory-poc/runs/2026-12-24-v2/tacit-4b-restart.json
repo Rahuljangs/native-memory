@@ -1,0 +1,125 @@
+{
+  "stage": "restart",
+  "pid": 55455,
+  "model": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+  "startup_seconds": 5.029899250017479,
+  "architecture": "mlx_lm.models.qwen3.Model",
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.22.1"
+  },
+  "rows": [
+    {
+      "case": "launch_word",
+      "mode": "restart",
+      "expected": "cobalt",
+      "exact_correct": true,
+      "text": "cobalt",
+      "token_ids": [
+        85556,
+        3145,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "95ff25970a1c5a791890655cef9861d5623bd6565017d15f79cbb79f08fb78db",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.008788666920736432,
+        "restore_or_prefill_seconds": 0.03804204100742936,
+        "generate_seconds": 0.25619687500875443,
+        "request_seconds": 0.3030275829369202
+      }
+    },
+    {
+      "case": "base_city",
+      "mode": "restart",
+      "expected": "Porto",
+      "exact_correct": true,
+      "text": "Porto",
+      "token_ids": [
+        7084,
+        78,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "95ff25970a1c5a791890655cef9861d5623bd6565017d15f79cbb79f08fb78db",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007149589946493506,
+        "restore_or_prefill_seconds": 0.026408249977976084,
+        "generate_seconds": 0.22148062498308718,
+        "request_seconds": 0.24860383395571262
+      }
+    },
+    {
+      "case": "delivery_day",
+      "mode": "restart",
+      "expected": "Thursday",
+      "exact_correct": true,
+      "text": "Thursday",
+      "token_ids": [
+        37788,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "95ff25970a1c5a791890655cef9861d5623bd6565017d15f79cbb79f08fb78db",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0009432079968973994,
+        "restore_or_prefill_seconds": 0.027843834017403424,
+        "generate_seconds": 0.18533062504138798,
+        "request_seconds": 0.2141176670556888
+      }
+    },
+    {
+      "case": "project_name",
+      "mode": "restart",
+      "expected": "Juniper",
+      "exact_correct": true,
+      "text": "Juniper",
+      "token_ids": [
+        35590,
+        12858,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "95ff25970a1c5a791890655cef9861d5623bd6565017d15f79cbb79f08fb78db",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007061670767143369,
+        "restore_or_prefill_seconds": 0.02291749999858439,
+        "generate_seconds": 0.21889187500346452,
+        "request_seconds": 0.24251554207876325
+      }
+    }
+  ]
+}

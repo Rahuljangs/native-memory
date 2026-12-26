@@ -1,0 +1,150 @@
+{
+  "stage": "changed",
+  "pid": 55491,
+  "model": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+  "startup_seconds": 3.820291707990691,
+  "architecture": "mlx_lm.models.qwen3.Model",
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.22.1"
+  },
+  "rows": [
+    {
+      "case": "updated",
+      "mode": "changed",
+      "expected": "amber",
+      "exact_correct": true,
+      "text": "amber",
+      "token_ids": [
+        15221,
+        151645
+      ],
+      "memory_revision": 7,
+      "memory_digest": "9638a211b70e3f9725688084f2b166db9ec7b97bafd84e8241440d2c654c9405",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "compiled",
+      "prefix_tokens": 175,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "0568ee72571dd1fff54e99eb0fbb488a6cdc8149145838804cfef2206771906c",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.00785175000783056,
+        "restore_or_prefill_seconds": 0.27815258293412626,
+        "generate_seconds": 0.18733037495985627,
+        "request_seconds": 0.4733347079018131
+      }
+    },
+    {
+      "case": "hypothetical",
+      "mode": "changed",
+      "expected": "violet",
+      "exact_correct": true,
+      "text": "violet",
+      "token_ids": [
+        85,
+        30912,
+        151645
+      ],
+      "memory_revision": 7,
+      "memory_digest": "ad0fe15251486e4dad5d1475bad0c09a3b033b39598c30f9f0129689585f6079",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 214,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": null,
+      "hypothetical": true,
+      "timings": {
+        "prepare_seconds": 0.0008373339660465717,
+        "restore_or_prefill_seconds": 0.27673662500455976,
+        "generate_seconds": 0.2215160409687087,
+        "request_seconds": 0.499089999939315
+      }
+    },
+    {
+      "case": "after_hypothetical",
+      "mode": "changed",
+      "expected": "amber",
+      "exact_correct": true,
+      "text": "amber",
+      "token_ids": [
+        15221,
+        151645
+      ],
+      "memory_revision": 7,
+      "memory_digest": "9638a211b70e3f9725688084f2b166db9ec7b97bafd84e8241440d2c654c9405",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 175,
+      "reused_tokens": 175,
+      "suffix_tokens": 24,
+      "artifact_key": "0568ee72571dd1fff54e99eb0fbb488a6cdc8149145838804cfef2206771906c",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0006946249632164836,
+        "restore_or_prefill_seconds": 0.024464917019940913,
+        "generate_seconds": 0.18498858308885247,
+        "request_seconds": 0.21014812507200986
+      }
+    },
+    {
+      "case": "deleted",
+      "mode": "changed",
+      "expected": "UNKNOWN",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "memory_revision": 7,
+      "memory_digest": "9638a211b70e3f9725688084f2b166db9ec7b97bafd84e8241440d2c654c9405",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 175,
+      "reused_tokens": 175,
+      "suffix_tokens": 24,
+      "artifact_key": "0568ee72571dd1fff54e99eb0fbb488a6cdc8149145838804cfef2206771906c",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007153330370783806,
+        "restore_or_prefill_seconds": 0.02196737506892532,
+        "generate_seconds": 0.18797916697803885,
+        "request_seconds": 0.21066187508404255
+      }
+    },
+    {
+      "case": "other_scope",
+      "mode": "changed",
+      "expected": "brass",
+      "exact_correct": true,
+      "text": "brass",
+      "token_ids": [
+        1323,
+        395,
+        151645
+      ],
+      "memory_revision": 7,
+      "memory_digest": "d81761c5e27f427ba99e9515a5223e351eb19f8da7287967b93de40b9d3d8fef",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "compiled",
+      "prefix_tokens": 123,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "1ad4e383700242da96c1e2372705fc276d65385e0209302e861e3cf67395c81e",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0009044579928740859,
+        "restore_or_prefill_seconds": 0.19683737494051456,
+        "generate_seconds": 0.2212220000801608,
+        "request_seconds": 0.41896383301354945
+      }
+    }
+  ]
+}

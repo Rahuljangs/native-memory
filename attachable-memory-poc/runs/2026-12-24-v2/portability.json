@@ -1,0 +1,23 @@
+{
+  "compact_facts_and_history_bytes": 28672,
+  "original_with_tensors_bytes": 51834880,
+  "snapshots_identical": true,
+  "initially_no_artifacts": true,
+  "incompatible_model_tensor_rejected": true,
+  "rejection": "Stored backend identity does not match this model/runtime",
+  "recompilation": [
+    {
+      "model": "smollm2-135m",
+      "source": "compiled",
+      "answer": "Your launch word is \"Juniper\".",
+      "token_parity_with_original_file": true
+    },
+    {
+      "model": "tacit-4b",
+      "source": "compiled",
+      "answer": "amber",
+      "token_parity_with_original_file": true
+    }
+  ],
+  "script_sha256": "d5a80e4ab2a38d05a7b6708c92d90e9f9087e783e5862b56f251a7dd3502b66d"
+}

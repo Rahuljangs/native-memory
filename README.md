@@ -57,6 +57,11 @@ Fresh inference with the same compiled facts also scored 62/96. The comparison m
 
 ## Explore the code
 
+- [Attachable memory-file PoC](attachable-memory-poc/): a portable SQLite file
+  with revisioned facts and optional model-specific Safetensors state. Includes
+  offline tests and recorded two-architecture restart/update checks. This is a
+  separate functional experiment, not a universal tensor format or a RAG benchmark.
+
 - [Compiler](decision_memory_compiler/) validates six record schemas, preserves revisions and attaches source IDs to each derived fact.
 - [Decision runtime](decision_memory/) binds a saved prefix to a model, tenant and policy version. It checks the token boundary before scoring new input.
 - [Storage](storage_bridge/store.py) manages disk budgets, checkpoints and integrity checks. [Verified sessions](decision_memory_verified/) offer a separate mode for trusted immutable files.

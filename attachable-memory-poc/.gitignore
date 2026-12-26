@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+models.local.json
+*.nmem
+*.nmem-*
+runs/**/*.nmem
+runs/**/*.nmem-*

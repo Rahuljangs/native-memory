@@ -1,0 +1,550 @@
+{
+  "stage": "baseline",
+  "pid": 54236,
+  "model": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+  "startup_seconds": 6.999328040983528,
+  "architecture": "mlx_lm.models.qwen3.Model",
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.22.1"
+  },
+  "rows": [
+    {
+      "case": "launch_word",
+      "mode": "unattached",
+      "expected": "cobalt",
+      "exact_correct": false,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "memory_revision": null,
+      "memory_digest": null,
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 76,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": null,
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.009657707996666431,
+        "restore_or_prefill_seconds": 0.1697494169929996,
+        "generate_seconds": 0.24327195796649903,
+        "request_seconds": 0.4226790829561651
+      }
+    },
+    {
+      "case": "launch_word",
+      "mode": "disk",
+      "expected": "cobalt",
+      "exact_correct": true,
+      "text": "cobalt",
+      "token_ids": [
+        85556,
+        3145,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "compiled",
+      "prefix_tokens": 203,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0008439170196652412,
+        "restore_or_prefill_seconds": 0.3293429580517113,
+        "generate_seconds": 0.24801899993326515,
+        "request_seconds": 0.5782058750046417
+      }
+    },
+    {
+      "case": "launch_word",
+      "mode": "fresh",
+      "expected": "cobalt",
+      "exact_correct": true,
+      "text": "cobalt",
+      "token_ids": [
+        85556,
+        3145,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 203,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0008275830186903477,
+        "restore_or_prefill_seconds": 0.2904481670120731,
+        "generate_seconds": 0.23689112497959286,
+        "request_seconds": 0.5281668750103563
+      }
+    },
+    {
+      "case": "launch_word",
+      "mode": "hot",
+      "expected": "cobalt",
+      "exact_correct": true,
+      "text": "cobalt",
+      "token_ids": [
+        85556,
+        3145,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram_compiled",
+      "prefix_tokens": 203,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007527089910581708,
+        "restore_or_prefill_seconds": 0.29243504093028605,
+        "generate_seconds": 0.24682491703424603,
+        "request_seconds": 0.5400126669555902
+      }
+    },
+    {
+      "case": "launch_word",
+      "mode": "hot",
+      "expected": "cobalt",
+      "exact_correct": true,
+      "text": "cobalt",
+      "token_ids": [
+        85556,
+        3145,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0009046659106388688,
+        "restore_or_prefill_seconds": 0.00031983410008251667,
+        "generate_seconds": 0.2411456248955801,
+        "request_seconds": 0.2423701249063015
+      }
+    },
+    {
+      "case": "base_city",
+      "mode": "unattached",
+      "expected": "Porto",
+      "exact_correct": false,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "memory_revision": null,
+      "memory_digest": null,
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 76,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": null,
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0005920419935137033,
+        "restore_or_prefill_seconds": 0.1593266660347581,
+        "generate_seconds": 0.19770762498956174,
+        "request_seconds": 0.35762633301783353
+      }
+    },
+    {
+      "case": "base_city",
+      "mode": "disk",
+      "expected": "Porto",
+      "exact_correct": true,
+      "text": "Porto",
+      "token_ids": [
+        7084,
+        78,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007398329908028245,
+        "restore_or_prefill_seconds": 0.024517084006220102,
+        "generate_seconds": 0.2340996660059318,
+        "request_seconds": 0.2593565830029547
+      }
+    },
+    {
+      "case": "base_city",
+      "mode": "fresh",
+      "expected": "Porto",
+      "exact_correct": true,
+      "text": "Porto",
+      "token_ids": [
+        7084,
+        78,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 203,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0009711249731481075,
+        "restore_or_prefill_seconds": 0.2770390829537064,
+        "generate_seconds": 0.22012729209382087,
+        "request_seconds": 0.49813750002067536
+      }
+    },
+    {
+      "case": "base_city",
+      "mode": "hot",
+      "expected": "Porto",
+      "exact_correct": true,
+      "text": "Porto",
+      "token_ids": [
+        7084,
+        78,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007244170410558581,
+        "restore_or_prefill_seconds": 0.0003033329267054796,
+        "generate_seconds": 0.2207163330167532,
+        "request_seconds": 0.22174408298451453
+      }
+    },
+    {
+      "case": "base_city",
+      "mode": "hot",
+      "expected": "Porto",
+      "exact_correct": true,
+      "text": "Porto",
+      "token_ids": [
+        7084,
+        78,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007177500519901514,
+        "restore_or_prefill_seconds": 0.000277165905572474,
+        "generate_seconds": 0.21967279200907797,
+        "request_seconds": 0.2206677079666406
+      }
+    },
+    {
+      "case": "delivery_day",
+      "mode": "unattached",
+      "expected": "Thursday",
+      "exact_correct": false,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "memory_revision": null,
+      "memory_digest": null,
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 76,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": null,
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0004420410841703415,
+        "restore_or_prefill_seconds": 0.1417488749139011,
+        "generate_seconds": 0.1824737919960171,
+        "request_seconds": 0.32466470799408853
+      }
+    },
+    {
+      "case": "delivery_day",
+      "mode": "disk",
+      "expected": "Thursday",
+      "exact_correct": true,
+      "text": "Thursday",
+      "token_ids": [
+        37788,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0006639590719714761,
+        "restore_or_prefill_seconds": 0.014814207912422717,
+        "generate_seconds": 0.18652516708243638,
+        "request_seconds": 0.20200333406683058
+      }
+    },
+    {
+      "case": "delivery_day",
+      "mode": "fresh",
+      "expected": "Thursday",
+      "exact_correct": true,
+      "text": "Thursday",
+      "token_ids": [
+        37788,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 203,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.000710416934452951,
+        "restore_or_prefill_seconds": 0.2751438330160454,
+        "generate_seconds": 0.1845243750140071,
+        "request_seconds": 0.46037862496450543
+      }
+    },
+    {
+      "case": "delivery_day",
+      "mode": "hot",
+      "expected": "Thursday",
+      "exact_correct": true,
+      "text": "Thursday",
+      "token_ids": [
+        37788,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007127500139176846,
+        "restore_or_prefill_seconds": 0.0002556659746915102,
+        "generate_seconds": 0.18935733404941857,
+        "request_seconds": 0.19032575003802776
+      }
+    },
+    {
+      "case": "delivery_day",
+      "mode": "hot",
+      "expected": "Thursday",
+      "exact_correct": true,
+      "text": "Thursday",
+      "token_ids": [
+        37788,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0007469999836757779,
+        "restore_or_prefill_seconds": 0.0002732910215854645,
+        "generate_seconds": 0.20246958395000547,
+        "request_seconds": 0.20348987495526671
+      }
+    },
+    {
+      "case": "project_name",
+      "mode": "unattached",
+      "expected": "Juniper",
+      "exact_correct": false,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "memory_revision": null,
+      "memory_digest": null,
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 76,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": null,
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0005032080225646496,
+        "restore_or_prefill_seconds": 0.154969459050335,
+        "generate_seconds": 0.193706791033037,
+        "request_seconds": 0.34917945810593665
+      }
+    },
+    {
+      "case": "project_name",
+      "mode": "disk",
+      "expected": "Juniper",
+      "exact_correct": true,
+      "text": "Juniper",
+      "token_ids": [
+        35590,
+        12858,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "disk",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.000757541973143816,
+        "restore_or_prefill_seconds": 0.016415624995715916,
+        "generate_seconds": 0.2234680000692606,
+        "request_seconds": 0.24064116703812033
+      }
+    },
+    {
+      "case": "project_name",
+      "mode": "fresh",
+      "expected": "Juniper",
+      "exact_correct": true,
+      "text": "Juniper",
+      "token_ids": [
+        35590,
+        12858,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "fresh",
+      "prefix_tokens": 203,
+      "reused_tokens": 0,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0009052919922396541,
+        "restore_or_prefill_seconds": 0.2756286250660196,
+        "generate_seconds": 0.21671791595872492,
+        "request_seconds": 0.49325183301698416
+      }
+    },
+    {
+      "case": "project_name",
+      "mode": "hot",
+      "expected": "Juniper",
+      "exact_correct": true,
+      "text": "Juniper",
+      "token_ids": [
+        35590,
+        12858,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0006766660371795297,
+        "restore_or_prefill_seconds": 0.0002654170384630561,
+        "generate_seconds": 0.2194564170204103,
+        "request_seconds": 0.22039850009605289
+      }
+    },
+    {
+      "case": "project_name",
+      "mode": "hot",
+      "expected": "Juniper",
+      "exact_correct": true,
+      "text": "Juniper",
+      "token_ids": [
+        35590,
+        12858,
+        151645
+      ],
+      "memory_revision": 5,
+      "memory_digest": "7c518c388fa006acc8cd664e5daa8940649e30e7e35f46a49708a7c33c3f4816",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "cache_source": "ram",
+      "prefix_tokens": 203,
+      "reused_tokens": 203,
+      "suffix_tokens": 24,
+      "artifact_key": "d8f06444ec1922c212585ef17e9d2c58efc2cd8233c24979c5d5f5b2a119bd8d",
+      "hypothetical": false,
+      "timings": {
+        "prepare_seconds": 0.0006874999962747097,
+        "restore_or_prefill_seconds": 0.0002941249404102564,
+        "generate_seconds": 0.21882970910519361,
+        "request_seconds": 0.21981133404187858
+      }
+    }
+  ]
+}

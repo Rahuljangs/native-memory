@@ -1,0 +1,13 @@
+{
+  "gpu_lock": "/tmp/native-memory-gpu-suite.lock",
+  "models": [
+    {
+      "name": "smollm2-135m",
+      "path": "/absolute/path/to/SmolLM2-135M-Instruct"
+    },
+    {
+      "name": "tacit-4b",
+      "path": "/absolute/path/to/Tacit-4B"
+    }
+  ]
+}

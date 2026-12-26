@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "name": "smollm2-135m",
+      "architecture": "mlx_lm.models.llama.Model",
+      "base_process": 54217,
+      "restart_process": 54401,
+      "different_process": true,
+      "attached_correct": 0,
+      "attached_cases": 4,
+      "unattached_correct": 0,
+      "disk_fresh_token_parity": true,
+      "restart_token_parity": true,
+      "all_restarts_loaded_tensors": true,
+      "changed_correct": 0,
+      "changed_cases": 5,
+      "changed_details": [
+        {
+          "case": "updated",
+          "expected": "amber",
+          "answer": "Your launch word is \"Juniper\".",
+          "correct": false,
+          "source": "compiled"
+        },
+        {
+          "case": "hypothetical",
+          "expected": "violet",
+          "answer": "Your launch word is \"violet\".",
+          "correct": false,
+          "source": "fresh"
+        },
+        {
+          "case": "after_hypothetical",
+          "expected": "amber",
+          "answer": "Your launch word is \"Juniper\".",
+          "correct": false,
+          "source": "disk"
+        },
+        {
+          "case": "deleted",
+          "expected": "UNKNOWN",
+          "answer": "Your base city is \"Juniper\".",
+          "correct": false,
+          "source": "disk"
+        },
+        {
+          "case": "other_scope",
+          "expected": "brass",
+          "answer": "Your launch word is \"brass\".",
+          "correct": false,
+          "source": "compiled"
+        }
+      ],
+      "mean_fresh_request_ms": 51.44381255377084,
+      "mean_disk_restart_request_ms": 41.29901048145257,
+      "mean_hot_request_ms": 35.41798201123519
+    },
+    {
+      "name": "tacit-4b",
+      "architecture": "mlx_lm.models.qwen3.Model",
+      "base_process": 54236,
+      "restart_process": 54425,
+      "different_process": true,
+      "attached_correct": 4,
+      "attached_cases": 4,
+      "unattached_correct": 0,
+      "disk_fresh_token_parity": true,
+      "restart_token_parity": true,
+      "all_restarts_loaded_tensors": true,
+      "changed_correct": 5,
+      "changed_cases": 5,
+      "changed_details": [
+        {
+          "case": "updated",
+          "expected": "amber",
+          "answer": "amber",
+          "correct": true,
+          "source": "compiled"
+        },
+        {
+          "case": "hypothetical",
+          "expected": "violet",
+          "answer": "violet",
+          "correct": true,
+          "source": "fresh"
+        },
+        {
+          "case": "after_hypothetical",
+          "expected": "amber",
+          "answer": "amber",
+          "correct": true,
+          "source": "disk"
+        },
+        {
+          "case": "deleted",
+          "expected": "UNKNOWN",
+          "answer": "UNKNOWN",
+          "correct": true,
+          "source": "disk"
+        },
+        {
+          "case": "other_scope",
+          "expected": "brass",
+          "answer": "brass",
+          "correct": true,
+          "source": "compiled"
+        }
+      ],
+      "mean_fresh_request_ms": 494.9837082531303,
+      "mean_disk_restart_request_ms": 231.85464573907666,
+      "mean_hot_request_ms": 216.97248214124036
+    }
+  ],
+  "revision_before": 5,
+  "revision_after": 7,
+  "old_artifacts_invalidated": true,
+  "single_file_copy_bytes": 51830784,
+  "original_file": "runs/2026-12-24-v1/portable.nmem",
+  "updated_file": "runs/2026-12-24-v1/transferred.nmem",
+  "models_have_distinct_artifact_keys": true
+}

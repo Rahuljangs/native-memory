@@ -1,0 +1,90 @@
+{
+  "description": "Recorded results exported from the December 24 local runs. Model paths become repository@revision identifiers; workspace paths become relative. Predictions, token IDs, timings, source hashes and checks are unchanged. Model/tensor files and local-only configuration are excluded. The v1 receipt describes the preliminary implementation; v2 describes the shipped runtime and main experiment.",
+  "files": [
+    {
+      "path": "runs/2026-12-24-v1/protocol.json",
+      "local_original_sha256": "2bd76206c93232000e817c2b1927dc095418e33e5f1d04fd527b2347ea5089a9",
+      "published_sha256": "f4b94bd23c451fac7e8898749dfa4d7f813287a7d5efce5bccf6f51e9da4ca2e"
+    },
+    {
+      "path": "runs/2026-12-24-v1/smollm2-135m-baseline.json",
+      "local_original_sha256": "251cc0581b42f0f10104919a95539556d15d090133884bd3a609004c781f8f88",
+      "published_sha256": "b33b26916119c3db0c832cb9c401d1ac1465d1d9faf70faae7fa88ae8f3615c3"
+    },
+    {
+      "path": "runs/2026-12-24-v1/smollm2-135m-changed.json",
+      "local_original_sha256": "32557ebdd7815b4e0210ff98043bd3591c213fac5f2d33202ca2c7f2dc83ad4e",
+      "published_sha256": "e76772b2408264e8e9f5debe44a921329238743bdb2958efce581f9e756014f4"
+    },
+    {
+      "path": "runs/2026-12-24-v1/smollm2-135m-restart.json",
+      "local_original_sha256": "f88c8d9532e20e39764bd7fd268615df7b29e875db4a116c78377fe9d94d4346",
+      "published_sha256": "e0606fda85b2b0b740cca1cb74ebe615597cd232ef33432c1f23bd732a9bfa98"
+    },
+    {
+      "path": "runs/2026-12-24-v1/summary.json",
+      "local_original_sha256": "1fd56dcc3ceaa44c0079aa56e71e5589624e1faa953677b3349fea4e0fb1d80f",
+      "published_sha256": "4b095143f5505c9ca2cd1f02b459a72fbe42c42278749826dc5092241b86fb09"
+    },
+    {
+      "path": "runs/2026-12-24-v1/tacit-4b-baseline.json",
+      "local_original_sha256": "022711336be29863c341f3dcdad9be3260aaedbc8f742e0300ca5a41a869fc58",
+      "published_sha256": "018e14275e9eaf20d2f77bb552bd844b061752f6ebde5b8257b01042bd5bb0a6"
+    },
+    {
+      "path": "runs/2026-12-24-v1/tacit-4b-changed.json",
+      "local_original_sha256": "6a0d7913863430ce47d4971082fa4114861a169a031079ad0029077b40101883",
+      "published_sha256": "3c1e9e843030a146a2695ce5d2b6461a11d501098e993ef4849aa887710b72c0"
+    },
+    {
+      "path": "runs/2026-12-24-v1/tacit-4b-restart.json",
+      "local_original_sha256": "981bbc5a8bc57244e5e9c4f00dd27f9d0e7f32a4c93d28609e699d01a020dc97",
+      "published_sha256": "3ab53a89c6f430c449cc1e1fa5520d5bb0eaea181f585a6f6103f07332f23139"
+    },
+    {
+      "path": "runs/2026-12-24-v2/portability.json",
+      "local_original_sha256": "6755db17554df787f3405694fafea469aa2a48b10e0f4499c4c3b2fde8235bfd",
+      "published_sha256": "6755db17554df787f3405694fafea469aa2a48b10e0f4499c4c3b2fde8235bfd"
+    },
+    {
+      "path": "runs/2026-12-24-v2/protocol.json",
+      "local_original_sha256": "de2996b9efa0f04a1ee6203c7be77cfb3fc8298a532fb4c64393f94f9dcf4a78",
+      "published_sha256": "06429d8a39720afe2fd8027156566e8385d12bf2ebc40bbd8d363c9f5bd9db79"
+    },
+    {
+      "path": "runs/2026-12-24-v2/smollm2-135m-baseline.json",
+      "local_original_sha256": "40539e69e6e4bc449e9fd5a391fc198b9fee9268ccf9a3944d8629d2f5b1a8cd",
+      "published_sha256": "8b362457eabb1e320b3c5c8241a5c8a997e59e43c59a586cab49bd43e9caee12"
+    },
+    {
+      "path": "runs/2026-12-24-v2/smollm2-135m-changed.json",
+      "local_original_sha256": "de163b6c43d835e5fa9a62b588042b7b0694d737c5aafd135844f5b0b1906ed3",
+      "published_sha256": "cc9be5c022fe3298f16e2f53339f1256f9830ad9834f72928caaa407924799eb"
+    },
+    {
+      "path": "runs/2026-12-24-v2/smollm2-135m-restart.json",
+      "local_original_sha256": "5d4796a67a5f991fbb9517cfb1fe9aaa540a3f6dc2057b19ddb52245e5e31408",
+      "published_sha256": "23a983b58211ccdcc8b6d7598ffedad177cb6c8fd6b6a46251d557ef61f9982d"
+    },
+    {
+      "path": "runs/2026-12-24-v2/summary.json",
+      "local_original_sha256": "f00558daabb64ecc4d4585f2f68e26be62c67fe3799ec29cbaf4124fc9008210",
+      "published_sha256": "5d1ff2e8082695b737f4dac52fe8e1dca32e234b08ce3a61918dd298f57aed95"
+    },
+    {
+      "path": "runs/2026-12-24-v2/tacit-4b-baseline.json",
+      "local_original_sha256": "a0af2788f9b10ea11b10c97312ded5b03b7d26ef8216c098103d0eb9208dc549",
+      "published_sha256": "77f499f7b6f746b6882b983b695ecf23244571e9bdf51fee029caa3d4ffe40e1"
+    },
+    {
+      "path": "runs/2026-12-24-v2/tacit-4b-changed.json",
+      "local_original_sha256": "556c468f9b406f6844ca98463f59889949c828812ddd2cca72723e1625c4ad23",
+      "published_sha256": "50d4cedbf77ffed50d58c09e4e14b0c81e1e063071bcb3ea04034a4d1e0e8ad9"
+    },
+    {
+      "path": "runs/2026-12-24-v2/tacit-4b-restart.json",
+      "local_original_sha256": "f089d3b6743cf082af76e6787ad1113898457feac2fdfdbaa3707c58efe13a6f",
+      "published_sha256": "71c62b5379f794fb1f3e3d032593ed0a3e6c3befa6f436194a46bb7160537abb"
+    }
+  ]
+}
