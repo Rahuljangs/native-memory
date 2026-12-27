@@ -379,3 +379,10 @@ Learned cache translation remains separate research. These small PoCs do not
 establish novelty, broad generalization, improved reasoning or publication
 readiness. See the separate [exploration results](EXPLORATION_RESULTS.md) and
 [research directions](RESEARCH_DIRECTIONS.md) for the evaluation and next steps.
+
+The subsequent [procedure-transfer study](transfer-study/RESULTS.md) tests saved
+rules after fact edits, deletions and tool-version changes, with matched JSON,
+actual Mem0/LangGraph storage controls and SEPM native applicability filtering.
+It includes a separate real NumPy upgrade pilot, raw receipts, reproducible
+figures and an offline verifier. The comparisons retain negative results and
+do not establish a file-format reasoning advantage or main-track paper readiness.

@@ -1,0 +1,14 @@
+{
+  "startup_seconds": 3.810836708002171,
+  "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "architecture": "mlx_lm.models.qwen3.Model",
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.22.1"
+  },
+  "timing_limit": "Shared M4 Pro desktop; descriptive only."
+}

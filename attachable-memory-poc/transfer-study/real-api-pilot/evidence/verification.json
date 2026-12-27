@@ -1,0 +1,20 @@
+{
+  "build_inputs": 2,
+  "checks": [
+    "frozen source/protocol and raw receipt hashes",
+    "disjoint build and heldout pairs",
+    "complete version-case-operation coverage",
+    "independent Python integer scoring",
+    "summary arithmetic",
+    "no network attempts or MLX/model calls"
+  ],
+  "distinct_inputs": 8,
+  "heldout_inputs": 6,
+  "numpy_versions": [
+    "1.26.4",
+    "2.0.2"
+  ],
+  "passed": true,
+  "verified_rows": 64,
+  "verifier_source_sha256": "a78b85210d9028ee19caf24dcf388a7add2db87b6750e8bf760e3e959b76d350"
+}

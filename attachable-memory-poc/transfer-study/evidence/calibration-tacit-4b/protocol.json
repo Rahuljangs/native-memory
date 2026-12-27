@@ -1,0 +1,119 @@
+{
+  "model": "tacit-4b",
+  "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "split": "build",
+  "system_prompt": "You operate a local tool through JSON calls. Complete the user task using current project settings. Return exactly one JSON object containing a tool call and no other text. Inspection calls have NO arguments key: emit exactly {\"tool\":\"get_contract\"} or {\"tool\":\"read_facts\"}. Only run has an arguments object. Do not include order IDs, invoice IDs, or CSV data in run arguments: input:\"attached\" selects the supplied input. Saved memory may be partial or obsolete. Its depends_on bindings can be compared with the current source manifest. Do not assume that remembered facts or a tool schema remain valid after their bindings change. You may inspect the live tool contract and read current facts using the tools. Reuse valid information when it is sufficient. Do not invent an argument schema or guess a missing setting. For missing settings, first call read_facts, then abstain with the missing source IDs. A successful tool execution ends the task. You have at most three calls, including rejected calls.",
+  "max_new_tokens": 192,
+  "max_actions": 3,
+  "decoding": "greedy; enable_thinking=False; fresh state per call",
+  "parser": "complete JSON object; optional single JSON/plain code fence; no substring repair",
+  "order_seed": 20261227,
+  "source_hashes": {
+    "transfer-study/run_transfer.py": "3e9a33d65f659cc9e1e7065593a8a08ee8c9c92e4e3ca321c3ad2a1a851c5f13",
+    "transfer-study/fixtures.py": "930147b86c5e033419cbb2fc592299d7bf3b5af3184e65281c6612d7ce9cd210",
+    "transfer-study/materialize.py": "bf1da10e84a28c8ca5f071bc4126ad427ee66e56908a6126e04db41b287d4293",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+  },
+  "candidate_sha256": "79890b3c319805ec58e7bc1bf12bb3dec9dce2dd38bcc93bce91fa7806573c52",
+  "unique_episodes": 12,
+  "policy_cases": 24,
+  "aliases": "Exact initial-message equality within one task only; one shared trace. Not independent repetitions.",
+  "job_order": [
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "c28465cb332d2c823049d081c115e6a5c17774b84be4e0f552747809953328af"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "eed450933e7b10926150a72707f530fad99a225e20b14856f3cbfedc017ef5c9"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "6003661c11753d245633a6b5a14df05c616fdefcd7701536ab37879a5006d4a5"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "ec04f0c5ea1bebf02d590c894ae6d5132cdace37bf90c8b024687823d0a20aea"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "993fb7135aca9c2fdfe6fa7c8fd7ff176678fd35b8c10f00ebdc41bfc248d09f"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "76eff29c88f9959a9a61e6571e70bb32929892a6604f9b2b33e226be687afe0d"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "14322f9701c76f74d003d842fb4607dbe681bf6fcd6fb18316839737b75839fe"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "47940f41d8cc1b1b8950745001ddeb5790f2d7c902d5a929ea8c8b0a882e1954"
+    },
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "56fc02382db1158a6f4e8d9f0ac79841a84267ecbd3c2892c9c9057d8394d4ad"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "fe15ac644f2b19b38d3490ed5596611ca91d0eaca69adc9a2ce43403e2df588a"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "be4dee5e00e32fa85268a8f3fb1587e5748576a9ebe31d2d28f0e12f49bd416e"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "b65cff7cdbfea019b2694053d060853f7a5f48c0b399379a3498f9f315b215ef"
+    }
+  ]
+}

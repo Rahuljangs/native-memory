@@ -1,0 +1,27 @@
+{
+  "completed": true,
+  "unique_episodes": 12,
+  "model_calls": 36,
+  "policies": {
+    "none": {
+      "correct": 1,
+      "cases": 6,
+      "calls": 18
+    },
+    "raw": {
+      "correct": 0,
+      "cases": 6,
+      "calls": 18
+    },
+    "whole": {
+      "correct": 0,
+      "cases": 6,
+      "calls": 18
+    },
+    "components": {
+      "correct": 0,
+      "cases": 6,
+      "calls": 18
+    }
+  }
+}

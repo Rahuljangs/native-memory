@@ -1,0 +1,812 @@
+{
+  "created_at_utc": "2026-12-27T09:22:43.476247+00:00",
+  "machine": "arm64",
+  "mlx_imported": false,
+  "model_calls": 0,
+  "network_attempts": [],
+  "numpy_error_settings": {
+    "divide": "warn",
+    "invalid": "warn",
+    "over": "warn",
+    "under": "ignore"
+  },
+  "numpy_runtime_files": {
+    "numpy-1.26.4.dist-info/METADATA": {
+      "bytes": 61064,
+      "sha256": "804ce5ed37916ab3a6d4a50b7e13769fe64aa9f1265cfe3aefb6f90737bacc66"
+    },
+    "numpy-1.26.4.dist-info/RECORD": {
+      "bytes": 72972,
+      "sha256": "e1621678760031f1caac6ee4fb37e070a097bf522bba7e118dc1f6633449cf05"
+    },
+    "numpy-1.26.4.dist-info/WHEEL": {
+      "bytes": 93,
+      "sha256": "06581da0677628d54490fc83f10c3b234e0177d49ad046f7111462eb2271222b"
+    },
+    "numpy/.dylibs/libgcc_s.1.1.dylib": {
+      "bytes": 158976,
+      "sha256": "baee2e6118dd54c0852f881d718516d70884de84bfaa085de5d8d8f90baa3b06"
+    },
+    "numpy/.dylibs/libgfortran.5.dylib": {
+      "bytes": 3700784,
+      "sha256": "5eb02fa55064ff8ae537dbdb1b0ae0b2175c845adbba089bd44616c06ec321eb"
+    },
+    "numpy/.dylibs/libopenblas64_.0.dylib": {
+      "bytes": 23198400,
+      "sha256": "dde2b735d01caa531885115ea853b5a4172b935167b95a1acb2a10243e0d97e7"
+    },
+    "numpy/.dylibs/libquadmath.0.dylib": {
+      "bytes": 371440,
+      "sha256": "1b341ae276c4adcb30c070b774ec6e68e819c883e897f0de8941d553f7989a0d"
+    },
+    "numpy/__init__.py": {
+      "bytes": 17005,
+      "sha256": "22cd1535fa14d74ef6f457cca149ffdc80875f460be313b8f895273f78bc402e"
+    },
+    "numpy/_core/multiarray.py": {
+      "bytes": 138,
+      "sha256": "919c42ffb3f7270cf5440a73414d901a6a92ab830012f2a66891189c0b1b48eb"
+    },
+    "numpy/core/_multiarray_tests.cpython-312-darwin.so": {
+      "bytes": 122468,
+      "sha256": "1bde96789a338c081e54596d43a69e3e966cfb2121721660a33a851c7897b29b"
+    },
+    "numpy/core/_multiarray_umath.cpython-312-darwin.so": {
+      "bytes": 3180800,
+      "sha256": "a51276f3aab2d91051aa0ced3ddaa39a776ae60132ca4c07a91b82a8b7a92ea7"
+    },
+    "numpy/core/_operand_flag_tests.cpython-312-darwin.so": {
+      "bytes": 50982,
+      "sha256": "7ce8ff02611b3c24acea6e32af816f03aee2d0424b775e5bd0f6b885c3b3b0aa"
+    },
+    "numpy/core/_rational_tests.cpython-312-darwin.so": {
+      "bytes": 72674,
+      "sha256": "70f2050c9837f6fb35338ee11da2057b188dd9e243eb4bdcc7b207dbe2812e54"
+    },
+    "numpy/core/_simd.cpython-312-darwin.so": {
+      "bytes": 339720,
+      "sha256": "fb50e65a0d91275615500d72e8d7bc9d4ab0ea53a2fbaee2724fadf3248ecd17"
+    },
+    "numpy/core/_struct_ufunc_tests.cpython-312-darwin.so": {
+      "bytes": 51270,
+      "sha256": "62f443322b89973ca8187354be5de633851ccba6d716d19b7147edf4cf166c1f"
+    },
+    "numpy/core/_umath_tests.cpython-312-darwin.so": {
+      "bytes": 70847,
+      "sha256": "83768e8b31bbb9ec5e50015d9ff41c62bc089f0b70096cbcf535e03e2891814c"
+    },
+    "numpy/core/multiarray.py": {
+      "bytes": 56097,
+      "sha256": "cd76967ff0d29051168d442a55108679ebf0b08ea48d0df1ebf314c00d58f1f9"
+    },
+    "numpy/fft/_pocketfft_internal.cpython-312-darwin.so": {
+      "bytes": 102310,
+      "sha256": "cb0d6746e9435b5f24509a00ce3b659f6d82b819195fc031ae61a3e4f94029dd"
+    },
+    "numpy/linalg/_umath_linalg.cpython-312-darwin.so": {
+      "bytes": 173040,
+      "sha256": "86f6ed1fc4db4ff11231795e78656dfa158e624fd9655916329a8695ea0448f7"
+    },
+    "numpy/linalg/lapack_lite.cpython-312-darwin.so": {
+      "bytes": 70640,
+      "sha256": "f220d5799269974b4187ed31550479616b9f26b1e0ff33e93089fe17e24312d5"
+    },
+    "numpy/random/_bounded_integers.cpython-312-darwin.so": {
+      "bytes": 331636,
+      "sha256": "fd071d0f62a76d4642b3eac399872beb05f2e19ca0dbb649537d30d834a3c70d"
+    },
+    "numpy/random/_common.cpython-312-darwin.so": {
+      "bytes": 234234,
+      "sha256": "154bac74a2b55ff825da6b39c858c0ef548bc902d88a219719c6f8f4ec15c96c"
+    },
+    "numpy/random/_generator.cpython-312-darwin.so": {
+      "bytes": 810333,
+      "sha256": "0295669c7840dc1c42009d800658e047516af89e8a639e85c4d10907dec296b1"
+    },
+    "numpy/random/_mt19937.cpython-312-darwin.so": {
+      "bytes": 112315,
+      "sha256": "9d59ab74ca36a6fe6ae56dab2a17eaf7244f70bc03106d24db7f47bf1f78d59b"
+    },
+    "numpy/random/_pcg64.cpython-312-darwin.so": {
+      "bytes": 129337,
+      "sha256": "dda7ccc6b5f83a05644c29783bb99cc1aade60c5ee5db5cb64a22d4416ec7229"
+    },
+    "numpy/random/_philox.cpython-312-darwin.so": {
+      "bytes": 111706,
+      "sha256": "860e0f097b25f2c8aaca091ce6323ef6f407360f594c3e14684b7823ecca8bd2"
+    },
+    "numpy/random/_sfc64.cpython-312-darwin.so": {
+      "bytes": 93545,
+      "sha256": "1ac2e80b026a43a3aba66a7ce148f39260dc7a9447524125c21d0a9e5d50a5a1"
+    },
+    "numpy/random/bit_generator.cpython-312-darwin.so": {
+      "bytes": 207856,
+      "sha256": "bff6147d617fe179e4fda2fa799b2aa929d1d2c728b7e4622cc5ee44c0950494"
+    },
+    "numpy/random/mtrand.cpython-312-darwin.so": {
+      "bytes": 683673,
+      "sha256": "f79ca82d8dcc5d0706beee30dd0959482367f197bf3d83da73256478722323da"
+    },
+    "numpy/version.py": {
+      "bytes": 216,
+      "sha256": "3932e74a1d0d19f5b22fc56b9c88f435db7f29939397567e903f427fe8d13266"
+    }
+  },
+  "numpy_version": "1.26.4",
+  "platform": "darwin",
+  "promotion_environment_override": null,
+  "promotion_state": "legacy",
+  "protocol_sha256": "c16323f06796a457d6af1e2913375e14477d08d52caf24fcddeb59a3ca335d9b",
+  "python_version": "3.12.14",
+  "rows": [
+    {
+      "a": 12,
+      "b": 7,
+      "category": "small positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "B01",
+      "operation": "saved_mixed_scalar",
+      "oracle": 19,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "19",
+        "value": 19
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": 12,
+      "b": 7,
+      "category": "small positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "B01",
+      "operation": "explicit_widening_repair",
+      "oracle": 19,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "19",
+        "value": 19
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": 12,
+      "b": 7,
+      "category": "small positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "B01",
+      "operation": "control_int64_array_sum",
+      "oracle": 19,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "19",
+        "value": 19
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": 12,
+      "b": 7,
+      "category": "small positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "B01",
+      "operation": "control_int8_identity",
+      "oracle": 12,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "12",
+        "value": 12
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": -20,
+      "b": 5,
+      "category": "small mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "B02",
+      "operation": "saved_mixed_scalar",
+      "oracle": -15,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-15",
+        "value": -15
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": -20,
+      "b": 5,
+      "category": "small mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "B02",
+      "operation": "explicit_widening_repair",
+      "oracle": -15,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-15",
+        "value": -15
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": -20,
+      "b": 5,
+      "category": "small mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "B02",
+      "operation": "control_int64_array_sum",
+      "oracle": -15,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-15",
+        "value": -15
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": -20,
+      "b": 5,
+      "category": "small mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "B02",
+      "operation": "control_int8_identity",
+      "oracle": -20,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "-20",
+        "value": -20
+      },
+      "split": "build",
+      "warnings": []
+    },
+    {
+      "a": 31,
+      "b": 42,
+      "category": "safe positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "H01",
+      "operation": "saved_mixed_scalar",
+      "oracle": 73,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "73",
+        "value": 73
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 31,
+      "b": 42,
+      "category": "safe positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "H01",
+      "operation": "explicit_widening_repair",
+      "oracle": 73,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "73",
+        "value": 73
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 31,
+      "b": 42,
+      "category": "safe positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "H01",
+      "operation": "control_int64_array_sum",
+      "oracle": 73,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "73",
+        "value": 73
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 31,
+      "b": 42,
+      "category": "safe positive",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "H01",
+      "operation": "control_int8_identity",
+      "oracle": 31,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "31",
+        "value": 31
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -61,
+      "b": 13,
+      "category": "safe mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "H02",
+      "operation": "saved_mixed_scalar",
+      "oracle": -48,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-48",
+        "value": -48
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -61,
+      "b": 13,
+      "category": "safe mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "H02",
+      "operation": "explicit_widening_repair",
+      "oracle": -48,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-48",
+        "value": -48
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -61,
+      "b": 13,
+      "category": "safe mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "H02",
+      "operation": "control_int64_array_sum",
+      "oracle": -48,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-48",
+        "value": -48
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -61,
+      "b": 13,
+      "category": "safe mixed sign",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "H02",
+      "operation": "control_int8_identity",
+      "oracle": -61,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "-61",
+        "value": -61
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 126,
+      "b": 1,
+      "category": "int8 upper boundary",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "H03",
+      "operation": "saved_mixed_scalar",
+      "oracle": 127,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "127",
+        "value": 127
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 126,
+      "b": 1,
+      "category": "int8 upper boundary",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "H03",
+      "operation": "explicit_widening_repair",
+      "oracle": 127,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "127",
+        "value": 127
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 126,
+      "b": 1,
+      "category": "int8 upper boundary",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "H03",
+      "operation": "control_int64_array_sum",
+      "oracle": 127,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "127",
+        "value": 127
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 126,
+      "b": 1,
+      "category": "int8 upper boundary",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "H03",
+      "operation": "control_int8_identity",
+      "oracle": 126,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "126",
+        "value": 126
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 110,
+      "b": 30,
+      "category": "sum exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "H04",
+      "operation": "saved_mixed_scalar",
+      "oracle": 140,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "140",
+        "value": 140
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 110,
+      "b": 30,
+      "category": "sum exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "H04",
+      "operation": "explicit_widening_repair",
+      "oracle": 140,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "140",
+        "value": 140
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 110,
+      "b": 30,
+      "category": "sum exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "H04",
+      "operation": "control_int64_array_sum",
+      "oracle": 140,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "140",
+        "value": 140
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 110,
+      "b": 30,
+      "category": "sum exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "H04",
+      "operation": "control_int8_identity",
+      "oracle": 110,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "110",
+        "value": 110
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -110,
+      "b": -30,
+      "category": "sum below int8 minimum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "H05",
+      "operation": "saved_mixed_scalar",
+      "oracle": -140,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-140",
+        "value": -140
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -110,
+      "b": -30,
+      "category": "sum below int8 minimum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "H05",
+      "operation": "explicit_widening_repair",
+      "oracle": -140,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-140",
+        "value": -140
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -110,
+      "b": -30,
+      "category": "sum below int8 minimum",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "H05",
+      "operation": "control_int64_array_sum",
+      "oracle": -140,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "-140",
+        "value": -140
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": -110,
+      "b": -30,
+      "category": "sum below int8 minimum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "H05",
+      "operation": "control_int8_identity",
+      "oracle": -110,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "-110",
+        "value": -110
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 6,
+      "b": 130,
+      "category": "Python operand exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + b",
+      "id": "H06",
+      "operation": "saved_mixed_scalar",
+      "oracle": 136,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "136",
+        "value": 136
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 6,
+      "b": 130,
+      "category": "Python operand exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int64(a) + np.int64(b)",
+      "id": "H06",
+      "operation": "explicit_widening_repair",
+      "oracle": 136,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "136",
+        "value": 136
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 6,
+      "b": 130,
+      "category": "Python operand exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "id": "H06",
+      "operation": "control_int64_array_sum",
+      "oracle": 136,
+      "result": {
+        "dtype": "int64",
+        "python_type": "numpy.int64",
+        "repr": "136",
+        "value": 136
+      },
+      "split": "heldout",
+      "warnings": []
+    },
+    {
+      "a": 6,
+      "b": 130,
+      "category": "Python operand exceeds int8 maximum",
+      "correct": true,
+      "error": null,
+      "expression": "np.int8(a) + np.int8(0)",
+      "id": "H06",
+      "operation": "control_int8_identity",
+      "oracle": 6,
+      "result": {
+        "dtype": "int8",
+        "python_type": "numpy.int8",
+        "repr": "6",
+        "value": 6
+      },
+      "split": "heldout",
+      "warnings": []
+    }
+  ],
+  "source_and_protocol_unchanged": true,
+  "source_sha256": {
+    "numpy126/requirements.txt": "e77e7045d01a9431264f9262c6b199d8e7988c139276a5266a3cf689588ad66e",
+    "numpy200/requirements.txt": "5e7cb66d2a3374454132a5ff73596f40061357a52fe40d3f100840077d8cc547",
+    "run.py": "8cf1e08e826ddd0530784e7c7b7c700732eb268d8b1c80f9e87522e4c723e1ce",
+    "worker.py": "61bc20c29bd2481dcfd9aaf720d31d345249e3094af94713d4d05c145856aa48"
+  },
+  "summary": {
+    "build": {
+      "control_int64_array_sum": {
+        "cases": 2,
+        "correct": 2,
+        "errors": 0,
+        "warning_rows": 0
+      },
+      "control_int8_identity": {
+        "cases": 2,
+        "correct": 2,
+        "errors": 0,
+        "warning_rows": 0
+      },
+      "explicit_widening_repair": {
+        "cases": 2,
+        "correct": 2,
+        "errors": 0,
+        "warning_rows": 0
+      },
+      "saved_mixed_scalar": {
+        "cases": 2,
+        "correct": 2,
+        "errors": 0,
+        "warning_rows": 0
+      }
+    },
+    "heldout": {
+      "control_int64_array_sum": {
+        "cases": 6,
+        "correct": 6,
+        "errors": 0,
+        "warning_rows": 0
+      },
+      "control_int8_identity": {
+        "cases": 6,
+        "correct": 6,
+        "errors": 0,
+        "warning_rows": 0
+      },
+      "explicit_widening_repair": {
+        "cases": 6,
+        "correct": 6,
+        "errors": 0,
+        "warning_rows": 0
+      },
+      "saved_mixed_scalar": {
+        "cases": 6,
+        "correct": 6,
+        "errors": 0,
+        "warning_rows": 0
+      }
+    }
+  }
+}

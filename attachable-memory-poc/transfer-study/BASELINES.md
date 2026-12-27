@@ -60,25 +60,49 @@ The store directory is chosen by the caller. Use a temporary directory or an ign
 
 ## Installation and verification
 
-From the PoC root, create an isolated Python 3.12 environment and install the pinned requirements:
+The setup commands require `uv` and Git. From the PoC root, create an isolated Python 3.12 environment and install the pinned requirements:
 
 ```sh
-uv venv --python 3.12 transfer-study/.venv
+uv venv --python 3.12.14 transfer-study/.venv
 uv pip install --python transfer-study/.venv/bin/python -r transfer-study/requirements.txt
 ```
 
-Populate the small local model cache once, before importing `baselines`. This setup downloads public model files only, not task data:
+Populate the small local model cache once, before importing `baselines`. This setup downloads public model files at the exact retained revisions and checks every file against the committed clean receipt. FastEmbed's Mem0 provider does not expose a revision option, so the snippet binds the `main` references **inside this isolated cache only** to those pinned snapshots. Task replay then stays offline:
 
 ```sh
-FASTEMBED_CACHE_PATH="$PWD/transfer-study/.venv/fastembed-cache" HF_HUB_DISABLE_TELEMETRY=1 \
+HF_HUB_OFFLINE=0 HF_HUB_DISABLE_TELEMETRY=1 \
 transfer-study/.venv/bin/python - <<'PY'
-from fastembed import TextEmbedding, SparseTextEmbedding
-TextEmbedding("BAAI/bge-small-en-v1.5", providers=["CPUExecutionProvider"], threads=1)
-SparseTextEmbedding("Qdrant/bm25")
+from pathlib import Path
+import hashlib
+import json
+from huggingface_hub import snapshot_download
+
+cache = Path("transfer-study/.venv/fastembed-cache").resolve()
+expected = json.loads(Path("transfer-study/evidence/external-candidates.json").read_text())["provenance"]["models"]["files"]
+assets = [
+    ("Qdrant/bge-small-en-v1.5-onnx-Q", "aa8f8b060edb00e03bfdd08813a2949946c8ba55"),
+    ("Qdrant/bm25", "22b8d2af71a76161e18dd432d2cee0eefa66e412"),
+]
+for repository, revision in assets:
+    folder = "models--" + repository.replace("/", "--")
+    prefix = f"{folder}/snapshots/{revision}/"
+    filenames = [name[len(prefix):] for name in expected if name.startswith(prefix)]
+    snapshot = Path(snapshot_download(repository, revision=revision,
+                    cache_dir=str(cache), allow_patterns=filenames))
+    assert snapshot.name == revision
+    for filename in filenames:
+        data = (snapshot / filename).read_bytes()
+        recorded = expected[prefix + filename]
+        assert len(data) == recorded["bytes"]
+        assert hashlib.sha256(data).hexdigest() == recorded["sha256"]
+    references = cache / folder / "refs"
+    references.mkdir(exist_ok=True)
+    (references / "main").write_text(revision)
+print("Pinned embedding assets verified")
 PY
 ```
 
-The upstream aliases can change. Before a new experiment, compare `model_provenance()` with the revisions and weight hash above; a different snapshot is a different configuration and must be recorded, not silently treated as the original run.
+This is public model-asset download only; no task data is sent. The installed package versions are pinned, but the requirements file is not a wheel-hash lock or a signed supply-chain attestation. `model_provenance()` records the files actually present. A different package build or snapshot is a different configuration and must be recorded, not silently treated as the original run.
 
 Importing `baselines` disables Mem0 and LangSmith telemetry, sets Hugging Face offline mode, and points model caches and Mem0's auxiliary home to the ignored environment directory. Constructors and all task operations were tested with `socket.socket.connect` patched to reject any connection; **zero connection attempts** occurred. This check is a test of this pinned configuration, not a general claim about every provider or future release.
 
@@ -88,5 +112,14 @@ PYTHONDONTWRITEBYTECODE=1 transfer-study/.venv/bin/python \
 ```
 
 All four integration tests passed on 2026-12-27, each exercising both real systems: exact nested JSON round-trip, explicit updates and retained dependent notes; native semantic retrieval and stable update identity; reopen/namespaces/delete/reinsert; invalid JSON/limits failing closed. This is functional integration evidence, not model-quality evidence. The dense embedder truncates inputs at 512 tokens; long procedure documents can lose retrieval features even though the exact stored JSON remains available.
+
+Generate a new candidate receipt with the real stores and all three application policies:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 transfer-study/.venv/bin/python \
+  transfer-study/external_candidates.py --output /tmp/new-external-candidates.json
+```
+
+The destination must not already exist. The script resets all three families before every case, records its protocol before replay, verifies stored state, blocks socket connections, and keeps databases in a temporary directory. The main candidates use explicit public-family routing; separate native semantic diagnostics use only family and public request. The diagnostics have three unique queries over three notes plus source bindings, repeated across 36 conditions per system. They do not measure broad retrieval quality. Per-case `update_seconds` is repeated in the three policy rows for joining; use `case_receipts` when summing actual update cost.
 
 No old `.nmem` source files, model weights, or existing MLX environment were changed. The task runner must report storage/retrieval preparation cost separately from LLM execution, and preserve the distinction between this explicit-write configuration and a full system that learns or revises its own memories.

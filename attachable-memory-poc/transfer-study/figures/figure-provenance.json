@@ -1,0 +1,41 @@
+{
+  "source_date": "27 Dec 2026",
+  "analysis_sha256": "8d0b10c3f8e69292be4079cb2c85bd248d684bbe3014f4423d68f05ccd8c013a",
+  "plot_script_sha256": "8560076e058b83356bf53afe5cd0e144b6002c8480371db4c52b5df4f83f7fd3",
+  "matplotlib_version": "3.11.2",
+  "files": [
+    "transfer-overview.svg",
+    "transfer-overview.pdf",
+    "transfer-overview.png",
+    "transfer-conditions.svg",
+    "transfer-conditions.pdf",
+    "transfer-conditions.png"
+  ],
+  "formats": [
+    "svg",
+    "pdf",
+    "png"
+  ],
+  "png_dpi": 180,
+  "units": "36 paired condition cases/policy/model; six independent inputs/model",
+  "shared_traces": true,
+  "confidence_intervals": false,
+  "models": {
+    "Qwen3-14B": {
+      "run": "heldout-qwen3-14b",
+      "split": "heldout",
+      "completed": true,
+      "unique_episodes": 96,
+      "actual_model_calls": 238,
+      "independent_instances": 6
+    },
+    "Tacit-4B": {
+      "run": "heldout-tacit-4b",
+      "split": "heldout",
+      "completed": true,
+      "unique_episodes": 96,
+      "actual_model_calls": 286,
+      "independent_instances": 6
+    }
+  }
+}

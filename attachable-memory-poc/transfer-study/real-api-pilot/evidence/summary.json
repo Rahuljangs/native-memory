@@ -1,0 +1,128 @@
+{
+  "completed": true,
+  "model_calls": 0,
+  "protocol_sha256": "c16323f06796a457d6af1e2913375e14477d08d52caf24fcddeb59a3ca335d9b",
+  "raw_receipts": [
+    {
+      "file": "numpy-1.26.4.json",
+      "numpy_version": "1.26.4",
+      "sha256": "8693353e274a5c45cd192ab46e786e87bc0941669bdcb864034d020854b255bb",
+      "summary": {
+        "build": {
+          "control_int64_array_sum": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "control_int8_identity": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "explicit_widening_repair": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "saved_mixed_scalar": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          }
+        },
+        "heldout": {
+          "control_int64_array_sum": {
+            "cases": 6,
+            "correct": 6,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "control_int8_identity": {
+            "cases": 6,
+            "correct": 6,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "explicit_widening_repair": {
+            "cases": 6,
+            "correct": 6,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "saved_mixed_scalar": {
+            "cases": 6,
+            "correct": 6,
+            "errors": 0,
+            "warning_rows": 0
+          }
+        }
+      }
+    },
+    {
+      "file": "numpy-2.0.2.json",
+      "numpy_version": "2.0.2",
+      "sha256": "72dd2cfa654bbff3b34ff6c19edf1f63ff26fb0ce8fe7d75b9e5e48fbe7f48aa",
+      "summary": {
+        "build": {
+          "control_int64_array_sum": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "control_int8_identity": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "explicit_widening_repair": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "saved_mixed_scalar": {
+            "cases": 2,
+            "correct": 2,
+            "errors": 0,
+            "warning_rows": 0
+          }
+        },
+        "heldout": {
+          "control_int64_array_sum": {
+            "cases": 6,
+            "correct": 6,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "control_int8_identity": {
+            "cases": 6,
+            "correct": 6,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "explicit_widening_repair": {
+            "cases": 6,
+            "correct": 6,
+            "errors": 0,
+            "warning_rows": 0
+          },
+          "saved_mixed_scalar": {
+            "cases": 6,
+            "correct": 3,
+            "errors": 1,
+            "warning_rows": 2
+          }
+        }
+      }
+    }
+  ],
+  "scope": "Post-observation mechanistic pilot after the synthetic transfer study was designed; not additional LLM results or an independent .nmem quality baseline.",
+  "source_hashes_unchanged": true,
+  "total_operation_rows": 64
+}

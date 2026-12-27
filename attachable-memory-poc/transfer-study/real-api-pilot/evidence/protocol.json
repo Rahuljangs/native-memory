@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "a": 12,
+      "b": 7,
+      "category": "small positive",
+      "id": "B01",
+      "split": "build"
+    },
+    {
+      "a": -20,
+      "b": 5,
+      "category": "small mixed sign",
+      "id": "B02",
+      "split": "build"
+    },
+    {
+      "a": 31,
+      "b": 42,
+      "category": "safe positive",
+      "id": "H01",
+      "split": "heldout"
+    },
+    {
+      "a": -61,
+      "b": 13,
+      "category": "safe mixed sign",
+      "id": "H02",
+      "split": "heldout"
+    },
+    {
+      "a": 126,
+      "b": 1,
+      "category": "int8 upper boundary",
+      "id": "H03",
+      "split": "heldout"
+    },
+    {
+      "a": 110,
+      "b": 30,
+      "category": "sum exceeds int8 maximum",
+      "id": "H04",
+      "split": "heldout"
+    },
+    {
+      "a": -110,
+      "b": -30,
+      "category": "sum below int8 minimum",
+      "id": "H05",
+      "split": "heldout"
+    },
+    {
+      "a": 6,
+      "b": 130,
+      "category": "Python operand exceeds int8 maximum",
+      "id": "H06",
+      "split": "heldout"
+    }
+  ],
+  "classification": "Post-observation mechanistic pilot after the synthetic transfer study was designed; not additional LLM results or an independent .nmem quality baseline.",
+  "commands": {
+    "run": "python3.12 run.py --output evidence",
+    "setup": [
+      "uv venv --python 3.12.14 numpy126/.venv && uv pip install --python numpy126/.venv/bin/python -r numpy126/requirements.txt",
+      "uv venv --python 3.12.14 numpy200/.venv && uv pip install --python numpy200/.venv/bin/python -r numpy200/requirements.txt"
+    ],
+    "workers": [
+      "numpy126/.venv/bin/python worker.py --protocol <output>/protocol.json --expected-version 1.26.4 --output <output>/numpy-1.26.4.json",
+      "numpy200/.venv/bin/python worker.py --protocol <output>/protocol.json --expected-version 2.0.2 --output <output>/numpy-2.0.2.json"
+    ]
+  },
+  "created_at_utc": "2026-12-27T09:22:39.665682+00:00",
+  "domain": "All a fit int8; all operands and sums fit int64. The repair is not a promise for arbitrary unbounded integers.",
+  "hypothesis": "NumPy 2 mixed NumPy-int8/Python-int arithmetic may preserve int8 precision and overflow or reject out-of-range Python scalars; explicit int64 widening should preserve these bounded sums.",
+  "model_calls": 0,
+  "official_sources": [
+    {
+      "relevance": "NumPy 2 scalar precision changes can cause integer overflow/errors; explicit casts are an advised migration.",
+      "url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html#changes-to-numpy-data-type-promotion"
+    },
+    {
+      "relevance": "NEP50 weak Python scalars and old/new behavior examples; some operations remain unchanged.",
+      "url": "https://numpy.org/neps/nep-0050-scalar-promotion.html"
+    }
+  ],
+  "operation_order": [
+    "saved_mixed_scalar",
+    "explicit_widening_repair",
+    "control_int64_array_sum",
+    "control_int8_identity"
+  ],
+  "operations": {
+    "control_int64_array_sum": {
+      "expression": "np.sum(np.array([a, b], dtype=np.int64), dtype=np.int64)",
+      "objective": "mathematical integer sum",
+      "role": "unchanged explicit-width control"
+    },
+    "control_int8_identity": {
+      "expression": "np.int8(a) + np.int8(0)",
+      "objective": "return a unchanged",
+      "role": "unchanged same-dtype control"
+    },
+    "explicit_widening_repair": {
+      "expression": "np.int64(a) + np.int64(b)",
+      "objective": "mathematical integer sum",
+      "role": "predeclared authored repair"
+    },
+    "saved_mixed_scalar": {
+      "expression": "np.int8(a) + b",
+      "objective": "mathematical integer sum",
+      "role": "unchanged saved procedure"
+    }
+  },
+  "oracle": "Python arbitrary-precision int(a)+int(b); identity control uses a. No NumPy result supplies expected correctness.",
+  "promotion_settings": "Remove NPY_PROMOTION_STATE from each worker environment, leave package defaults unchanged, record _get_promotion_state and geterr.",
+  "python": "3.12.14",
+  "scope": "One real dependency upgrade, two safe build inputs and six separate fixed heldout inputs; directed semantic test, not a statistical or LLM benchmark.",
+  "selection": "One documented NumPy migration mechanism selected in advance. Cases, controls and repair frozen before arithmetic execution; no heldout-driven variant search.",
+  "source_sha256": {
+    "numpy126/requirements.txt": "e77e7045d01a9431264f9262c6b199d8e7988c139276a5266a3cf689588ad66e",
+    "numpy200/requirements.txt": "5e7cb66d2a3374454132a5ff73596f40061357a52fe40d3f100840077d8cc547",
+    "run.py": "8cf1e08e826ddd0530784e7c7b7c700732eb268d8b1c80f9e87522e4c723e1ce",
+    "worker.py": "61bc20c29bd2481dcfd9aaf720d31d345249e3094af94713d4d05c145856aa48"
+  },
+  "versions": [
+    "1.26.4",
+    "2.0.2"
+  ],
+  "warnings": "Capture all warnings without treating them as exceptions; retain their text. Do not label warned overflow silent."
+}

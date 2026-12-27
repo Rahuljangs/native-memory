@@ -27,3 +27,20 @@ jobs:
       - name: Procedure transfer fixture checks
         working-directory: attachable-memory-poc
         run: python -S -m unittest discover -s transfer-study -p test_fixtures.py -v
+      - name: Procedure transfer receipt verifier tests
+        working-directory: attachable-memory-poc
+        run: python -S -m unittest discover -s transfer-study -p test_verify_transfer.py -v
+      - name: Verify recorded procedure transfer evidence
+        working-directory: attachable-memory-poc
+        run: >-
+          python -S transfer-study/verify_transfer.py
+          --run transfer-study/evidence/calibration-v3-qwen3-14b
+          --run transfer-study/evidence/calibration-tacit-4b
+          --run transfer-study/evidence/heldout-qwen3-14b
+          --run transfer-study/evidence/heldout-tacit-4b
+          --output /tmp/nmem-transfer-analysis.json
+      - name: Verify recorded real NumPy upgrade evidence
+        working-directory: attachable-memory-poc
+        run: >-
+          python -S transfer-study/real-api-pilot/verify.py
+          --directory transfer-study/real-api-pilot/evidence
