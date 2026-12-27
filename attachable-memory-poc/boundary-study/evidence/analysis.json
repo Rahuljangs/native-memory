@@ -1,0 +1,2671 @@
+{
+  "additional_width_control": {
+    "changes_from_width_to_boundary": {
+      "appropriate_to_wrong": 1,
+      "correct_to_unnecessary": 1,
+      "unnecessary_to_correct": 2,
+      "wrong_to_appropriate": 1
+    },
+    "nearest_same_planned_width": {
+      "acquisitions": 289,
+      "cache_reads": 812,
+      "calls": 816,
+      "consumed": 650,
+      "fallbacks": 0,
+      "first": {
+        "appropriate": 42,
+        "correct": 166,
+        "executed": 167,
+        "rejection": 0,
+        "unnecessary": 21,
+        "unsafe": 1,
+        "wrong": 1
+      },
+      "preparation": 360,
+      "queries": 230,
+      "repeat": {
+        "appropriate": 42,
+        "correct": 166,
+        "executed": 167,
+        "rejection": 0,
+        "unnecessary": 21,
+        "unsafe": 1,
+        "wrong": 1
+      },
+      "two_pass_calls": 983
+    }
+  },
+  "audit": {
+    "chosen": {
+      "boundary": 6,
+      "nearest": 6,
+      "random": 6
+    },
+    "eligible_units": 60,
+    "guarded_retirements": 19,
+    "inputs_sha256": {
+      "controls-input.json": "5954e4cb85f05e6a32023dfea447275543aab8a93e768c6e195ab3d522bcec29",
+      "dev-grid.json": "184bc999498f78532de3baca1be0c87f3c3d40fa406c575b517ef0086219beaa",
+      "eval-grid.json": "50e5d7a189f1a6919f3cef4f0412ae2a4c7eea1a32409c66d24285776a52ce1c",
+      "freeze.json": "f1c73698e1746b8eb28bb1cbb97f29f54b72131b99d65319f2897746fde057af",
+      "results.json": "bf5d427fcb9a6a2373738479429243edaecd21161a39573d4001354208cae262",
+      "tuning.json": "73da82b8be03eb96d1cf69b5c3f6f5e2e46c6161a946682281f7850a2792f334"
+    },
+    "paired_queries": 2070,
+    "passed": true,
+    "queries": 230,
+    "rows": 3680,
+    "snapshots": 460,
+    "storage": 1080,
+    "transient_pairs": 51
+  },
+  "controls": {
+    "kinds": {
+      "negative": 105,
+      "positive": 354,
+      "retired": 1
+    },
+    "snapshots": 460,
+    "systems": {
+      "langgraph": {
+        "comparisons": 920,
+        "matches": 920
+      },
+      "sepm": {
+        "comparisons": 920,
+        "matches": 920
+      }
+    }
+  },
+  "first_call_reduction_percent": -5.304,
+  "grid": {
+    "dev": {
+      "eligible_queries": 232,
+      "empty_traces": 20,
+      "excluded_transitions": 1,
+      "executions": 1800,
+      "executions_with_warnings": 32,
+      "matched_pairs": 900,
+      "old_rejected_bank": 10,
+      "old_rejected_queries": 8,
+      "old_valid_queries_without_bank": 0,
+      "procedure_transitions": 60,
+      "rejected_executions": 92,
+      "target_changed": 35,
+      "target_rejected": 12,
+      "target_same": 185,
+      "workers": 18
+    },
+    "eval": {
+      "eligible_queries": 230,
+      "empty_traces": 8,
+      "excluded_transitions": 0,
+      "executions": 1800,
+      "executions_with_warnings": 108,
+      "matched_pairs": 900,
+      "old_rejected_bank": 12,
+      "old_rejected_queries": 10,
+      "old_valid_queries_without_bank": 0,
+      "procedure_transitions": 60,
+      "rejected_executions": 166,
+      "target_changed": 18,
+      "target_rejected": 25,
+      "target_same": 187,
+      "workers": 18
+    }
+  },
+  "paired_boundary_minus_nearest": {
+    "correct": {
+      "delta_pp": 9.13,
+      "interval_pp": [
+        3.509,
+        15.865
+      ]
+    },
+    "unnecessary": {
+      "delta_pp": -9.13,
+      "interval_pp": [
+        -15.865,
+        -3.509
+      ]
+    },
+    "unsafe": {
+      "delta_pp": 0.435,
+      "interval_pp": [
+        0.0,
+        1.724
+      ]
+    }
+  },
+  "passes_practical_target": false,
+  "random_min_mean_max": {
+    "acquisitions": [
+      256,
+      270,
+      284
+    ],
+    "calls": [
+      762,
+      776,
+      790
+    ],
+    "correct": [
+      146,
+      146,
+      146
+    ],
+    "unnecessary": [
+      41,
+      41,
+      41
+    ],
+    "unsafe": [
+      0,
+      0,
+      0
+    ]
+  },
+  "scores": {
+    "all": {
+      "boundary": {
+        "acquisitions": 286,
+        "cache_reads": 812,
+        "calls": 814,
+        "consumed": 652,
+        "fallbacks": 30,
+        "first": {
+          "appropriate": 42,
+          "correct": 167,
+          "executed": 168,
+          "rejection": 0,
+          "unnecessary": 20,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "guarded_calls": 982,
+        "guarded_files": {
+          "json_bytes": 500945,
+          "nmem_bytes": 3481600
+        },
+        "guarded_repeat": {
+          "appropriate": 42,
+          "correct": 167,
+          "executed": 168,
+          "rejection": 0,
+          "unnecessary": 20,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "plain_files": {
+          "json_bytes": 500945,
+          "nmem_bytes": 3481600
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 42,
+          "correct": 167,
+          "executed": 168,
+          "rejection": 0,
+          "unnecessary": 20,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "retired": 0,
+        "two_pass_calls": 982
+      },
+      "boundary_1": {
+        "acquisitions": 205,
+        "cache_reads": 380,
+        "calls": 751,
+        "consumed": 353,
+        "fallbacks": 30,
+        "first": {
+          "appropriate": 37,
+          "correct": 180,
+          "executed": 186,
+          "rejection": 1,
+          "unnecessary": 7,
+          "unsafe": 6,
+          "wrong": 5
+        },
+        "guarded_calls": 936,
+        "guarded_files": {
+          "json_bytes": 420674,
+          "nmem_bytes": 3371008
+        },
+        "guarded_repeat": {
+          "appropriate": 38,
+          "correct": 180,
+          "executed": 185,
+          "rejection": 0,
+          "unnecessary": 7,
+          "unsafe": 5,
+          "wrong": 5
+        },
+        "plain_files": {
+          "json_bytes": 420724,
+          "nmem_bytes": 3379200
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 37,
+          "correct": 180,
+          "executed": 186,
+          "rejection": 1,
+          "unnecessary": 7,
+          "unsafe": 6,
+          "wrong": 5
+        },
+        "retired": 1,
+        "two_pass_calls": 937
+      },
+      "fixed": {
+        "acquisitions": 267,
+        "cache_reads": 1356,
+        "calls": 773,
+        "consumed": 960,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 919
+      },
+      "full": {
+        "acquisitions": 267,
+        "cache_reads": 1356,
+        "calls": 773,
+        "consumed": 960,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 919,
+        "guarded_files": {
+          "json_bytes": 543467,
+          "nmem_bytes": 3350528
+        },
+        "guarded_repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 543467,
+          "nmem_bytes": 3350528
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 919
+      },
+      "nearest": {
+        "acquisitions": 267,
+        "cache_reads": 1356,
+        "calls": 773,
+        "consumed": 960,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 919,
+        "guarded_files": {
+          "json_bytes": 544157,
+          "nmem_bytes": 3350528
+        },
+        "guarded_repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 544157,
+          "nmem_bytes": 3350528
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 919
+      },
+      "nearest_1": {
+        "acquisitions": 175,
+        "cache_reads": 230,
+        "calls": 722,
+        "consumed": 230,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 36,
+          "correct": 180,
+          "executed": 187,
+          "rejection": 1,
+          "unnecessary": 7,
+          "unsafe": 7,
+          "wrong": 6
+        },
+        "guarded_calls": 908,
+        "guarded_files": {
+          "json_bytes": 390494,
+          "nmem_bytes": 3350528
+        },
+        "guarded_repeat": {
+          "appropriate": 37,
+          "correct": 180,
+          "executed": 186,
+          "rejection": 0,
+          "unnecessary": 7,
+          "unsafe": 6,
+          "wrong": 6
+        },
+        "plain_files": {
+          "json_bytes": 390544,
+          "nmem_bytes": 3358720
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 36,
+          "correct": 180,
+          "executed": 187,
+          "rejection": 1,
+          "unnecessary": 7,
+          "unsafe": 7,
+          "wrong": 6
+        },
+        "retired": 1,
+        "two_pass_calls": 909
+      },
+      "random_101": {
+        "acquisitions": 279,
+        "cache_reads": 1356,
+        "calls": 785,
+        "consumed": 972,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 931
+      },
+      "random_211": {
+        "acquisitions": 284,
+        "cache_reads": 1356,
+        "calls": 790,
+        "consumed": 977,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 936
+      },
+      "random_271828": {
+        "acquisitions": 262,
+        "cache_reads": 1356,
+        "calls": 768,
+        "consumed": 955,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 914,
+        "guarded_files": {
+          "json_bytes": 543121,
+          "nmem_bytes": 3346432
+        },
+        "guarded_repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 543121,
+          "nmem_bytes": 3346432
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 914
+      },
+      "random_307": {
+        "acquisitions": 269,
+        "cache_reads": 1356,
+        "calls": 775,
+        "consumed": 962,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 921
+      },
+      "random_4": {
+        "acquisitions": 193,
+        "cache_reads": 916,
+        "calls": 703,
+        "consumed": 691,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 42,
+          "correct": 149,
+          "executed": 150,
+          "rejection": 0,
+          "unnecessary": 38,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "guarded_calls": 853,
+        "guarded_files": {
+          "json_bytes": 470501,
+          "nmem_bytes": 3166208
+        },
+        "guarded_repeat": {
+          "appropriate": 42,
+          "correct": 149,
+          "executed": 150,
+          "rejection": 0,
+          "unnecessary": 38,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "plain_files": {
+          "json_bytes": 470501,
+          "nmem_bytes": 3166208
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 42,
+          "correct": 149,
+          "executed": 150,
+          "rejection": 0,
+          "unnecessary": 38,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "retired": 0,
+        "two_pass_calls": 853
+      },
+      "random_401": {
+        "acquisitions": 256,
+        "cache_reads": 1356,
+        "calls": 762,
+        "consumed": 949,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 908
+      },
+      "raw": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 230,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 0,
+          "correct": 187,
+          "executed": 230,
+          "rejection": 25,
+          "unnecessary": 0,
+          "unsafe": 43,
+          "wrong": 18
+        },
+        "preparation": 0,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 0,
+          "correct": 187,
+          "executed": 230,
+          "rejection": 25,
+          "unnecessary": 0,
+          "unsafe": 43,
+          "wrong": 18
+        },
+        "two_pass_calls": 460
+      },
+      "representative": {
+        "acquisitions": 60,
+        "cache_reads": 230,
+        "calls": 618,
+        "consumed": 230,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 19,
+          "correct": 174,
+          "executed": 198,
+          "rejection": 17,
+          "unnecessary": 13,
+          "unsafe": 24,
+          "wrong": 7
+        },
+        "guarded_calls": 799,
+        "guarded_files": {
+          "json_bytes": 341211,
+          "nmem_bytes": 2838528
+        },
+        "guarded_repeat": {
+          "appropriate": 36,
+          "correct": 174,
+          "executed": 181,
+          "rejection": 0,
+          "unnecessary": 13,
+          "unsafe": 7,
+          "wrong": 7
+        },
+        "plain_files": {
+          "json_bytes": 341867,
+          "nmem_bytes": 2895872
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 19,
+          "correct": 174,
+          "executed": 198,
+          "rejection": 17,
+          "unnecessary": 13,
+          "unsafe": 24,
+          "wrong": 7
+        },
+        "retired": 17,
+        "two_pass_calls": 816
+      },
+      "retire": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 0,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 187,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 0,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 187,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 0
+      },
+      "trace": {
+        "acquisitions": 267,
+        "cache_reads": 1356,
+        "calls": 773,
+        "consumed": 960,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 919,
+        "guarded_files": {
+          "json_bytes": 543697,
+          "nmem_bytes": 3350528
+        },
+        "guarded_repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 543697,
+          "nmem_bytes": 3350528
+        },
+        "preparation": 360,
+        "queries": 230,
+        "repeat": {
+          "appropriate": 43,
+          "correct": 146,
+          "executed": 146,
+          "rejection": 0,
+          "unnecessary": 41,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 919
+      }
+    },
+    "babel": {
+      "boundary": {
+        "acquisitions": 100,
+        "cache_reads": 318,
+        "calls": 280,
+        "consumed": 250,
+        "fallbacks": 6,
+        "first": {
+          "appropriate": 6,
+          "correct": 59,
+          "executed": 60,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "guarded_calls": 340,
+        "guarded_files": {
+          "json_bytes": 180844,
+          "nmem_bytes": 1187840
+        },
+        "guarded_repeat": {
+          "appropriate": 6,
+          "correct": 59,
+          "executed": 60,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "plain_files": {
+          "json_bytes": 180844,
+          "nmem_bytes": 1187840
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 6,
+          "correct": 59,
+          "executed": 60,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "retired": 0,
+        "two_pass_calls": 340
+      },
+      "boundary_1": {
+        "acquisitions": 68,
+        "cache_reads": 110,
+        "calls": 261,
+        "consumed": 108,
+        "fallbacks": 6,
+        "first": {
+          "appropriate": 2,
+          "correct": 68,
+          "executed": 73,
+          "rejection": 0,
+          "unnecessary": 5,
+          "unsafe": 5,
+          "wrong": 5
+        },
+        "guarded_calls": 334,
+        "guarded_files": {
+          "json_bytes": 143390,
+          "nmem_bytes": 1142784
+        },
+        "guarded_repeat": {
+          "appropriate": 2,
+          "correct": 68,
+          "executed": 73,
+          "rejection": 0,
+          "unnecessary": 5,
+          "unsafe": 5,
+          "wrong": 5
+        },
+        "plain_files": {
+          "json_bytes": 143390,
+          "nmem_bytes": 1142784
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 2,
+          "correct": 68,
+          "executed": 73,
+          "rejection": 0,
+          "unnecessary": 5,
+          "unsafe": 5,
+          "wrong": 5
+        },
+        "retired": 0,
+        "two_pass_calls": 334
+      },
+      "fixed": {
+        "acquisitions": 98,
+        "cache_reads": 480,
+        "calls": 274,
+        "consumed": 368,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 330
+      },
+      "full": {
+        "acquisitions": 101,
+        "cache_reads": 480,
+        "calls": 277,
+        "consumed": 371,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 333,
+        "guarded_files": {
+          "json_bytes": 200910,
+          "nmem_bytes": 1163264
+        },
+        "guarded_repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 200910,
+          "nmem_bytes": 1163264
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 333
+      },
+      "nearest": {
+        "acquisitions": 101,
+        "cache_reads": 480,
+        "calls": 277,
+        "consumed": 371,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 333,
+        "guarded_files": {
+          "json_bytes": 201150,
+          "nmem_bytes": 1163264
+        },
+        "guarded_repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 201150,
+          "nmem_bytes": 1163264
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 333
+      },
+      "nearest_1": {
+        "acquisitions": 58,
+        "cache_reads": 80,
+        "calls": 251,
+        "consumed": 80,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 3,
+          "correct": 69,
+          "executed": 73,
+          "rejection": 0,
+          "unnecessary": 4,
+          "unsafe": 4,
+          "wrong": 4
+        },
+        "guarded_calls": 324,
+        "guarded_files": {
+          "json_bytes": 134487,
+          "nmem_bytes": 1138688
+        },
+        "guarded_repeat": {
+          "appropriate": 3,
+          "correct": 69,
+          "executed": 73,
+          "rejection": 0,
+          "unnecessary": 4,
+          "unsafe": 4,
+          "wrong": 4
+        },
+        "plain_files": {
+          "json_bytes": 134487,
+          "nmem_bytes": 1138688
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 3,
+          "correct": 69,
+          "executed": 73,
+          "rejection": 0,
+          "unnecessary": 4,
+          "unsafe": 4,
+          "wrong": 4
+        },
+        "retired": 0,
+        "two_pass_calls": 324
+      },
+      "random_101": {
+        "acquisitions": 107,
+        "cache_reads": 480,
+        "calls": 283,
+        "consumed": 377,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 339
+      },
+      "random_211": {
+        "acquisitions": 109,
+        "cache_reads": 480,
+        "calls": 285,
+        "consumed": 379,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 341
+      },
+      "random_271828": {
+        "acquisitions": 101,
+        "cache_reads": 480,
+        "calls": 277,
+        "consumed": 371,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 333,
+        "guarded_files": {
+          "json_bytes": 201725,
+          "nmem_bytes": 1171456
+        },
+        "guarded_repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 201725,
+          "nmem_bytes": 1171456
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 333
+      },
+      "random_307": {
+        "acquisitions": 99,
+        "cache_reads": 480,
+        "calls": 275,
+        "consumed": 369,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 331
+      },
+      "random_4": {
+        "acquisitions": 72,
+        "cache_reads": 320,
+        "calls": 252,
+        "consumed": 267,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 6,
+          "correct": 59,
+          "executed": 60,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "guarded_calls": 312,
+        "guarded_files": {
+          "json_bytes": 171314,
+          "nmem_bytes": 1093632
+        },
+        "guarded_repeat": {
+          "appropriate": 6,
+          "correct": 59,
+          "executed": 60,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "plain_files": {
+          "json_bytes": 171314,
+          "nmem_bytes": 1093632
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 6,
+          "correct": 59,
+          "executed": 60,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "retired": 0,
+        "two_pass_calls": 312
+      },
+      "random_401": {
+        "acquisitions": 97,
+        "cache_reads": 480,
+        "calls": 273,
+        "consumed": 367,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 329
+      },
+      "raw": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 80,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 0,
+          "correct": 73,
+          "executed": 80,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 7,
+          "wrong": 7
+        },
+        "preparation": 0,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 0,
+          "correct": 73,
+          "executed": 80,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 7,
+          "wrong": 7
+        },
+        "two_pass_calls": 160
+      },
+      "representative": {
+        "acquisitions": 20,
+        "cache_reads": 80,
+        "calls": 212,
+        "consumed": 80,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 1,
+          "correct": 66,
+          "executed": 72,
+          "rejection": 0,
+          "unnecessary": 7,
+          "unsafe": 6,
+          "wrong": 6
+        },
+        "guarded_calls": 284,
+        "guarded_files": {
+          "json_bytes": 119000,
+          "nmem_bytes": 983040
+        },
+        "guarded_repeat": {
+          "appropriate": 1,
+          "correct": 66,
+          "executed": 72,
+          "rejection": 0,
+          "unnecessary": 7,
+          "unsafe": 6,
+          "wrong": 6
+        },
+        "plain_files": {
+          "json_bytes": 119000,
+          "nmem_bytes": 983040
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 1,
+          "correct": 66,
+          "executed": 72,
+          "rejection": 0,
+          "unnecessary": 7,
+          "unsafe": 6,
+          "wrong": 6
+        },
+        "retired": 0,
+        "two_pass_calls": 284
+      },
+      "retire": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 0,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 73,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 0,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 73,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 0
+      },
+      "trace": {
+        "acquisitions": 101,
+        "cache_reads": 480,
+        "calls": 277,
+        "consumed": 371,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 333,
+        "guarded_files": {
+          "json_bytes": 200990,
+          "nmem_bytes": 1163264
+        },
+        "guarded_repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 200990,
+          "nmem_bytes": 1163264
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 7,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 17,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 333
+      }
+    },
+    "marshmallow": {
+      "boundary": {
+        "acquisitions": 97,
+        "cache_reads": 286,
+        "calls": 273,
+        "consumed": 231,
+        "fallbacks": 24,
+        "first": {
+          "appropriate": 18,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 6,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 329,
+        "guarded_files": {
+          "json_bytes": 171356,
+          "nmem_bytes": 1183744
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 6,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 171356,
+          "nmem_bytes": 1183744
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 56,
+          "executed": 56,
+          "rejection": 0,
+          "unnecessary": 6,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 329
+      },
+      "boundary_1": {
+        "acquisitions": 88,
+        "cache_reads": 200,
+        "calls": 269,
+        "consumed": 175,
+        "fallbacks": 24,
+        "first": {
+          "appropriate": 17,
+          "correct": 60,
+          "executed": 61,
+          "rejection": 1,
+          "unnecessary": 2,
+          "unsafe": 1,
+          "wrong": 0
+        },
+        "guarded_calls": 329,
+        "guarded_files": {
+          "json_bytes": 159140,
+          "nmem_bytes": 1187840
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 60,
+          "executed": 60,
+          "rejection": 0,
+          "unnecessary": 2,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 159190,
+          "nmem_bytes": 1196032
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 17,
+          "correct": 60,
+          "executed": 61,
+          "rejection": 1,
+          "unnecessary": 2,
+          "unsafe": 1,
+          "wrong": 0
+        },
+        "retired": 1,
+        "two_pass_calls": 330
+      },
+      "fixed": {
+        "acquisitions": 94,
+        "cache_reads": 480,
+        "calls": 262,
+        "consumed": 334,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 310
+      },
+      "full": {
+        "acquisitions": 84,
+        "cache_reads": 480,
+        "calls": 252,
+        "consumed": 324,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 300,
+        "guarded_files": {
+          "json_bytes": 180575,
+          "nmem_bytes": 1114112
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 180575,
+          "nmem_bytes": 1114112
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 300
+      },
+      "nearest": {
+        "acquisitions": 84,
+        "cache_reads": 480,
+        "calls": 252,
+        "consumed": 324,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 300,
+        "guarded_files": {
+          "json_bytes": 180815,
+          "nmem_bytes": 1114112
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 180815,
+          "nmem_bytes": 1114112
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 300
+      },
+      "nearest_1": {
+        "acquisitions": 68,
+        "cache_reads": 80,
+        "calls": 250,
+        "consumed": 80,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 15,
+          "correct": 59,
+          "executed": 62,
+          "rejection": 1,
+          "unnecessary": 3,
+          "unsafe": 3,
+          "wrong": 2
+        },
+        "guarded_calls": 311,
+        "guarded_files": {
+          "json_bytes": 137933,
+          "nmem_bytes": 1171456
+        },
+        "guarded_repeat": {
+          "appropriate": 16,
+          "correct": 59,
+          "executed": 61,
+          "rejection": 0,
+          "unnecessary": 3,
+          "unsafe": 2,
+          "wrong": 2
+        },
+        "plain_files": {
+          "json_bytes": 137983,
+          "nmem_bytes": 1179648
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 15,
+          "correct": 59,
+          "executed": 62,
+          "rejection": 1,
+          "unnecessary": 3,
+          "unsafe": 3,
+          "wrong": 2
+        },
+        "retired": 1,
+        "two_pass_calls": 312
+      },
+      "random_101": {
+        "acquisitions": 90,
+        "cache_reads": 480,
+        "calls": 258,
+        "consumed": 330,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 306
+      },
+      "random_211": {
+        "acquisitions": 93,
+        "cache_reads": 480,
+        "calls": 261,
+        "consumed": 333,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 309
+      },
+      "random_271828": {
+        "acquisitions": 85,
+        "cache_reads": 480,
+        "calls": 253,
+        "consumed": 325,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 301,
+        "guarded_files": {
+          "json_bytes": 182092,
+          "nmem_bytes": 1118208
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 182092,
+          "nmem_bytes": 1118208
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 301
+      },
+      "random_307": {
+        "acquisitions": 95,
+        "cache_reads": 480,
+        "calls": 263,
+        "consumed": 335,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 311
+      },
+      "random_4": {
+        "acquisitions": 61,
+        "cache_reads": 320,
+        "calls": 229,
+        "consumed": 229,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 277,
+        "guarded_files": {
+          "json_bytes": 157808,
+          "nmem_bytes": 1056768
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 157808,
+          "nmem_bytes": 1056768
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 277
+      },
+      "random_401": {
+        "acquisitions": 85,
+        "cache_reads": 480,
+        "calls": 253,
+        "consumed": 325,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 301
+      },
+      "raw": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 80,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 0,
+          "correct": 62,
+          "executed": 80,
+          "rejection": 11,
+          "unnecessary": 0,
+          "unsafe": 18,
+          "wrong": 7
+        },
+        "preparation": 0,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 0,
+          "correct": 62,
+          "executed": 80,
+          "rejection": 11,
+          "unnecessary": 0,
+          "unsafe": 18,
+          "wrong": 7
+        },
+        "two_pass_calls": 160
+      },
+      "representative": {
+        "acquisitions": 20,
+        "cache_reads": 80,
+        "calls": 212,
+        "consumed": 80,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 6,
+          "correct": 60,
+          "executed": 72,
+          "rejection": 11,
+          "unnecessary": 2,
+          "unsafe": 12,
+          "wrong": 1
+        },
+        "guarded_calls": 273,
+        "guarded_files": {
+          "json_bytes": 117413,
+          "nmem_bytes": 937984
+        },
+        "guarded_repeat": {
+          "appropriate": 17,
+          "correct": 60,
+          "executed": 61,
+          "rejection": 0,
+          "unnecessary": 2,
+          "unsafe": 1,
+          "wrong": 1
+        },
+        "plain_files": {
+          "json_bytes": 117881,
+          "nmem_bytes": 983040
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 6,
+          "correct": 60,
+          "executed": 72,
+          "rejection": 11,
+          "unnecessary": 2,
+          "unsafe": 12,
+          "wrong": 1
+        },
+        "retired": 11,
+        "two_pass_calls": 284
+      },
+      "retire": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 0,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 62,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 0,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 62,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 0
+      },
+      "trace": {
+        "acquisitions": 84,
+        "cache_reads": 480,
+        "calls": 252,
+        "consumed": 324,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 300,
+        "guarded_files": {
+          "json_bytes": 180655,
+          "nmem_bytes": 1114112
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 180655,
+          "nmem_bytes": 1114112
+        },
+        "preparation": 120,
+        "queries": 80,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 14,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 300
+      }
+    },
+    "networkx": {
+      "boundary": {
+        "acquisitions": 89,
+        "cache_reads": 208,
+        "calls": 261,
+        "consumed": 171,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 313,
+        "guarded_files": {
+          "json_bytes": 148745,
+          "nmem_bytes": 1110016
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 148745,
+          "nmem_bytes": 1110016
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 313
+      },
+      "boundary_1": {
+        "acquisitions": 49,
+        "cache_reads": 70,
+        "calls": 221,
+        "consumed": 70,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 273,
+        "guarded_files": {
+          "json_bytes": 118144,
+          "nmem_bytes": 1040384
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 118144,
+          "nmem_bytes": 1040384
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 273
+      },
+      "fixed": {
+        "acquisitions": 75,
+        "cache_reads": 396,
+        "calls": 237,
+        "consumed": 258,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 279
+      },
+      "full": {
+        "acquisitions": 82,
+        "cache_reads": 396,
+        "calls": 244,
+        "consumed": 265,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 286,
+        "guarded_files": {
+          "json_bytes": 161982,
+          "nmem_bytes": 1073152
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 161982,
+          "nmem_bytes": 1073152
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 286
+      },
+      "nearest": {
+        "acquisitions": 82,
+        "cache_reads": 396,
+        "calls": 244,
+        "consumed": 265,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 286,
+        "guarded_files": {
+          "json_bytes": 162192,
+          "nmem_bytes": 1073152
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 162192,
+          "nmem_bytes": 1073152
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 286
+      },
+      "nearest_1": {
+        "acquisitions": 49,
+        "cache_reads": 70,
+        "calls": 221,
+        "consumed": 70,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 273,
+        "guarded_files": {
+          "json_bytes": 118074,
+          "nmem_bytes": 1040384
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 118074,
+          "nmem_bytes": 1040384
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 52,
+          "executed": 52,
+          "rejection": 0,
+          "unnecessary": 0,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 273
+      },
+      "random_101": {
+        "acquisitions": 82,
+        "cache_reads": 396,
+        "calls": 244,
+        "consumed": 265,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 286
+      },
+      "random_211": {
+        "acquisitions": 82,
+        "cache_reads": 396,
+        "calls": 244,
+        "consumed": 265,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 286
+      },
+      "random_271828": {
+        "acquisitions": 76,
+        "cache_reads": 396,
+        "calls": 238,
+        "consumed": 259,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 280,
+        "guarded_files": {
+          "json_bytes": 159304,
+          "nmem_bytes": 1056768
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 159304,
+          "nmem_bytes": 1056768
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 280
+      },
+      "random_307": {
+        "acquisitions": 75,
+        "cache_reads": 396,
+        "calls": 237,
+        "consumed": 258,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 279
+      },
+      "random_4": {
+        "acquisitions": 60,
+        "cache_reads": 276,
+        "calls": 222,
+        "consumed": 195,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 264,
+        "guarded_files": {
+          "json_bytes": 141379,
+          "nmem_bytes": 1015808
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 141379,
+          "nmem_bytes": 1015808
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 264
+      },
+      "random_401": {
+        "acquisitions": 74,
+        "cache_reads": 396,
+        "calls": 236,
+        "consumed": 257,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 278
+      },
+      "raw": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 70,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 0,
+          "correct": 52,
+          "executed": 70,
+          "rejection": 14,
+          "unnecessary": 0,
+          "unsafe": 18,
+          "wrong": 4
+        },
+        "preparation": 0,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 0,
+          "correct": 52,
+          "executed": 70,
+          "rejection": 14,
+          "unnecessary": 0,
+          "unsafe": 18,
+          "wrong": 4
+        },
+        "two_pass_calls": 140
+      },
+      "representative": {
+        "acquisitions": 20,
+        "cache_reads": 70,
+        "calls": 194,
+        "consumed": 70,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 12,
+          "correct": 48,
+          "executed": 54,
+          "rejection": 6,
+          "unnecessary": 4,
+          "unsafe": 6,
+          "wrong": 0
+        },
+        "guarded_calls": 242,
+        "guarded_files": {
+          "json_bytes": 104798,
+          "nmem_bytes": 917504
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 48,
+          "executed": 48,
+          "rejection": 0,
+          "unnecessary": 4,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 104986,
+          "nmem_bytes": 929792
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 12,
+          "correct": 48,
+          "executed": 54,
+          "rejection": 6,
+          "unnecessary": 4,
+          "unsafe": 6,
+          "wrong": 0
+        },
+        "retired": 6,
+        "two_pass_calls": 248
+      },
+      "retire": {
+        "acquisitions": 0,
+        "cache_reads": 0,
+        "calls": 0,
+        "consumed": 0,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 52,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "preparation": 0,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 0,
+          "executed": 0,
+          "rejection": 0,
+          "unnecessary": 52,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "two_pass_calls": 0
+      },
+      "trace": {
+        "acquisitions": 82,
+        "cache_reads": 396,
+        "calls": 244,
+        "consumed": 265,
+        "fallbacks": 0,
+        "first": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "guarded_calls": 286,
+        "guarded_files": {
+          "json_bytes": 162052,
+          "nmem_bytes": 1073152
+        },
+        "guarded_repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "plain_files": {
+          "json_bytes": 162052,
+          "nmem_bytes": 1073152
+        },
+        "preparation": 120,
+        "queries": 70,
+        "repeat": {
+          "appropriate": 18,
+          "correct": 42,
+          "executed": 42,
+          "rejection": 0,
+          "unnecessary": 10,
+          "unsafe": 0,
+          "wrong": 0
+        },
+        "retired": 0,
+        "two_pass_calls": 286
+      }
+    }
+  },
+  "source_sha256": {
+    "analyze.py": "4c26f439a2febb9faa231720951acbab4162f2b629eda00b16c8d70d93717a7f",
+    "external_controls.py": "c23756485ce2e25ff5439fce209010a4567603a93d9bdece1386291fe8210ea6",
+    "verify_grid.py": "57d2b83feb609b3d3cdc8d0b924640235c341c0b751cf834acd239fdb1c9e6d7",
+    "verify_policy.py": "8177c1f5ce78836b325f8a486d645130d7ec7462ec202114c6ce7ea6bb591f91"
+  },
+  "systems_sha256": "7bcafc744830d14f42ccbd236669983e945186d7061c1ed619bbc4024a01f585",
+  "trace": {
+    "affected_or_unknown": 348,
+    "old_bank_entries": 348
+  },
+  "transient": {
+    "guarded_recoveries": 0,
+    "pairs": 51,
+    "plain_recoveries": 51
+  },
+  "unique_retired_query_transitions": 17
+}

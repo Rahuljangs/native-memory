@@ -17,6 +17,8 @@ benefits for the new mechanisms.
 
 The newer [procedure revalidation study](revalidation-study/README.md) adds scoped validation receipts to the same `.nmem` file, standardizes finite tool calls with JSON Schema, and tests real NumPy, pandas and Pydantic upgrades. Its [combined results](revalidation-study/RESULTS.md) retain matched JSON/existing-system controls, shared-probe-cache accounting and supplementary failure cases.
 
+The [six-family upgrade study](boundary-study/README.md) tests input boundary checks and automatic retirement of a failed receipt after reopening the same file. The [results](boundary-study/RESULTS.md) include shared-cache baselines, two live library examples and a separate test of the risk of blocking a successful retry.
+
 ## What the file contains
 
 `.nmem` is a versioned **SQLite application file**, with four tables:

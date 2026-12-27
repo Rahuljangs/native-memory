@@ -63,6 +63,8 @@ Fresh inference with the same compiled facts also scored 62/96. The comparison m
   [four-POC exploration](attachable-memory-poc/EXPLORATION_RESULTS.md) of obsolete
   advice, selected document memory, cache invalidation and worker handoff.
   Synthetic results, negative findings and scope limits are recorded together.
+  The [procedure memory study](attachable-memory-poc/boundary-study/RESULTS.md)
+  tests selective validation and durable failure records across twelve library upgrades.
 
 - [Compiler](decision_memory_compiler/) validates six record schemas, preserves revisions and attaches source IDs to each derived fact.
 - [Decision runtime](decision_memory/) binds a saved prefix to a model, tenant and policy version. It checks the token boundary before scoring new input.

@@ -1,0 +1,191 @@
+{
+  "counts": {
+    "blocked_by_automatic_feedback": 1,
+    "blocked_by_external_postcondition": 1,
+    "downstream_calls": 3,
+    "probe_calls": 3,
+    "selected_examples": 2,
+    "target_calls": 6
+  },
+  "examples": [
+    {
+      "arm": "nearest_1",
+      "assisted": null,
+      "attempts": [
+        {
+          "after_sha256": "6e4cd984ceec9d34b4cc1d6975e559389f06cba643093fa3a96b472a4e5cb3ea",
+          "before_sha256": "0a7f1fff85d203c0e91d63bce86dad713d4b64b421f1ee1728eac25d6b3b4650",
+          "launched": true,
+          "reason": "rejected",
+          "retired": true,
+          "role": "first"
+        },
+        {
+          "after_sha256": "6e4cd984ceec9d34b4cc1d6975e559389f06cba643093fa3a96b472a4e5cb3ea",
+          "before_sha256": "6e4cd984ceec9d34b4cc1d6975e559389f06cba643093fa3a96b472a4e5cb3ea",
+          "launched": false,
+          "reason": "rejected",
+          "retired": true,
+          "role": "automatic_retry"
+        }
+      ],
+      "calls": [
+        {
+          "grid_index": 0,
+          "input": "2022-03-01T14:02:01",
+          "observation": {
+            "accepted": true,
+            "result": "2022-03-01T14:02:01"
+          },
+          "role": "probe"
+        },
+        {
+          "grid_index": 8,
+          "input": "2010-05-03T5:14:05",
+          "observation": {
+            "accepted": false,
+            "error": "ValidationError"
+          },
+          "role": "first"
+        }
+      ],
+      "document_sha256": "bfb1de33ae70710d3e1c1a78929d7c6b43bc63321d844ff4b0dd732df5ceee84",
+      "environment": {
+        "family": "marshmallow",
+        "installed": {
+          "marshmallow": "4.0.1",
+          "packaging": "24.2"
+        },
+        "machine": "arm64",
+        "platform": "Darwin",
+        "python": "3.12.15",
+        "sources_sha256": "39172622cd0d0b0648c193504cad6c21dff5fe4111e8bf2e9372122db45b5f64",
+        "version": "4.0.1"
+      },
+      "index": 8,
+      "probes": [
+        0
+      ],
+      "query": "2010-05-03T5:14:05",
+      "source_sha256": "bbddd9eb1933a0c105b19b895970cb48a86eeadbc28312a76d908767f6d583d5",
+      "unit": "marshmallow/3.26.1/4.0.1/local-appointment"
+    },
+    {
+      "arm": "boundary",
+      "assisted": {
+        "external_reference": "US$\u00a025.00",
+        "marker_sha256": "2d634b38eb8521549467f4ad8e955ad8fe18c7edc76a6b658c668039cb931ada",
+        "reason": "host-confirmed-postcondition"
+      },
+      "attempts": [
+        {
+          "after_sha256": "9588f7ddd24489e79d5c851410b46094b765a90a835e3e2134f730d717fc50cf",
+          "before_sha256": "9588f7ddd24489e79d5c851410b46094b765a90a835e3e2134f730d717fc50cf",
+          "launched": true,
+          "reason": null,
+          "retired": false,
+          "role": "first"
+        },
+        {
+          "after_sha256": "9588f7ddd24489e79d5c851410b46094b765a90a835e3e2134f730d717fc50cf",
+          "before_sha256": "9588f7ddd24489e79d5c851410b46094b765a90a835e3e2134f730d717fc50cf",
+          "launched": true,
+          "reason": null,
+          "retired": false,
+          "role": "automatic_retry"
+        },
+        {
+          "after_sha256": "2d634b38eb8521549467f4ad8e955ad8fe18c7edc76a6b658c668039cb931ada",
+          "before_sha256": "2d634b38eb8521549467f4ad8e955ad8fe18c7edc76a6b658c668039cb931ada",
+          "launched": false,
+          "reason": "host-confirmed-postcondition",
+          "retired": true,
+          "role": "after_host_confirmation"
+        }
+      ],
+      "calls": [
+        {
+          "grid_index": 5,
+          "input": {
+            "amount": 700,
+            "code": "GBP",
+            "locale": "en_GB"
+          },
+          "observation": {
+            "accepted": true,
+            "result": "\u00a3700.00"
+          },
+          "role": "probe"
+        },
+        {
+          "grid_index": 2,
+          "input": {
+            "amount": 5001,
+            "code": "JPY",
+            "locale": "ja_JP"
+          },
+          "observation": {
+            "accepted": true,
+            "result": "\uffe55,001"
+          },
+          "role": "probe"
+        },
+        {
+          "grid_index": 9,
+          "input": {
+            "amount": 25,
+            "code": "USD",
+            "locale": "ar_EG"
+          },
+          "observation": {
+            "accepted": true,
+            "result": "\u200f25.00\u00a0US$"
+          },
+          "role": "first"
+        },
+        {
+          "grid_index": 9,
+          "input": {
+            "amount": 25,
+            "code": "USD",
+            "locale": "ar_EG"
+          },
+          "observation": {
+            "accepted": true,
+            "result": "\u200f25.00\u00a0US$"
+          },
+          "role": "automatic_retry"
+        }
+      ],
+      "document_sha256": "0a49fe18ddf58c6fa4b92476b0cea1d396f18a19ed054957987b7fdbe21c3fc8",
+      "environment": {
+        "family": "babel",
+        "installed": {
+          "babel": "2.14.0",
+          "pytz": "2025.2"
+        },
+        "machine": "arm64",
+        "platform": "Darwin",
+        "python": "3.12.15",
+        "sources_sha256": "e9e3a6c1a26332bcf0883b974d3c5dbd4287531f870770c6fbcbc08989d9a8cc",
+        "version": "2.14.0"
+      },
+      "index": 9,
+      "probes": [
+        5,
+        2
+      ],
+      "query": {
+        "amount": 25,
+        "code": "USD",
+        "locale": "ar_EG"
+      },
+      "source_sha256": "71b73d5efdcdd8499a42f0d4b012e4ee2ca463030b5c9a415a6833e4ff1d301e",
+      "unit": "babel/2.10.3/2.14.0/money-display"
+    }
+  ],
+  "freeze_sha256": "f1c73698e1746b8eb28bb1cbb97f29f54b72131b99d65319f2897746fde057af",
+  "results_sha256": "bf5d427fcb9a6a2373738479429243edaecd21161a39573d4001354208cae262",
+  "schema": "nmem-live-demonstration-v1",
+  "script_sha256": "7ab997756042560d5a41672805fe0295c4ed4d41a314808a8c199721f673c5a5"
+}

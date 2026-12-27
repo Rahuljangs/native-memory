@@ -78,3 +78,12 @@ jobs:
       - name: Verify final figure evidence and exports
         working-directory: attachable-memory-poc
         run: python -S revalidation-study/plot_interface.py --check
+      - name: Test boundary checks and durable retirement
+        working-directory: attachable-memory-poc
+        run: python -S -m unittest discover -s boundary-study -v
+      - name: Replay held-out upgrade evidence and retirement lifecycles
+        working-directory: attachable-memory-poc
+        run: |
+          python -S boundary-study/analyze.py --check
+          python -S boundary-study/live_check.py --check
+          python -S boundary-study/plot.py --check
