@@ -84,6 +84,7 @@ jobs:
       - name: Replay held-out upgrade evidence and retirement lifecycles
         working-directory: attachable-memory-poc
         run: |
+          python -S boundary-study/replay_math.py
           python -S boundary-study/analyze.py --check
           python -S boundary-study/live_check.py --check
           python -S boundary-study/plot.py --check

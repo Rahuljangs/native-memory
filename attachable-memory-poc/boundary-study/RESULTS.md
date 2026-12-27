@@ -79,4 +79,6 @@ The [development](evidence/dev-grid.json) and [evaluation](evidence/eval-grid.js
 
 The evidence supports a scoped persistence mechanism and a measurable tradeoff between coverage and compatibility. It does not support a new memory architecture, broad cost savings, or unconditional retirement as a reliable default. A stronger paper would need externally validated outcomes, a broader sample and a comparison against equally selective ordinary probes on a new split.
 
+**Reproduction note.** The first Linux audit found a different representative probe for one Marshmallow procedure. The [offline replay](replay_math.py) now evaluates logarithms at high precision before rounding to binary64. It reproduces the original decisions and receipt hashes without changing the collected evidence. Native nearest-neighbor rankings can vary at near ties. See the [verification instructions](README.md#checking-the-evidence-offline) for the platform comparison.
+
 [Reproduction and API](README.md) · [Checked analysis](evidence/analysis.json) · [Per-request decisions](evidence/results.json) · [Live callback study](LIVE.md)

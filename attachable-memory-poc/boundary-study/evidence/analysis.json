@@ -2652,10 +2652,11 @@
     }
   },
   "source_sha256": {
-    "analyze.py": "4c26f439a2febb9faa231720951acbab4162f2b629eda00b16c8d70d93717a7f",
+    "analyze.py": "c7580f77958fb51ca62a66fb09e6304aa7d30a3b1a238bdfb42f0563ad123237",
     "external_controls.py": "c23756485ce2e25ff5439fce209010a4567603a93d9bdece1386291fe8210ea6",
+    "replay_math.py": "a1907a1da455dcbd2560368a170aff7a10772627cd4fa43811acea34075f90e4",
     "verify_grid.py": "57d2b83feb609b3d3cdc8d0b924640235c341c0b751cf834acd239fdb1c9e6d7",
-    "verify_policy.py": "8177c1f5ce78836b325f8a486d645130d7ec7462ec202114c6ce7ea6bb591f91"
+    "verify_policy.py": "9a1165a8f0a9a987c9f79900bb60ee5b6f3f50f67ab3bc4dcf955b9f89a34a6b"
   },
   "systems_sha256": "7bcafc744830d14f42ccbd236669983e945186d7061c1ed619bbc4024a01f585",
   "trace": {

@@ -11,6 +11,7 @@ import json
 from collect import EV, check_freeze, sha
 from experiment import HOST_ARMS, arms, tune, units
 from selector import canonical, digest, plan
+from replay_math import reference_features
 import verify_grid
 from verify_grid import check, read, timestamp
 
@@ -168,6 +169,7 @@ def audit(cases, chosen, results, snapshots):
     return {**counts, "snapshots": len(controls), "transient_pairs": len(transient) // 2}
 
 
+@reference_features()
 def verify():
     if not __debug__:
         raise RuntimeError("The frozen tuning code requires assertions enabled")

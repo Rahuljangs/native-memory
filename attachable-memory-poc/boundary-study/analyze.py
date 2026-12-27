@@ -11,6 +11,7 @@ import verify_grid
 import verify_policy
 from collect import EV, SPLITS, read, sha
 from experiment import units
+from replay_math import reference_features
 from selector import SEEDS, nearest, matched
 
 FAMILIES = SPLITS['eval']
@@ -78,6 +79,7 @@ def interval(rows, left, right):
             for i in (124, 4874)]} for m, x, t in zip(measures, point, trials)}
 
 
+@reference_features()
 def matched_width(cases, rows):
     """Exploratory control. Ignore the signature when choosing probe identities.
 
@@ -153,7 +155,7 @@ def build():
         random_stats[metric] = [min(values), mean(values), max(values)]
     return {'audit': audit, 'grid': grid, 'controls': systems, 'scores': scopes,
             'source_sha256': {n: sha(Path(__file__).with_name(n)) for n in
-                              ('analyze.py', 'verify_policy.py', 'verify_grid.py', 'external_controls.py')},
+                              ('analyze.py', 'verify_policy.py', 'verify_grid.py', 'external_controls.py', 'replay_math.py')},
             'systems_sha256': sha(EV / 'systems.json'),
             'random_min_mean_max': random_stats,
             'trace': {'old_bank_entries': sum(len(u['bank']) for u in cases),

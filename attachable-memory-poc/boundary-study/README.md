@@ -60,6 +60,8 @@ python3.12 -S boundary-study/plot.py --check
 
 These checks need no third-party dependencies, model weights or network. The [policy verifier](verify_policy.py) shares the frozen ranking and tuning functions but separately reconstructs cache transitions, paired decisions and payloads. It checks consistency of recorded evidence and cannot attest execution history or actual historical SQLite bytes.
 
+The first Linux replay exposed a near tie in the single-representative baseline for the Marshmallow event-duration procedure. A one-unit change in the last place of a logarithm can reverse a rank. The offline verifier computes each input feature's logarithm at 100 decimal digits and rounds once to binary64, then requires exact agreement with the original ledgers. This reproduces the original macOS run. The collection code and results remain frozen. Run `python3.12 -S replay_math.py` here to report how the platform's own logarithms affect plans, cache activity and first outcomes at the saved caps. Fresh collection on another platform can yield different near-tie rankings.
+
 ## Reproduction with real releases
 
 Use a separate checkout to preserve the original records. The [freeze commit](https://github.com/Rahuljangs/native-memory/commit/571a4d2b83f66b1d3e439d432bc061afbc9c5b07) precedes library execution. The [development checkpoint](https://github.com/Rahuljangs/native-memory/commit/710829ae9ff90ab1e437283bee2e2c3bc868eb92) records the chosen caps before evaluation. The study ran on macOS with Python 3.12.15. Exact top-level and supporting release pins live in [setup_lab.py](setup_lab.py). Inputs are documented in [FAMILIES_A.md](FAMILIES_A.md) and [FAMILIES_B.md](FAMILIES_B.md). Frozen timestamps and platform metadata will vary on a new run.
