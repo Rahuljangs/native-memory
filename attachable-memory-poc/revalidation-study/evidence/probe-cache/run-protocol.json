@@ -1,0 +1,5 @@
+{
+  "classification": "Post-result deterministic probe cache control; raw observations replayed only on requested misses; no new library/model execution.",
+  "created_at_utc": "2026-12-27T11:30:08.555319+00:00",
+  "freeze_sha256": "d661c378deed0dee6346a6a34c799dcafc8b467b04c37cf73e2817d0e3198fbd"
+}

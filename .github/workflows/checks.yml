@@ -56,6 +56,7 @@ jobs:
           python -S revalidation-study/verify_library_receipts.py revalidation-study/evidence/target-grid
           python -S revalidation-study/verify_selection.py --check-current-sources --output /tmp/nmem-selection-audit.json
           python -S revalidation-study/verify_stress.py --check-current-sources --output /tmp/nmem-stress-audit.json
+          python -S revalidation-study/verify_probe_cache.py --check-current-sources --output /tmp/nmem-probe-cache-audit.json
           python -S revalidation-study/replay_frozen_selection.py --output /tmp/nmem-frozen-replay.json
       - name: Verify standardized interface build receipts
         working-directory: attachable-memory-poc

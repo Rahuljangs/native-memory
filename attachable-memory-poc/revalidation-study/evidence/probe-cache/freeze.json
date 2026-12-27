@@ -1,0 +1,55 @@
+{
+  "before_first_control_evaluation": true,
+  "frozen_at_utc": "2026-12-27T11:30:08.436477+00:00",
+  "inputs_sha256": {
+    "revalidation-study/evidence/old-grid/numpy.json": "45a4adcea9943d3702b1e05df17c183ae9b847ef70a1e5a1a1255c047fb140f6",
+    "revalidation-study/evidence/old-grid/pandas.json": "56d677dc8001450c56ea2a348167759bef7c2a4017fc6c91472fbc944c0c46bd",
+    "revalidation-study/evidence/old-grid/protocol.json": "8cbf82fcf8838c416372c6fda1511532cd3543474fdf048bf04011f734b3de0d",
+    "revalidation-study/evidence/old-grid/pydantic.json": "dbcf777ec75c9df08cf6027336451660130bfdd8cd435b197b782609d30a1217",
+    "revalidation-study/evidence/selection.json": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1",
+    "revalidation-study/evidence/stress/results.json": "6a37080c045500e3c04011adbfd4b66f3e978448f44c8484de490006e1ef1071",
+    "revalidation-study/evidence/stress/target-numpy.json": "135be81e2229698d4cb19852634a073c24b89ce5e7ff0b84d22a8ddb6f29dd91",
+    "revalidation-study/evidence/stress/target-pandas.json": "e3f4d75d099b35abe71f06eca6fb1326f1152e46e97ad886d19e28999db46bd0",
+    "revalidation-study/evidence/stress/target-pydantic.json": "6d4afa3e9b483645076dccd9fea7c1aaf1d54733cd893a8e4851abd1870f89c6",
+    "revalidation-study/evidence/target-grid/numpy.json": "6b0191b9b32ecbbd7d83d9ae8d191ea6d66511f16860f3834cd4f07f2b89d137",
+    "revalidation-study/evidence/target-grid/pandas.json": "a79ee567c87d0b235a3420b95d26652e2d26ecb3704e126a5c44441af7c76f96",
+    "revalidation-study/evidence/target-grid/protocol.json": "fad9ef4d0846d582a71f4d20af8466c6758b7a5b732132dea08bb8bc52f0d70b",
+    "revalidation-study/evidence/target-grid/pydantic.json": "09b82a3e68ed6cfaa135cdd7d0549a9f808d68df6a3c1dada3d3f9207951b431",
+    "revalidation-study/library_manifest.json": "56da29c399686ad1f1c87bfd4237abf35c3b9b93ac694f210a1bb0e0cf115f44"
+  },
+  "post_result": true,
+  "query_order_sha256": {
+    "main": "6066ab61b9eb31e5bc22430cda3cea64beb62175de9ec02ffa61dd88b7279e09",
+    "stress": "ce58b165c55ab20934b9cbef6c3260f3eaf69a9a3bd975fb85bcc932fde4624f"
+  },
+  "schema": "post-result-cross-query-probe-cache-v1",
+  "source_sha256": {
+    "revalidation-study/PROBE_CACHE_PROTOCOL.md": "873dc4ba5928a0d9fa08b70bb451583f72f934bea0a2c757dc8fe09278582fc9",
+    "revalidation-study/json_memory.py": "228213f0043fa261da8ab4b708303170513175bf1dedd94d099949269e2adccd",
+    "revalidation-study/library_lab.py": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000",
+    "revalidation-study/policy.py": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c",
+    "revalidation-study/probe_cache_control.py": "5f84664157c4dd87fb68c6c89ba2277fcc49b4786e88b093bd66f07b04cb35be",
+    "revalidation-study/run_selection.py": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17",
+    "src/attachable_memory/__init__.py": "5ca29cc87196508cd02e20a835dbfd177a9e6d03fe41edaa19c2e6c36190f2e0",
+    "src/attachable_memory/revalidation.py": "568713d5dbf51c37f3e6738428aacb52f38e05fecad90d3f711cb773ce66a7fb",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+  },
+  "strategies": {
+    "full_fixed": [
+      "all",
+      6
+    ],
+    "full_nearest": [
+      "nearest",
+      6
+    ],
+    "nearest_1": [
+      "nearest",
+      1
+    ],
+    "random_4": [
+      "random",
+      4
+    ]
+  }
+}

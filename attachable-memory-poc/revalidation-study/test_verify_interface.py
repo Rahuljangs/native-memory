@@ -5,8 +5,10 @@ from pathlib import Path
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import verify_interface as verify
+import audit_tokenizations as token_audit
 from audit_tokenizations import check_turn
 from interface import canonical, fingerprint
 
@@ -126,6 +128,64 @@ class TokenAuditTests(unittest.TestCase):
         self.assertTrue(any("prompt token count differs" in e for e in audit.errors))
         self.assertTrue(any("constrained token path" in e for e in audit.errors))
         self.assertTrue(any("decoded output differs" in e for e in audit.errors))
+
+    def test_audit_binds_all_input_files_source_and_tokenizer_provenance(self):
+        source = verify.HERE / "evidence/interface-tacit-build"
+        _, refs = verify.verify_candidates(verify.HERE / "evidence/candidates.json")
+        protocol = json.loads((source / "protocol.json").read_text())
+        environment = json.loads((source / "environment.json").read_text())
+        provenance = {"model_ref": protocol["model_ref"], "eos_token_ids": [256],
+                      "tokenizer_files_sha256": {"tokenizer.json": "a" * 64},
+                      **{key: environment["versions"][key] for key in ("transformers", "tokenizers")}}
+        with tempfile.TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            for name in (*token_audit.BOUND_INPUTS, "summary.json"):
+                shutil.copyfile(source / name, directory / name)
+            # Token path checking is independently covered above. This test
+            # mocks that CPU callback to isolate receipt binding, never models.
+            with patch.object(token_audit, "check_turn") as checker:
+                receipt = token_audit.audit_run(directory, object(), {256}, refs,
+                                               tokenizer_provenance=provenance)
+            self.assertTrue(receipt["passed"], receipt["errors"])
+            self.assertEqual(checker.call_count, receipt["turns"])
+            self.assertEqual(token_audit.receipt_binding_errors(receipt, directory,
+                             tokenizer_provenance=provenance), [])
+            self.assertEqual(set(receipt["input_sha256"]), set(token_audit.BOUND_INPUTS))
+            for name in token_audit.BOUND_INPUTS:
+                original = (directory / name).read_bytes()
+                (directory / name).write_bytes(original + b"\n")
+                errors = token_audit.receipt_binding_errors(receipt, directory, tokenizer_provenance=provenance)
+                self.assertIn("Audit input hash differs: " + name, errors)
+                (directory / name).write_bytes(original)
+            changed = deepcopy(receipt)
+            changed["audit_source_sha256"] = "b" * 64
+            self.assertIn("Audit source hash differs", token_audit.receipt_binding_errors(changed, directory))
+            changed = deepcopy(receipt)
+            changed["tokenizer_provenance"]["model_ref"] = "changed"
+            errors = token_audit.receipt_binding_errors(changed, directory, tokenizer_provenance=provenance)
+            self.assertIn("Tokenizer provenance digest differs", errors)
+            self.assertIn("Tokenizer provenance differs from expected provenance", errors)
+
+    def test_mutation_during_audit_cannot_leave_a_passing_receipt(self):
+        source = verify.HERE / "evidence/interface-tacit-build"
+        _, refs = verify.verify_candidates(verify.HERE / "evidence/candidates.json")
+        protocol = json.loads((source / "protocol.json").read_text())
+        environment = json.loads((source / "environment.json").read_text())
+        provenance = {"model_ref": protocol["model_ref"], "eos_token_ids": [256],
+                      "tokenizer_files_sha256": {"tokenizer.json": "a" * 64},
+                      **{key: environment["versions"][key] for key in ("transformers", "tokenizers")}}
+        with tempfile.TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            for name in (*token_audit.BOUND_INPUTS, "summary.json"):
+                shutil.copyfile(source / name, directory / name)
+            def change(*args):
+                with (directory / "episodes.jsonl").open("a") as stream:
+                    stream.write("\n")
+            with patch.object(token_audit, "check_turn", side_effect=change):
+                receipt = token_audit.audit_run(directory, object(), {256}, refs,
+                                               tokenizer_provenance=provenance)
+            self.assertFalse(receipt["passed"])
+            self.assertTrue(any("changed during replay" in error for error in receipt["errors"]))
 
 
 if __name__ == "__main__":

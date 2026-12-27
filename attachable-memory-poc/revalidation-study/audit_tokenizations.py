@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import argparse
 from contextlib import contextmanager
+from copy import deepcopy
+import hashlib
 import importlib.metadata
 import json
 import os
@@ -14,6 +16,29 @@ from unittest.mock import patch
 from interface import canonical, fingerprint
 from verify_interface import HERE, Audit, initial, file_hash, verify_candidates
 from fixtures import calibration_tasks, tasks, MAX_ACTIONS
+
+BOUND_INPUTS = ("protocol.json", "episodes.jsonl", "environment.json")
+
+
+def receipt_binding_errors(receipt, directory, *, tokenizer_provenance=None):
+    """Verify a saved audit still refers to these exact inputs and audit source."""
+    directory = Path(directory)
+    errors = []
+    recorded = receipt.get("input_sha256", {})
+    if set(recorded) != set(BOUND_INPUTS):
+        errors.append("Audit input hash coverage differs")
+    for name in BOUND_INPUTS:
+        path = directory / name
+        if not path.is_file() or recorded.get(name) != file_hash(path):
+            errors.append("Audit input hash differs: " + name)
+    if receipt.get("audit_source_sha256") != file_hash(Path(__file__)):
+        errors.append("Audit source hash differs")
+    provenance = receipt.get("tokenizer_provenance")
+    if not isinstance(provenance, dict) or receipt.get("tokenizer_provenance_sha256") != fingerprint(provenance):
+        errors.append("Tokenizer provenance digest differs")
+    if tokenizer_provenance is not None and canonical(provenance) != canonical(tokenizer_provenance):
+        errors.append("Tokenizer provenance differs from expected provenance")
+    return errors
 
 
 def check_turn(tokenizer, eos, turn, messages, audit, label, catalogs):
@@ -84,15 +109,28 @@ def load_cpu_tokenizer(model):
                             "tokenizers": importlib.metadata.version("tokenizers")}
 
 
-def audit_run(directory, tokenizer, eos, refs, *, allow_partial=False):
+def audit_run(directory, tokenizer, eos, refs, *, tokenizer_provenance, allow_partial=False):
     directory = Path(directory)
     audit = Audit()
-    protocol = json.loads((directory / "protocol.json").read_text())
+    inputs = {name: (directory / name).read_bytes() for name in BOUND_INPUTS}
+    binding = {
+        "input_sha256": {name: hashlib.sha256(data).hexdigest() for name, data in inputs.items()},
+        "audit_source_sha256": file_hash(Path(__file__)),
+        "tokenizer_provenance": deepcopy(tokenizer_provenance),
+        "tokenizer_provenance_sha256": fingerprint(tokenizer_provenance),
+    }
+    protocol = json.loads(inputs["protocol.json"])
+    environment = json.loads(inputs["environment.json"])
+    audit.check(protocol["model_ref"] == tokenizer_provenance["model_ref"], "Tokenizer model reference differs")
+    audit.check(sorted(eos) == tokenizer_provenance["eos_token_ids"], "Tokenizer EOS provenance differs")
+    for package in ("transformers", "tokenizers"):
+        audit.check(environment["versions"].get(package) == tokenizer_provenance[package],
+                    "Tokenizer runtime version differs: " + package)
     by_id = {t["id"]: t for t in calibration_tasks() + tasks()}
     complete = (directory / "summary.json").is_file()
     audit.check(complete or allow_partial, "Run incomplete")
     catalogs = {}
-    rows = [json.loads(line) for line in (directory / "episodes.jsonl").read_text().splitlines() if line.strip()]
+    rows = [json.loads(line) for line in inputs["episodes.jsonl"].decode().splitlines() if line.strip()]
     for row in rows:
         task, policy = by_id[row["task_id"]], row["policies"][0]
         memory = None if policy == "none" else refs[(task["id"], policy)]
@@ -105,7 +143,9 @@ def audit_run(directory, tokenizer, eos, refs, *, allow_partial=False):
                 messages += [{"role": "assistant", "content": turn["text"]},
                              {"role": "user", "content": canonical({"tool_observation": observation,
                               "tool_call_schema": interface.action_schema(), "calls_remaining": MAX_ACTIONS - index - 1})}]
-    return audit.result(run=directory.name, complete=complete, episodes=len(rows),
+    audit.check(not receipt_binding_errors(binding, directory, tokenizer_provenance=tokenizer_provenance),
+                "Audit input/source/provenance changed during replay")
+    return audit.result(run=directory.name, model=protocol["model"], complete=complete, episodes=len(rows), **binding,
         turns=sum(len(r["turns"]) for r in rows), catalog_receipts=[
             {"legal_calls_sha256": key, "tokenizations_sha256": fingerprint(encoded),
              "count": len(encoded), "max_tokens_with_eos": max(len(v["token_ids"]) for v in encoded) + 1}
@@ -133,12 +173,8 @@ def main():
             if name not in loaded:
                 tokenizer, eos, record = load_cpu_tokenizer(model)
                 loaded[name], provenance[name] = (tokenizer, eos), record
-            result = audit_run(directory, *loaded[name], refs, allow_partial=args.allow_partial)
-            environment = json.loads((directory / "environment.json").read_text())
-            for package in ("transformers", "tokenizers"):
-                if environment["versions"].get(package) != provenance[name][package]:
-                    result["errors"].append("Tokenizer runtime version differs: " + package)
-                    result["passed"] = False
+            result = audit_run(directory, *loaded[name], refs, tokenizer_provenance=provenance[name],
+                               allow_partial=args.allow_partial)
             results.append(result)
     forbidden = [name for name in ("mlx.core", "torch", "tensorflow", "jax") if name in sys.modules]
     result = {"schema_version": 1, "passed": candidate_audit["passed"] and all(r["passed"] for r in results)

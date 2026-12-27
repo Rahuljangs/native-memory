@@ -34,13 +34,19 @@ This is a host integration sketch; the named host values must be supplied. A suc
 
 ## Verified CPU findings
 
-On 60 directed downstream inputs (30 procedures; three library families), raw reuse is correct on 22 and fails on 38. Selective replay preserves the 22 correct reuses and refuses the other 38, using **60 validation probes versus 170 for full replay in the same nearest-input order**. This is a 64.7% reduction in charged validation probes. Full replay in original bank order costs 250; independently tuned random costs 162 with the same decisions. Refused tasks are not completed tasks.
+On 60 directed downstream inputs (30 procedures; three library families), raw reuse is correct on 22 and fails on 38. Selective replay preserves the 22 correct reuses and refuses the other 38, using **60 validation probes versus 170 for full replay in the same nearest-input order**. This is a 64.7% reduction under **per-query accounting without shared probe caching**, not the strongest amortized cost comparison. Full replay in original bank order costs 250; independently tuned random costs 162 with the same decisions. Refused tasks are not completed tasks.
 
 A separate, explicitly post-result stress test generates 240 numeric perturbation attempts, yielding 172 unique candidates and **169 old-valid inputs across 25 procedures**. The unchanged selective policy produces **67 correct reuses, one unsafe reuse, 95 appropriate refusals and six unnecessary refusals**, with 169 probes. Original-bank-order full replay produces 62 correct reuses, no unsafe reuse and eleven unnecessary refusals, with 693 probes. [Stress protocol](STRESS_PROTOCOL.md) and [raw results](evidence/stress/results.json) preserve the failure and eligibility exclusions. Do not merge these denominators with the main60.
+
+The stronger [cross-query probe-cache control](PROBE_CACHE_RESULTS.md), added and frozen after the primary result, reduces the main comparison to **55 new observations versus 85 for full nearest-order validation (35.3% fewer)**. On stress, selective uses **67**, full nearest-order **70**, and tuned random **66**. Selective retains one unsafe reuse while full/random retain zero; its five additional correct reuses trade off against that risk. All decisions remain unchanged. Cache lookups and new target observations are separate costs, and these deterministic fixtures do not establish a safe generic cache for stateful tools.
 
 Matched JSON yields identical receipt bytes and decisions. Actual [SEPM and LangGraph controls](EXISTING_CONTROLS.md) each match `.nmem` on 540 lifecycle comparisons. These are storage/applicability controls with identical host-provided evidence, not independent full-system learning evaluations. The file representation does not create the observed selection advantage.
 
 See the [policy protocol](POLICY_PROTOCOL.md), [independent review](POLICY_REVIEW.md), [primary sources and novelty boundaries](SOURCES.md), and [paper assessment](RESEARCH_ASSESSMENT.md). The complete interface and combined result report is maintained separately with its recorded model receipts.
+
+![Verified shared probe cache control](probe-cache-figures/probe-cache-control.svg)
+
+The original per-query accounting remains below; it excludes cross-query probe reuse.
 
 ![Verified procedure outcomes and validation costs](figures/revalidation-overview.svg)
 
@@ -55,6 +61,7 @@ python3.12 -S revalidation-study/verify_library_receipts.py revalidation-study/e
 python3.12 -S revalidation-study/verify_library_receipts.py revalidation-study/evidence/target-grid
 python3.12 -S revalidation-study/verify_selection.py --check-current-sources --output /tmp/nmem-selection-audit.json
 python3.12 -S revalidation-study/verify_stress.py --check-current-sources --output /tmp/nmem-stress-audit.json
+python3.12 -S revalidation-study/verify_probe_cache.py --check-current-sources --output /tmp/nmem-probe-cache-audit.json
 python3.12 -S revalidation-study/replay_frozen_selection.py --output /tmp/nmem-frozen-replay.json
 ```
 

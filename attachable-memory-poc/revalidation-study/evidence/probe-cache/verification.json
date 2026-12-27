@@ -1,0 +1,216 @@
+{
+  "checks": 7434,
+  "errors": [],
+  "freeze_sha256": "d661c378deed0dee6346a6a34c799dcafc8b467b04c37cf73e2817d0e3198fbd",
+  "lifecycle_ledgers_verified": 144,
+  "limits": [
+    "Post-result fixed-order accounting control; no new library or model executions.",
+    "New probe calls are replay acquisition costs, not total experiments or runtime speedups.",
+    "Lifecycle operations were executed by the frozen runner; temporary databases are absent, so this replay checks recorded scope/counts and receipt hashes, not those deleted SQLite files.",
+    "Cache validity assumes deterministic state-free calls under incomplete host-declared environment bindings.",
+    "No automatic retirement after downstream failure is implemented."
+  ],
+  "main_verifier_checks": 10613,
+  "passed": true,
+  "results_sha256": "e1ddbf089296f459bfb1c2c4fc48e6ab8f706327084cbc160cfaf0d8f891a786",
+  "rows_verified": 916,
+  "source_resolution": [
+    {
+      "original_path": "revalidation-study/PROBE_CACHE_PROTOCOL.md",
+      "resolution": "current",
+      "sha256": "873dc4ba5928a0d9fa08b70bb451583f72f934bea0a2c757dc8fe09278582fc9"
+    },
+    {
+      "original_path": "revalidation-study/json_memory.py",
+      "resolution": "current",
+      "sha256": "228213f0043fa261da8ab4b708303170513175bf1dedd94d099949269e2adccd"
+    },
+    {
+      "original_path": "revalidation-study/library_lab.py",
+      "resolution": "current",
+      "sha256": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000"
+    },
+    {
+      "original_path": "revalidation-study/policy.py",
+      "resolution": "current",
+      "sha256": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c"
+    },
+    {
+      "original_path": "revalidation-study/probe_cache_control.py",
+      "resolution": "current",
+      "sha256": "5f84664157c4dd87fb68c6c89ba2277fcc49b4786e88b093bd66f07b04cb35be"
+    },
+    {
+      "original_path": "revalidation-study/run_selection.py",
+      "resolution": "current",
+      "sha256": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17"
+    },
+    {
+      "original_path": "src/attachable_memory/__init__.py",
+      "resolution": "current",
+      "sha256": "5ca29cc87196508cd02e20a835dbfd177a9e6d03fe41edaa19c2e6c36190f2e0"
+    },
+    {
+      "original_path": "src/attachable_memory/revalidation.py",
+      "resolution": "current",
+      "sha256": "568713d5dbf51c37f3e6738428aacb52f38e05fecad90d3f711cb773ce66a7fb"
+    },
+    {
+      "original_path": "src/attachable_memory/store.py",
+      "resolution": "current",
+      "sha256": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+    }
+  ],
+  "status": "complete",
+  "stress_verifier_checks": 5757,
+  "summary": {
+    "main": {
+      "full_fixed": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "cache_hits": 125,
+        "cache_lookup_calls": 360,
+        "consumed_cache_hits": 85,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "new_probe_calls": 125,
+        "original_uncached_probe_calls": 250,
+        "probe_calls": 210,
+        "reuse": 22,
+        "tasks": 60,
+        "uncached_same_order_probe_calls": 250,
+        "unique_cached_observations": 125,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "full_nearest": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "cache_hits": 85,
+        "cache_lookup_calls": 360,
+        "consumed_cache_hits": 85,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "new_probe_calls": 85,
+        "original_uncached_probe_calls": 250,
+        "probe_calls": 170,
+        "reuse": 22,
+        "tasks": 60,
+        "uncached_same_order_probe_calls": 170,
+        "unique_cached_observations": 85,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "nearest_1": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "cache_hits": 5,
+        "cache_lookup_calls": 60,
+        "consumed_cache_hits": 5,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "new_probe_calls": 55,
+        "original_uncached_probe_calls": 60,
+        "probe_calls": 60,
+        "reuse": 22,
+        "tasks": 60,
+        "uncached_same_order_probe_calls": 60,
+        "unique_cached_observations": 55,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "random_4": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "cache_hits": 81,
+        "cache_lookup_calls": 162,
+        "consumed_cache_hits": 81,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "new_probe_calls": 81,
+        "original_uncached_probe_calls": 162,
+        "probe_calls": 162,
+        "reuse": 22,
+        "tasks": 60,
+        "uncached_same_order_probe_calls": 162,
+        "unique_cached_observations": 81,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      }
+    },
+    "stress": {
+      "full_fixed": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 96,
+        "cache_hits": 591,
+        "cache_lookup_calls": 1014,
+        "consumed_cache_hits": 409,
+        "correct_reuse": 62,
+        "downstream_calls": 62,
+        "new_probe_calls": 102,
+        "original_uncached_probe_calls": 693,
+        "probe_calls": 511,
+        "reuse": 62,
+        "tasks": 169,
+        "uncached_same_order_probe_calls": 693,
+        "unique_cached_observations": 102,
+        "unnecessary_abstention": 11,
+        "unsafe_reuse": 0
+      },
+      "full_nearest": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 96,
+        "cache_hits": 409,
+        "cache_lookup_calls": 1014,
+        "consumed_cache_hits": 409,
+        "correct_reuse": 62,
+        "downstream_calls": 62,
+        "new_probe_calls": 70,
+        "original_uncached_probe_calls": 693,
+        "probe_calls": 479,
+        "reuse": 62,
+        "tasks": 169,
+        "uncached_same_order_probe_calls": 493,
+        "unique_cached_observations": 70,
+        "unnecessary_abstention": 11,
+        "unsafe_reuse": 0
+      },
+      "nearest_1": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 95,
+        "cache_hits": 102,
+        "cache_lookup_calls": 169,
+        "consumed_cache_hits": 102,
+        "correct_reuse": 67,
+        "downstream_calls": 68,
+        "new_probe_calls": 67,
+        "original_uncached_probe_calls": 169,
+        "probe_calls": 169,
+        "reuse": 68,
+        "tasks": 169,
+        "uncached_same_order_probe_calls": 169,
+        "unique_cached_observations": 67,
+        "unnecessary_abstention": 6,
+        "unsafe_reuse": 1
+      },
+      "random_4": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 96,
+        "cache_hits": 383,
+        "cache_lookup_calls": 449,
+        "consumed_cache_hits": 383,
+        "correct_reuse": 62,
+        "downstream_calls": 62,
+        "new_probe_calls": 66,
+        "original_uncached_probe_calls": 449,
+        "probe_calls": 449,
+        "reuse": 62,
+        "tasks": 169,
+        "uncached_same_order_probe_calls": 449,
+        "unique_cached_observations": 66,
+        "unnecessary_abstention": 11,
+        "unsafe_reuse": 0
+      }
+    }
+  }
+}
