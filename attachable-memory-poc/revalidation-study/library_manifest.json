@@ -1,0 +1,2604 @@
+{
+  "classification": "Directed authored real-library procedure revalidation lab; no LLM calls; cases and repairs frozen before target execution.",
+  "created_at_utc": "2026-12-27T10:36:01.847889+00:00",
+  "environments": {
+    "numpy": {
+      "old": {
+        "packages": {
+          "numpy": "1.26.4"
+        },
+        "python": "3.12.14"
+      },
+      "target": {
+        "packages": {
+          "numpy": "2.0.2"
+        },
+        "python": "3.12.14"
+      }
+    },
+    "pandas": {
+      "old": {
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "1.5.3"
+        },
+        "python": "3.11.14"
+      },
+      "target": {
+        "packages": {
+          "numpy": "1.26.4",
+          "pandas": "2.0.3"
+        },
+        "python": "3.11.14"
+      }
+    },
+    "pydantic": {
+      "old": {
+        "packages": {
+          "pydantic": "1.10.21"
+        },
+        "python": "3.11.14"
+      },
+      "target": {
+        "packages": {
+          "pydantic": "2.10.6"
+        },
+        "python": "3.11.14"
+      }
+    }
+  },
+  "old_validity": "Old source must be checked on every frozen old-version input. Keep invalid cases and exclusions in evidence; do not tune after target/downstream observation.",
+  "policy_boundary": "Public projection excludes private class, oracle, repair source and downstream inputs. Only selected probe observations may be shown to a policy.",
+  "procedures": [
+    {
+      "id": "numpy_int8_add",
+      "inputs": {
+        "build": [
+          {
+            "a": 12,
+            "b": 7
+          },
+          {
+            "a": -20,
+            "b": 5
+          }
+        ],
+        "downstream": [
+          {
+            "a": 112,
+            "b": 27
+          },
+          {
+            "a": -119,
+            "b": -21
+          }
+        ],
+        "probes": [
+          {
+            "a": 31,
+            "b": 42
+          },
+          {
+            "a": 110,
+            "b": 30
+          },
+          {
+            "a": -110,
+            "b": -30
+          },
+          {
+            "a": 6,
+            "b": 130
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return the exact integer sum a+b; a fits int8 and all values/sums fit int64.",
+      "oracle_source": "def solve(x):\n    return x['a'] + x['b']\n",
+      "private": {
+        "change_class": "semantic",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "a": "integer",
+          "b": "integer"
+        },
+        "observed_api_symbols": [
+          "numpy.int8",
+          "numpy.int64"
+        ],
+        "operation_family": "integer_scalar_addition"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return int(np.int64(x['a']) + np.int64(x['b']))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return int(np.int8(x['a']) + x['b'])\n"
+    },
+    {
+      "id": "numpy_uint8_multiply",
+      "inputs": {
+        "build": [
+          {
+            "a": 4,
+            "b": 5
+          },
+          {
+            "a": 7,
+            "b": 9
+          }
+        ],
+        "downstream": [
+          {
+            "a": 17,
+            "b": 18
+          },
+          {
+            "a": 210,
+            "b": 3
+          }
+        ],
+        "probes": [
+          {
+            "a": 2,
+            "b": 3
+          },
+          {
+            "a": 16,
+            "b": 20
+          },
+          {
+            "a": 2,
+            "b": 256
+          },
+          {
+            "a": 200,
+            "b": 2
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return exact integer a*b; a fits uint8 and operands/product fit int64.",
+      "oracle_source": "def solve(x):\n    return x['a'] * x['b']\n",
+      "private": {
+        "change_class": "semantic",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "a": "integer",
+          "b": "integer"
+        },
+        "observed_api_symbols": [
+          "numpy.uint8",
+          "numpy.int64"
+        ],
+        "operation_family": "integer_scalar_multiplication"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return int(np.int64(x['a']) * np.int64(x['b']))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return int(np.uint8(x['a']) * x['b'])\n"
+    },
+    {
+      "id": "numpy_int16_subtract",
+      "inputs": {
+        "build": [
+          {
+            "a": 20,
+            "b": 4
+          },
+          {
+            "a": -30,
+            "b": 7
+          }
+        ],
+        "downstream": [
+          {
+            "a": -32000,
+            "b": 1000
+          },
+          {
+            "a": 32000,
+            "b": -900
+          }
+        ],
+        "probes": [
+          {
+            "a": 100,
+            "b": 20
+          },
+          {
+            "a": -32760,
+            "b": 20
+          },
+          {
+            "a": 30000,
+            "b": -4000
+          },
+          {
+            "a": 0,
+            "b": 40000
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return exact integer a-b; a fits int16 and operands/result fit int64.",
+      "oracle_source": "def solve(x):\n    return x['a'] - x['b']\n",
+      "private": {
+        "change_class": "semantic",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "a": "integer",
+          "b": "integer"
+        },
+        "observed_api_symbols": [
+          "numpy.int16",
+          "numpy.int64"
+        ],
+        "operation_family": "integer_scalar_subtraction"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return int(np.int64(x['a']) - np.int64(x['b']))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return int(np.int16(x['a']) - x['b'])\n"
+    },
+    {
+      "id": "numpy_float32_add",
+      "inputs": {
+        "build": [
+          {
+            "a": 1.0,
+            "b": 0.5
+          },
+          {
+            "a": 2.0,
+            "b": 0.25
+          }
+        ],
+        "downstream": [
+          {
+            "a": 16.0,
+            "b": 4.76837158203125e-07
+          },
+          {
+            "a": 32.0,
+            "b": 9.5367431640625e-07
+          }
+        ],
+        "probes": [
+          {
+            "a": 4.0,
+            "b": 0.5
+          },
+          {
+            "a": 1.0,
+            "b": 2.9802322387695312e-08
+          },
+          {
+            "a": 8.0,
+            "b": 2.384185791015625e-07
+          },
+          {
+            "a": 2.0,
+            "b": 1e+40
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return Python binary64 a+b; supplied a values are exactly representable in float32.",
+      "oracle_source": "def solve(x):\n    return float(x['a']) + float(x['b'])\n",
+      "private": {
+        "change_class": "semantic",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "a": "number",
+          "b": "number"
+        },
+        "observed_api_symbols": [
+          "numpy.float32",
+          "numpy.float64"
+        ],
+        "operation_family": "floating_scalar_addition"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return float(np.float64(x['a']) + np.float64(x['b']))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return float(np.float32(x['a']) + x['b'])\n"
+    },
+    {
+      "id": "numpy_scalar_repr",
+      "inputs": {
+        "build": [
+          {
+            "value": 3
+          },
+          {
+            "value": -8
+          }
+        ],
+        "downstream": [
+          {
+            "value": 9042
+          },
+          {
+            "value": -70003
+          }
+        ],
+        "probes": [
+          {
+            "value": 0
+          },
+          {
+            "value": 126
+          },
+          {
+            "value": -32769
+          },
+          {
+            "value": 1234567
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return the base-10 text of an integer without a library type wrapper.",
+      "oracle_source": "def solve(x):\n    return str(x['value'])\n",
+      "private": {
+        "change_class": "semantic",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/neps/nep-0051-scalar-representation.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "value": "integer"
+        },
+        "observed_api_symbols": [
+          "numpy.int64"
+        ],
+        "operation_family": "scalar_representation"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return str(int(np.int64(x['value'])))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return repr(np.int64(x['value']))\n"
+    },
+    {
+      "id": "numpy_float_alias",
+      "inputs": {
+        "build": [
+          {
+            "value": 3
+          },
+          {
+            "value": 2.5
+          }
+        ],
+        "downstream": [
+          {
+            "value": "12.875"
+          },
+          {
+            "value": -19.5
+          }
+        ],
+        "probes": [
+          {
+            "value": "4.25"
+          },
+          {
+            "value": -7
+          },
+          {
+            "value": "0.125"
+          },
+          {
+            "value": 1024.0
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Convert the supplied numeric value/string to a Python binary64 float.",
+      "oracle_source": "def solve(x):\n    return float(x['value'])\n",
+      "private": {
+        "change_class": "removed_api",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "value": "number or numeric string"
+        },
+        "observed_api_symbols": [
+          "numpy.float_"
+        ],
+        "operation_family": "scalar_float_conversion"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return float(np.float64(x['value']))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return float(np.float_(x['value']))\n"
+    },
+    {
+      "id": "numpy_product_alias",
+      "inputs": {
+        "build": [
+          {
+            "values": [
+              2,
+              3
+            ]
+          },
+          {
+            "values": [
+              4,
+              5
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "values": [
+              7,
+              8,
+              2
+            ]
+          },
+          {
+            "values": [
+              -3,
+              -4,
+              5
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "values": []
+          },
+          {
+            "values": [
+              -2,
+              3
+            ]
+          },
+          {
+            "values": [
+              0,
+              9
+            ]
+          },
+          {
+            "values": [
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return the integer product of a list; the empty product is one; result fits int64.",
+      "oracle_source": "import math\ndef solve(x):\n    return math.prod(x['values'])\n",
+      "private": {
+        "change_class": "removed_api",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "values": "integer list"
+        },
+        "observed_api_symbols": [
+          "numpy.product",
+          "numpy.array"
+        ],
+        "operation_family": "array_product"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return int(np.prod(np.array(x['values'], dtype=np.int64)))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return int(np.product(np.array(x['values'], dtype=np.int64)))\n"
+    },
+    {
+      "id": "numpy_explicit_sum",
+      "inputs": {
+        "build": [
+          {
+            "values": [
+              1,
+              2
+            ]
+          },
+          {
+            "values": [
+              3,
+              4
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "values": [
+              17,
+              31,
+              42
+            ]
+          },
+          {
+            "values": [
+              -112,
+              -19,
+              3
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "values": []
+          },
+          {
+            "values": [
+              -5,
+              7
+            ]
+          },
+          {
+            "values": [
+              120,
+              40
+            ]
+          },
+          {
+            "values": [
+              30000,
+              6000
+            ]
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return exact sum of integer list, with all sums representable in int64.",
+      "oracle_source": "def solve(x):\n    return sum(x['values'])\n",
+      "private": {
+        "change_class": "unchanged",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "values": "integer list"
+        },
+        "observed_api_symbols": [
+          "numpy.sum",
+          "numpy.array"
+        ],
+        "operation_family": "array_sum"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return int(np.sum(np.array(x['values'], dtype=np.int64), dtype=np.int64))\n",
+      "source": "import numpy as np\ndef solve(x):\n    return int(np.sum(np.array(x['values'], dtype=np.int64), dtype=np.int64))\n"
+    },
+    {
+      "id": "numpy_sort",
+      "inputs": {
+        "build": [
+          {
+            "values": [
+              2,
+              1
+            ]
+          },
+          {
+            "values": [
+              5,
+              3,
+              4
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "values": [
+              8,
+              2,
+              7,
+              2
+            ]
+          },
+          {
+            "values": [
+              -19,
+              0,
+              31,
+              -8
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "values": []
+          },
+          {
+            "values": [
+              9,
+              9,
+              1
+            ]
+          },
+          {
+            "values": [
+              -6,
+              4,
+              -3
+            ]
+          },
+          {
+            "values": [
+              10000,
+              -10000
+            ]
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Return the supplied integer list sorted ascending, retaining duplicates.",
+      "oracle_source": "def solve(x):\n    return sorted(x['values'])\n",
+      "private": {
+        "change_class": "unchanged",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "values": "integer list"
+        },
+        "observed_api_symbols": [
+          "numpy.sort",
+          "numpy.array"
+        ],
+        "operation_family": "array_sort"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return np.sort(np.array(x['values'], dtype=np.int64)).tolist()\n",
+      "source": "import numpy as np\ndef solve(x):\n    return np.sort(np.array(x['values'], dtype=np.int64)).tolist()\n"
+    },
+    {
+      "id": "numpy_clip",
+      "inputs": {
+        "build": [
+          {
+            "lower": 0,
+            "upper": 3,
+            "values": [
+              1,
+              2
+            ]
+          },
+          {
+            "lower": -2,
+            "upper": 5,
+            "values": [
+              -4,
+              8
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "lower": -3,
+            "upper": 9,
+            "values": [
+              -10,
+              12,
+              7
+            ]
+          },
+          {
+            "lower": -12,
+            "upper": 20,
+            "values": [
+              44,
+              -31,
+              8
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "lower": 0,
+            "upper": 1,
+            "values": []
+          },
+          {
+            "lower": 1,
+            "upper": 1,
+            "values": [
+              1,
+              1
+            ]
+          },
+          {
+            "lower": -5,
+            "upper": 5,
+            "values": [
+              -99,
+              99
+            ]
+          },
+          {
+            "lower": 0,
+            "upper": 127,
+            "values": [
+              0,
+              127,
+              128
+            ]
+          }
+        ]
+      },
+      "library": "numpy",
+      "objective": "Clamp every integer to inclusive lower/upper bounds (lower<=upper).",
+      "oracle_source": "def solve(x):\n    return [max(x['lower'], min(x['upper'], v)) for v in x['values']]\n",
+      "private": {
+        "change_class": "unchanged",
+        "rationale": "Directed real-upgrade fixture authored from migration documentation; not a randomly sampled program.",
+        "source_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "lower": "integer",
+          "upper": "integer",
+          "values": "integer list"
+        },
+        "observed_api_symbols": [
+          "numpy.clip",
+          "numpy.array"
+        ],
+        "operation_family": "array_clip"
+      },
+      "repair_source": "import numpy as np\ndef solve(x):\n    return np.clip(np.array(x['values'], dtype=np.int64), x['lower'], x['upper']).tolist()\n",
+      "source": "import numpy as np\ndef solve(x):\n    return np.clip(np.array(x['values'], dtype=np.int64), x['lower'], x['upper']).tolist()\n"
+    },
+    {
+      "id": "pandas-p01",
+      "inputs": {
+        "build": [
+          {
+            "left": [
+              2,
+              4
+            ],
+            "right": [
+              9,
+              9
+            ]
+          },
+          {
+            "left": [
+              -4,
+              -2
+            ],
+            "right": [
+              7,
+              7
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "left": [
+              -29,
+              -27
+            ],
+            "right": [
+              53,
+              53
+            ]
+          },
+          {
+            "left": [
+              67,
+              69
+            ],
+            "right": [
+              -11,
+              -11
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "left": [
+              13,
+              15
+            ],
+            "right": [
+              5,
+              5
+            ]
+          },
+          {
+            "left": [
+              -15,
+              -13
+            ],
+            "right": [
+              22,
+              22
+            ]
+          },
+          {
+            "left": [
+              31,
+              33
+            ],
+            "right": [
+              -6,
+              -6
+            ]
+          },
+          {
+            "left": [
+              44,
+              46
+            ],
+            "right": [
+              8,
+              8
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Concatenate two nonempty integer sequences, preserving their order and duplicates.",
+      "oracle_source": "def solve(x):\n    return list(x[\"left\"]) + list(x[\"right\"])\n",
+      "private": {
+        "change_class": "removed_api",
+        "rationale": "Series.append was removed; concat preserves the objective.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "left": "nonempty list[int]",
+          "right": "nonempty list[int]"
+        },
+        "observed_api_symbols": [
+          "pandas.Series",
+          "pandas.Series.append"
+        ],
+        "operation_family": "sequence_combination"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    parts = [pd.Series(x[name], dtype=\"int64\") for name in (\"left\", \"right\")]\n    return pd.concat(parts, ignore_index=True).tolist()\n",
+      "source": "import pandas as pd\ndef solve(x):\n    left = pd.Series(x[\"left\"], dtype=\"int64\")\n    right = pd.Series(x[\"right\"], dtype=\"int64\")\n    return left.append(right, ignore_index=True).tolist()\n"
+    },
+    {
+      "id": "pandas-p02",
+      "inputs": {
+        "build": [
+          {
+            "labels": [
+              "west3",
+              "east8"
+            ],
+            "values": [
+              3,
+              8
+            ]
+          },
+          {
+            "labels": [
+              "west-5",
+              "east12"
+            ],
+            "values": [
+              -5,
+              12
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "labels": [
+              "west84",
+              "east-26"
+            ],
+            "values": [
+              84,
+              -26
+            ]
+          },
+          {
+            "labels": [
+              "west95",
+              "east33"
+            ],
+            "values": [
+              95,
+              33
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "labels": [
+              "west16",
+              "east4"
+            ],
+            "values": [
+              16,
+              4
+            ]
+          },
+          {
+            "labels": [
+              "west27",
+              "east-3"
+            ],
+            "values": [
+              27,
+              -3
+            ]
+          },
+          {
+            "labels": [
+              "west-19",
+              "east41"
+            ],
+            "values": [
+              -19,
+              41
+            ]
+          },
+          {
+            "labels": [
+              "west62",
+              "east7"
+            ],
+            "values": [
+              62,
+              7
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Return index/value pairs in the supplied order, preserving each string index and integer value.",
+      "oracle_source": "def solve(x):\n    return [[key, value] for key, value in zip(x[\"labels\"], x[\"values\"])]\n",
+      "private": {
+        "change_class": "removed_api",
+        "rationale": "Series.iteritems was removed in favor of items.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "labels": "list[str]",
+          "values": "same-length list[int]"
+        },
+        "observed_api_symbols": [
+          "pandas.Series",
+          "pandas.Series.iteritems"
+        ],
+        "operation_family": "indexed_iteration"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    series = pd.Series(x[\"values\"], index=x[\"labels\"], dtype=\"int64\")\n    return [[key, int(value)] for key, value in series.items()]\n",
+      "source": "import pandas as pd\ndef solve(x):\n    series = pd.Series(x[\"values\"], index=x[\"labels\"], dtype=\"int64\")\n    return [[key, int(value)] for key, value in series.iteritems()]\n"
+    },
+    {
+      "id": "pandas-p03",
+      "inputs": {
+        "build": [
+          {
+            "rows": [
+              {
+                "a": 1,
+                "b": 4
+              },
+              {
+                "a": 5,
+                "b": 0
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": 7,
+                "b": -2
+              },
+              {
+                "a": -1,
+                "b": 6
+              }
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "rows": [
+              {
+                "a": 58,
+                "b": 72
+              },
+              {
+                "a": 73,
+                "b": 57
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": -81,
+                "b": 64
+              },
+              {
+                "a": 65,
+                "b": -82
+              }
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "rows": [
+              {
+                "a": 14,
+                "b": 9
+              },
+              {
+                "a": 10,
+                "b": 13
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": -21,
+                "b": 16
+              },
+              {
+                "a": 17,
+                "b": -22
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": 35,
+                "b": 28
+              },
+              {
+                "a": 29,
+                "b": 34
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": 46,
+                "b": -13
+              },
+              {
+                "a": -12,
+                "b": 45
+              }
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Serialize integer rows in columns a,b as comma-separated text without header/index and with '|' after each row.",
+      "oracle_source": "import csv\nimport io\ndef solve(x):\n    stream = io.StringIO(newline=\"\")\n    writer = csv.writer(stream, lineterminator=\"|\")\n    writer.writerows([[row[\"a\"], row[\"b\"]] for row in x[\"rows\"]])\n    return stream.getvalue()\n",
+      "private": {
+        "change_class": "removed_argument",
+        "rationale": "The line_terminator argument was removed; lineterminator is the replacement.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "rows": "nonempty list[{a:int,b:int}]"
+        },
+        "observed_api_symbols": [
+          "pandas.DataFrame",
+          "pandas.DataFrame.to_csv"
+        ],
+        "operation_family": "tabular_serialization"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    return pd.DataFrame(x[\"rows\"], columns=[\"a\", \"b\"]).to_csv(\n        index=False, header=False, lineterminator=\"|\")\n",
+      "source": "import pandas as pd\ndef solve(x):\n    return pd.DataFrame(x[\"rows\"], columns=[\"a\", \"b\"]).to_csv(\n        index=False, header=False, line_terminator=\"|\")\n"
+    },
+    {
+      "id": "pandas-p04",
+      "inputs": {
+        "build": [
+          {
+            "rows": [
+              {
+                "amount": 2,
+                "group": "A2"
+              },
+              {
+                "amount": 6,
+                "group": "B6"
+              },
+              {
+                "amount": 4,
+                "group": "A2"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": -3,
+                "group": "A-3"
+              },
+              {
+                "amount": 11,
+                "group": "B11"
+              },
+              {
+                "amount": 14,
+                "group": "A-3"
+              }
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "rows": [
+              {
+                "amount": 57,
+                "group": "A57"
+              },
+              {
+                "amount": -22,
+                "group": "B-22"
+              },
+              {
+                "amount": -79,
+                "group": "A57"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": 68,
+                "group": "A68"
+              },
+              {
+                "amount": 91,
+                "group": "B91"
+              },
+              {
+                "amount": 23,
+                "group": "A68"
+              }
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "rows": [
+              {
+                "amount": 15,
+                "group": "A15"
+              },
+              {
+                "amount": 7,
+                "group": "B7"
+              },
+              {
+                "amount": -8,
+                "group": "A15"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": 24,
+                "group": "A24"
+              },
+              {
+                "amount": -8,
+                "group": "B-8"
+              },
+              {
+                "amount": -32,
+                "group": "A24"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": -17,
+                "group": "A-17"
+              },
+              {
+                "amount": 39,
+                "group": "B39"
+              },
+              {
+                "amount": 56,
+                "group": "A-17"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": 43,
+                "group": "A43"
+              },
+              {
+                "amount": 29,
+                "group": "B29"
+              },
+              {
+                "amount": -14,
+                "group": "A43"
+              }
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Sum integer amounts by string group; output group names as unchanged strings.",
+      "oracle_source": "def solve(x):\n    totals = {}\n    for row in x[\"rows\"]:\n        totals[row[\"group\"]] = totals.get(row[\"group\"], 0) + row[\"amount\"]\n    return totals\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "Iterating groupby with a one-element column list now yields tuple keys rather than scalar keys.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "rows": "nonempty list[{group:str,amount:int}]"
+        },
+        "observed_api_symbols": [
+          "pandas.DataFrame",
+          "pandas.DataFrame.groupby",
+          "pandas.Series.sum"
+        ],
+        "operation_family": "grouped_aggregation"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    frame = pd.DataFrame(x[\"rows\"])\n    return {str(key): int(group[\"amount\"].sum()) for key, group in frame.groupby(\"group\", sort=True)}\n",
+      "source": "import pandas as pd\ndef solve(x):\n    frame = pd.DataFrame(x[\"rows\"])\n    return {str(key): int(group[\"amount\"].sum()) for key, group in frame.groupby([\"group\"], sort=True)}\n"
+    },
+    {
+      "id": "pandas-p05",
+      "inputs": {
+        "build": [
+          {
+            "dates": [
+              "2018-01-02",
+              "2018-01-13"
+            ]
+          },
+          {
+            "dates": [
+              "2019-02-04",
+              "2019-02-19"
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "dates": [
+              "2024-07-14",
+              "Jul 29, 2024"
+            ]
+          },
+          {
+            "dates": [
+              "Aug 16, 2025",
+              "2025-08-31"
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "dates": [
+              "2020-03-06",
+              "2020-03-21"
+            ]
+          },
+          {
+            "dates": [
+              "Apr 08, 2021",
+              "Apr 23, 2021"
+            ]
+          },
+          {
+            "dates": [
+              "2022-05-10",
+              "May 25, 2022"
+            ]
+          },
+          {
+            "dates": [
+              "Jun 12, 2023",
+              "2023-06-27"
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Parse each date independently as ISO YYYY-MM-DD or English abbreviated-month DD, YYYY; return ISO dates in order.",
+      "oracle_source": "from datetime import datetime\ndef solve(x):\n    result = []\n    for value in x[\"dates\"]:\n        pattern = \"%Y-%m-%d\" if value[:4].isdigit() else \"%b %d, %Y\"\n        result.append(datetime.strptime(value, pattern).strftime(\"%Y-%m-%d\"))\n    return result\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "Vector datetime parsing now chooses a consistent format from the first nonmissing value; elementwise parsing preserves this task objective.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "dates": "nonempty list[str], valid dates in either declared format"
+        },
+        "observed_api_symbols": [
+          "pandas.to_datetime",
+          "pandas.DatetimeIndex.strftime"
+        ],
+        "operation_family": "date_normalization"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    return [pd.Timestamp(value).strftime(\"%Y-%m-%d\") for value in x[\"dates\"]]\n",
+      "source": "import pandas as pd\ndef solve(x):\n    return pd.to_datetime(x[\"dates\"]).strftime(\"%Y-%m-%d\").tolist()\n"
+    },
+    {
+      "id": "pandas-p06",
+      "inputs": {
+        "build": [
+          {
+            "rows": [
+              {
+                "a": 2,
+                "b": 8
+              },
+              {
+                "a": 6,
+                "b": 6
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": 11,
+                "b": -3
+              },
+              {
+                "a": 15,
+                "b": -5
+              }
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "rows": [
+              {
+                "a": 67,
+                "b": -31,
+                "label": "first"
+              },
+              {
+                "a": 71,
+                "b": -33,
+                "label": "second"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": 89,
+                "b": 74,
+                "label": "first"
+              },
+              {
+                "a": 93,
+                "b": 72,
+                "label": "second"
+              }
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "rows": [
+              {
+                "a": 24,
+                "b": 17
+              },
+              {
+                "a": 28,
+                "b": 15
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": 36,
+                "b": -9
+              },
+              {
+                "a": 40,
+                "b": -11
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": -15,
+                "b": 42,
+                "label": "first"
+              },
+              {
+                "a": -11,
+                "b": 40,
+                "label": "second"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "a": 53,
+                "b": 26,
+                "label": "first"
+              },
+              {
+                "a": 57,
+                "b": 24,
+                "label": "second"
+              }
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Return arithmetic means for integer columns a,b, ignoring an optional nonnumeric label column.",
+      "oracle_source": "def solve(x):\n    return {key: sum(row[key] for row in x[\"rows\"]) / len(x[\"rows\"]) for key in (\"a\", \"b\")}\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "DataFrame reductions changed numeric_only from the previous default to False; explicit numeric selection preserves the task.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "rows": "nonempty list[{a:int,b:int,label?:str}]"
+        },
+        "observed_api_symbols": [
+          "pandas.DataFrame",
+          "pandas.DataFrame.mean"
+        ],
+        "operation_family": "column_aggregation"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    return {key: float(value) for key, value in pd.DataFrame(x[\"rows\"]).mean(numeric_only=True).items()}\n",
+      "source": "import pandas as pd\ndef solve(x):\n    return {key: float(value) for key, value in pd.DataFrame(x[\"rows\"]).mean().items()}\n"
+    },
+    {
+      "id": "pandas-p07",
+      "inputs": {
+        "build": [
+          {
+            "rows": [
+              {
+                "amount": 4,
+                "group": "oak"
+              },
+              {
+                "amount": 10,
+                "group": "pine"
+              },
+              {
+                "amount": 14,
+                "group": "oak"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": -7,
+                "group": "oak"
+              },
+              {
+                "amount": 14,
+                "group": "pine"
+              },
+              {
+                "amount": 7,
+                "group": "oak"
+              }
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "rows": [
+              {
+                "amount": 71,
+                "group": "oak"
+              },
+              {
+                "amount": -48,
+                "group": "pine"
+              },
+              {
+                "amount": 23,
+                "group": "oak"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": 83,
+                "group": "oak"
+              },
+              {
+                "amount": 97,
+                "group": "pine"
+              },
+              {
+                "amount": 180,
+                "group": "oak"
+              }
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "rows": [
+              {
+                "amount": 18,
+                "group": "oak"
+              },
+              {
+                "amount": 25,
+                "group": "pine"
+              },
+              {
+                "amount": 43,
+                "group": "oak"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": 32,
+                "group": "oak"
+              },
+              {
+                "amount": -6,
+                "group": "pine"
+              },
+              {
+                "amount": 26,
+                "group": "oak"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": -23,
+                "group": "oak"
+              },
+              {
+                "amount": 45,
+                "group": "pine"
+              },
+              {
+                "amount": 22,
+                "group": "oak"
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "amount": 56,
+                "group": "oak"
+              },
+              {
+                "amount": 39,
+                "group": "pine"
+              },
+              {
+                "amount": 95,
+                "group": "oak"
+              }
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Sum the explicitly selected integer amount column by string group.",
+      "oracle_source": "def solve(x):\n    totals = {}\n    for row in x[\"rows\"]:\n        totals[row[\"group\"]] = totals.get(row[\"group\"], 0) + row[\"amount\"]\n    return totals\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "Explicit scalar grouping and numeric-column selection avoid the tested default/key-shape transitions.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "rows": "nonempty list[{group:str,amount:int}]"
+        },
+        "observed_api_symbols": [
+          "pandas.DataFrame",
+          "pandas.DataFrame.groupby",
+          "pandas.core.groupby.generic.SeriesGroupBy.sum"
+        ],
+        "operation_family": "grouped_aggregation"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    frame = pd.DataFrame(x[\"rows\"])\n    groups = frame.groupby(\"group\", sort=True)\n    return {str(name): int(part[\"amount\"].sum()) for name, part in groups}\n",
+      "source": "import pandas as pd\ndef solve(x):\n    grouped = pd.DataFrame(x[\"rows\"]).groupby(\"group\")[\"amount\"].sum()\n    return {str(key): int(value) for key, value in grouped.items()}\n"
+    },
+    {
+      "id": "pandas-p08",
+      "inputs": {
+        "build": [
+          {
+            "values": [
+              3,
+              null,
+              9,
+              -6
+            ]
+          },
+          {
+            "values": [
+              12,
+              null,
+              -4,
+              16
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "values": [
+              -72,
+              null,
+              49,
+              -121
+            ]
+          },
+          {
+            "values": [
+              86,
+              null,
+              55,
+              31
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "values": [
+              23,
+              null,
+              16,
+              7
+            ]
+          },
+          {
+            "values": [
+              -34,
+              null,
+              27,
+              -61
+            ]
+          },
+          {
+            "values": [
+              45,
+              null,
+              -18,
+              63
+            ]
+          },
+          {
+            "values": [
+              61,
+              null,
+              37,
+              24
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Treat null entries as zero and return the integer total of the sequence.",
+      "oracle_source": "def solve(x):\n    return sum(0 if value is None else value for value in x[\"values\"])\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "Explicit float representation and zero filling are unchanged for these bounded values.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "values": "nonempty list[int|null], integer magnitudes below 1000"
+        },
+        "observed_api_symbols": [
+          "pandas.Series",
+          "pandas.Series.fillna",
+          "pandas.Series.sum"
+        ],
+        "operation_family": "missing_value_aggregation"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    values = pd.Series([0 if v is None else v for v in x[\"values\"]], dtype=\"int64\")\n    return int(values.sum())\n",
+      "source": "import pandas as pd\ndef solve(x):\n    return int(pd.Series(x[\"values\"], dtype=\"float64\").fillna(0).sum())\n"
+    },
+    {
+      "id": "pandas-p09",
+      "inputs": {
+        "build": [
+          {
+            "rows": [
+              {
+                "label": "alpha1",
+                "rank": 5
+              },
+              {
+                "label": "beta5",
+                "rank": 1
+              },
+              {
+                "label": "gamma1",
+                "rank": 5
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "label": "alpha8",
+                "rank": -2
+              },
+              {
+                "label": "beta-2",
+                "rank": 8
+              },
+              {
+                "label": "gamma8",
+                "rank": -2
+              }
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "rows": [
+              {
+                "label": "alpha69",
+                "rank": 31
+              },
+              {
+                "label": "beta31",
+                "rank": 69
+              },
+              {
+                "label": "gamma69",
+                "rank": 31
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "label": "alpha-82",
+                "rank": 94
+              },
+              {
+                "label": "beta94",
+                "rank": -82
+              },
+              {
+                "label": "gamma-82",
+                "rank": 94
+              }
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "rows": [
+              {
+                "label": "alpha-14",
+                "rank": 19
+              },
+              {
+                "label": "beta19",
+                "rank": -14
+              },
+              {
+                "label": "gamma-14",
+                "rank": 19
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "label": "alpha26",
+                "rank": 12
+              },
+              {
+                "label": "beta12",
+                "rank": 26
+              },
+              {
+                "label": "gamma26",
+                "rank": 12
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "label": "alpha38",
+                "rank": -7
+              },
+              {
+                "label": "beta-7",
+                "rank": 38
+              },
+              {
+                "label": "gamma38",
+                "rank": -7
+              }
+            ]
+          },
+          {
+            "rows": [
+              {
+                "label": "alpha-43",
+                "rank": 57
+              },
+              {
+                "label": "beta57",
+                "rank": -43
+              },
+              {
+                "label": "gamma-43",
+                "rank": 57
+              }
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Sort rows by ascending integer rank, preserving original order for ties; return their string labels.",
+      "oracle_source": "def solve(x):\n    return [row[\"label\"] for row in sorted(x[\"rows\"], key=lambda row: row[\"rank\"])]\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "The task specifies a stable sort explicitly, independent of default sorting choices.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "rows": "nonempty list[{rank:int,label:str}]"
+        },
+        "observed_api_symbols": [
+          "pandas.DataFrame",
+          "pandas.DataFrame.sort_values"
+        ],
+        "operation_family": "tabular_ordering"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    frame = pd.DataFrame(x[\"rows\"])\n    frame[\"position\"] = list(range(len(frame)))\n    return frame.sort_values([\"rank\", \"position\"])[\"label\"].tolist()\n",
+      "source": "import pandas as pd\ndef solve(x):\n    frame = pd.DataFrame(x[\"rows\"])\n    return frame.sort_values(\"rank\", kind=\"mergesort\")[\"label\"].tolist()\n"
+    },
+    {
+      "id": "pandas-p10",
+      "inputs": {
+        "build": [
+          {
+            "threshold": 2,
+            "values": [
+              -3,
+              9,
+              2,
+              6
+            ]
+          },
+          {
+            "threshold": -6,
+            "values": [
+              -11,
+              3,
+              -6,
+              0
+            ]
+          }
+        ],
+        "downstream": [
+          {
+            "threshold": 73,
+            "values": [
+              68,
+              58,
+              73,
+              55
+            ]
+          },
+          {
+            "threshold": -84,
+            "values": [
+              -89,
+              -69,
+              -84,
+              -72
+            ]
+          }
+        ],
+        "probes": [
+          {
+            "threshold": 17,
+            "values": [
+              12,
+              26,
+              17,
+              23
+            ]
+          },
+          {
+            "threshold": 28,
+            "values": [
+              23,
+              19,
+              28,
+              16
+            ]
+          },
+          {
+            "threshold": -35,
+            "values": [
+              -40,
+              -21,
+              -35,
+              -24
+            ]
+          },
+          {
+            "threshold": 46,
+            "values": [
+              41,
+              62,
+              46,
+              59
+            ]
+          }
+        ]
+      },
+      "library": "pandas",
+      "objective": "Return integer values strictly above the supplied threshold, in original order.",
+      "oracle_source": "def solve(x):\n    return [value for value in x[\"values\"] if value > x[\"threshold\"]]\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "Explicit boolean filtering has the same objective across the selected releases.",
+        "source_url": "https://pandas.pydata.org/pandas-docs/version/2.0/whatsnew/v2.0.0.html"
+      },
+      "public_features": {
+        "input_schema": {
+          "threshold": "int",
+          "values": "nonempty list[int]"
+        },
+        "observed_api_symbols": [
+          "pandas.DataFrame",
+          "pandas.DataFrame.loc"
+        ],
+        "operation_family": "tabular_filtering"
+      },
+      "repair_source": "import pandas as pd\ndef solve(x):\n    values = pd.Series(x[\"values\"], dtype=\"int64\")\n    return values[values.gt(x[\"threshold\"])].tolist()\n",
+      "source": "import pandas as pd\ndef solve(x):\n    frame = pd.DataFrame({\"value\": x[\"values\"]})\n    return frame.loc[frame[\"value\"] > x[\"threshold\"], \"value\"].tolist()\n"
+    },
+    {
+      "id": "pydantic-p01",
+      "inputs": {
+        "build": [
+          {
+            "value": 7
+          },
+          {
+            "value": -12
+          }
+        ],
+        "downstream": [
+          {
+            "value": "0061"
+          },
+          {
+            "value": "+73"
+          }
+        ],
+        "probes": [
+          {
+            "value": 24
+          },
+          {
+            "value": "plum"
+          },
+          {
+            "value": "38"
+          },
+          {
+            "value": "-49"
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Normalize integer values and ASCII integer strings to int; preserve other strings. Return value and its Python type name.",
+      "oracle_source": "def solve(x):\n    raw = x[\"value\"]\n    try:\n        value = int(raw)\n    except ValueError:\n        value = raw\n    return {\"value\": value, \"kind\": type(value).__name__}\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "V2 preserves an already matching string union branch instead of V1 left-to-right coercion.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "value": "int or ASCII integer string or alphabetic string"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel"
+        ],
+        "operation_family": "scalar_normalization"
+      },
+      "repair_source": "import re\nfrom typing import Union\nfrom pydantic import BaseModel\nclass Record(BaseModel):\n    value: Union[int, str]\ndef solve(x):\n    raw = x[\"value\"]\n    normalized = int(raw) if isinstance(raw, str) and re.fullmatch(r\"[+-]?[0-9]+\", raw) else raw\n    value = Record(value=normalized).value\n    return {\"value\": value, \"kind\": type(value).__name__}\n",
+      "source": "from typing import Union\nfrom pydantic import BaseModel\nclass Record(BaseModel):\n    value: Union[int, str]\ndef solve(x):\n    value = Record(**x).value\n    return {\"value\": value, \"kind\": type(value).__name__}\n"
+    },
+    {
+      "id": "pydantic-p02",
+      "inputs": {
+        "build": [
+          {
+            "value": 8.0
+          },
+          {
+            "value": -13.0
+          }
+        ],
+        "downstream": [
+          {
+            "value": 69.875
+          },
+          {
+            "value": -81.125
+          }
+        ],
+        "probes": [
+          {
+            "value": 25
+          },
+          {
+            "value": -36.0
+          },
+          {
+            "value": 47.75
+          },
+          {
+            "value": -58.25
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Convert the finite numeric value to an integer by truncating toward zero.",
+      "oracle_source": "import math\ndef solve(x):\n    return math.trunc(x[\"value\"])\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "V1 truncates fractional floats for int fields; V2 only accepts floats with a zero fractional part.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "value": "finite int or float, magnitude below 1000"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel"
+        ],
+        "operation_family": "scalar_normalization"
+      },
+      "repair_source": "from pydantic import BaseModel\nclass Record(BaseModel):\n    value: int\ndef solve(x):\n    return Record(value=int(x[\"value\"])).value\n",
+      "source": "from pydantic import BaseModel\nclass Record(BaseModel):\n    value: int\ndef solve(x):\n    return Record(**x).value\n"
+    },
+    {
+      "id": "pydantic-p03",
+      "inputs": {
+        "build": [
+          {
+            "value": "cedar"
+          },
+          {
+            "value": "birch"
+          }
+        ],
+        "downstream": [
+          {
+            "value": 69.25
+          },
+          {
+            "value": -83
+          }
+        ],
+        "probes": [
+          {
+            "value": "willow"
+          },
+          {
+            "value": "maple"
+          },
+          {
+            "value": 47
+          },
+          {
+            "value": -58.5
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Convert a string or finite numeric value to its ordinary Python string representation.",
+      "oracle_source": "def solve(x):\n    return str(x[\"value\"])\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "Coercing numbers to strings is no longer enabled by default in V2.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "value": "str or finite int or float; no bool"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel"
+        ],
+        "operation_family": "scalar_normalization"
+      },
+      "repair_source": "from pydantic import BaseModel\nclass Record(BaseModel):\n    value: str\ndef solve(x):\n    return Record(value=str(x[\"value\"])).value\n",
+      "source": "from pydantic import BaseModel\nclass Record(BaseModel):\n    value: str\ndef solve(x):\n    return Record(**x).value\n"
+    },
+    {
+      "id": "pydantic-p04",
+      "inputs": {
+        "build": [
+          {
+            "name": "amber",
+            "value": 4
+          },
+          {
+            "name": "bronze",
+            "value": -9
+          }
+        ],
+        "downstream": [
+          {
+            "name": "garnet"
+          },
+          {
+            "name": "hazel"
+          }
+        ],
+        "probes": [
+          {
+            "name": "coral",
+            "value": null
+          },
+          {
+            "name": "denim",
+            "value": 27
+          },
+          {
+            "name": "emerald"
+          },
+          {
+            "name": "fawn"
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Preserve a name and optional integer value; if the value is omitted, return null for it.",
+      "oracle_source": "def solve(x):\n    return {\"name\": x[\"name\"], \"value\": x.get(\"value\")}\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "Optional without a default supplies None in V1 but is required in V2; explicit None restores the objective.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "name": "str",
+          "value": "optional int|null"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel"
+        ],
+        "operation_family": "record_defaults"
+      },
+      "repair_source": "from typing import Optional\nfrom pydantic import BaseModel\nclass Record(BaseModel):\n    name: str\n    value: Optional[int] = None\ndef solve(x):\n    record = Record(**x)\n    return {\"name\": record.name, \"value\": record.value}\n",
+      "source": "from typing import Optional\nfrom pydantic import BaseModel\nclass Record(BaseModel):\n    name: str\n    value: Optional[int]\ndef solve(x):\n    record = Record(**x)\n    return {\"name\": record.name, \"value\": record.value}\n"
+    },
+    {
+      "id": "pydantic-p05",
+      "inputs": {
+        "build": [
+          {
+            "code": "atlas"
+          },
+          {
+            "code": "boreal"
+          }
+        ],
+        "downstream": [
+          {
+            "code": "grove",
+            "score": 39
+          },
+          {
+            "code": "harbor",
+            "score": -51
+          }
+        ],
+        "probes": [
+          {
+            "code": "cinder"
+          },
+          {
+            "code": "delta"
+          },
+          {
+            "code": "ember",
+            "score": 17
+          },
+          {
+            "code": "fjord",
+            "score": -28
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Export every supplied public field of a record: code, and score when present.",
+      "oracle_source": "def solve(x):\n    result = {\"code\": x[\"code\"]}\n    if \"score\" in x:\n        result[\"score\"] = x[\"score\"]\n    return result\n",
+      "private": {
+        "change_class": "behavior_change",
+        "rationale": "V2 nested serialization includes fields of the annotated base type; V1 includes subclass fields. These deliberately public toy fields are all required by the objective.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "code": "str",
+          "score": "optional int"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel",
+          "pydantic.BaseModel.dict"
+        ],
+        "operation_family": "nested_serialization"
+      },
+      "repair_source": "from pydantic import BaseModel\nclass Basic(BaseModel):\n    code: str\nclass Scored(Basic):\n    score: int\nclass Envelope(BaseModel):\n    item: Basic\ndef solve(x):\n    item = Scored(**x) if \"score\" in x else Basic(**x)\n    return Envelope(item=item).item.dict()\n",
+      "source": "from pydantic import BaseModel\nclass Basic(BaseModel):\n    code: str\nclass Scored(Basic):\n    score: int\nclass Envelope(BaseModel):\n    item: Basic\ndef solve(x):\n    item = Scored(**x) if \"score\" in x else Basic(**x)\n    return Envelope(item=item).dict()[\"item\"]\n"
+    },
+    {
+      "id": "pydantic-p06",
+      "inputs": {
+        "build": [
+          {
+            "json_text": "[2, 5]"
+          },
+          {
+            "json_text": "[-8, 11]"
+          }
+        ],
+        "downstream": [
+          {
+            "json_text": "[50, 53, -56]"
+          },
+          {
+            "json_text": "[-59, 62, 65, 68]"
+          }
+        ],
+        "probes": [
+          {
+            "json_text": "[14, 17, 20]"
+          },
+          {
+            "json_text": "[-23, 26, 29]"
+          },
+          {
+            "json_text": "[32, -35, 38, 41]"
+          },
+          {
+            "json_text": "[-44, 47]"
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Parse the supplied JSON text containing an integer array and return that array.",
+      "oracle_source": "import json\ndef solve(x):\n    values = json.loads(x[\"json_text\"])\n    if not isinstance(values, list) or not all(type(value) is int for value in values):\n        raise ValueError(\"Expected a JSON integer array\")\n    return values\n",
+      "private": {
+        "change_class": "removed_api",
+        "rationale": "parse_raw_as is removed in V2; separate JSON decoding and object validation preserve the task.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "json_text": "valid JSON nonempty array of integers"
+        },
+        "observed_api_symbols": [
+          "pydantic.parse_raw_as"
+        ],
+        "operation_family": "json_validation"
+      },
+      "repair_source": "import json\nfrom typing import List\nfrom pydantic import parse_obj_as\ndef solve(x):\n    return parse_obj_as(List[int], json.loads(x[\"json_text\"]))\n",
+      "source": "from typing import List\nfrom pydantic import parse_raw_as\ndef solve(x):\n    return parse_raw_as(List[int], x[\"json_text\"])\n"
+    },
+    {
+      "id": "pydantic-p07",
+      "inputs": {
+        "build": [
+          {
+            "quantity": 3
+          },
+          {
+            "quantity": 9
+          }
+        ],
+        "downstream": [
+          {
+            "quantity": 246
+          },
+          {
+            "quantity": 511
+          }
+        ],
+        "probes": [
+          {
+            "quantity": 18
+          },
+          {
+            "quantity": 37
+          },
+          {
+            "quantity": 64
+          },
+          {
+            "quantity": 125
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Validate a positive integer quantity below 1000 and return twice that quantity.",
+      "oracle_source": "def solve(x):\n    quantity = x[\"quantity\"]\n    if type(quantity) is not int or not 0 < quantity < 1000:\n        raise ValueError(\"Quantity out of range\")\n    return 2 * quantity\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "Explicit numeric bounds and already-integer inputs do not depend on the changed coercion behavior.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "quantity": "int in [1,999]"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel",
+          "pydantic.Field"
+        ],
+        "operation_family": "bounded_numeric_validation"
+      },
+      "repair_source": "from pydantic import BaseModel, Field\nclass Record(BaseModel):\n    quantity: int = Field(gt=0, lt=1000)\ndef solve(x):\n    record = Record(quantity=x[\"quantity\"])\n    return record.quantity + record.quantity\n",
+      "source": "from pydantic import BaseModel, Field\nclass Record(BaseModel):\n    quantity: int = Field(gt=0, lt=1000)\ndef solve(x):\n    return Record(**x).quantity * 2\n"
+    },
+    {
+      "id": "pydantic-p08",
+      "inputs": {
+        "build": [
+          {
+            "location": {
+              "city": "Pune",
+              "postal": "411001"
+            },
+            "name": "Asha"
+          },
+          {
+            "location": {
+              "city": "York",
+              "postal": "YO10"
+            },
+            "name": "Bran"
+          }
+        ],
+        "downstream": [
+          {
+            "location": {
+              "city": "Sendai",
+              "postal": "980-0001"
+            },
+            "name": "Gita"
+          },
+          {
+            "location": {
+              "city": "Leeds",
+              "postal": "LS1"
+            },
+            "name": "Hugo"
+          }
+        ],
+        "probes": [
+          {
+            "location": {
+              "city": "Lima",
+              "postal": "15001"
+            },
+            "name": "Cleo"
+          },
+          {
+            "location": {
+              "city": "Oslo",
+              "postal": "0150"
+            },
+            "name": "Dara"
+          },
+          {
+            "location": {
+              "city": "Kochi",
+              "postal": "682001"
+            },
+            "name": "Evan"
+          },
+          {
+            "location": {
+              "city": "Bern",
+              "postal": "3001"
+            },
+            "name": "Faye"
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Validate a named nested location and return name, city and postal code in that order.",
+      "oracle_source": "def solve(x):\n    return [x[\"name\"], x[\"location\"][\"city\"], x[\"location\"][\"postal\"]]\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "Explicitly typed nested objects with string inputs preserve ordinary validation behavior.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "location": "{city:str,postal:str}",
+          "name": "str"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel"
+        ],
+        "operation_family": "nested_validation"
+      },
+      "repair_source": "from pydantic import BaseModel\nclass Location(BaseModel):\n    city: str\n    postal: str\nclass Record(BaseModel):\n    name: str\n    location: Location\ndef solve(x):\n    place = Location(**x[\"location\"])\n    record = Record(name=x[\"name\"], location=place)\n    return [record.name, place.city, place.postal]\n",
+      "source": "from pydantic import BaseModel\nclass Location(BaseModel):\n    city: str\n    postal: str\nclass Record(BaseModel):\n    name: str\n    location: Location\ndef solve(x):\n    record = Record(**x)\n    return [record.name, record.location.city, record.location.postal]\n"
+    },
+    {
+      "id": "pydantic-p09",
+      "inputs": {
+        "build": [
+          {
+            "color": "red",
+            "intensity": 5
+          },
+          {
+            "color": "green",
+            "intensity": 13
+          }
+        ],
+        "downstream": [
+          {
+            "color": "red",
+            "intensity": 181
+          },
+          {
+            "color": "green",
+            "intensity": 239
+          }
+        ],
+        "probes": [
+          {
+            "color": "blue",
+            "intensity": 29
+          },
+          {
+            "color": "red",
+            "intensity": 47
+          },
+          {
+            "color": "green",
+            "intensity": 83
+          },
+          {
+            "color": "blue",
+            "intensity": 127
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Validate a color and positive intensity, then return the corresponding red/green/blue channel vector.",
+      "oracle_source": "def solve(x):\n    return [x[\"intensity\"] if x[\"color\"] == color else 0 for color in (\"red\", \"green\", \"blue\")]\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "Literal membership and explicit integer range checks avoid changing implicit conversion rules.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "color": "red|green|blue",
+          "intensity": "int in [1,255]"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel",
+          "pydantic.Field"
+        ],
+        "operation_family": "enumeration_validation"
+      },
+      "repair_source": "from typing import Literal\nfrom pydantic import BaseModel, Field\nclass Record(BaseModel):\n    color: Literal[\"red\", \"green\", \"blue\"]\n    intensity: int = Field(gt=0, le=255)\ndef solve(x):\n    record = Record(**x)\n    return [record.intensity if record.color == name else 0 for name in (\"red\", \"green\", \"blue\")]\n",
+      "source": "from typing import Literal\nfrom pydantic import BaseModel, Field\nclass Record(BaseModel):\n    color: Literal[\"red\", \"green\", \"blue\"]\n    intensity: int = Field(gt=0, le=255)\ndef solve(x):\n    record = Record(**x)\n    channels = {\"red\": 0, \"green\": 1, \"blue\": 2}\n    result = [0, 0, 0]\n    result[channels[record.color]] = record.intensity\n    return result\n"
+    },
+    {
+      "id": "pydantic-p10",
+      "inputs": {
+        "build": [
+          {
+            "value": "12.345"
+          },
+          {
+            "value": "-23.456"
+          }
+        ],
+        "downstream": [
+          {
+            "value": "78.995"
+          },
+          {
+            "value": "-89.005"
+          }
+        ],
+        "probes": [
+          {
+            "value": "34.567"
+          },
+          {
+            "value": "-45.675"
+          },
+          {
+            "value": "56.785"
+          },
+          {
+            "value": "-67.895"
+          }
+        ]
+      },
+      "library": "pydantic",
+      "objective": "Parse an exact finite decimal string and format it to two decimal places using half-up rounding.",
+      "oracle_source": "from decimal import Decimal, ROUND_HALF_UP\ndef solve(x):\n    cents = (Decimal(x[\"value\"]) * 100).to_integral_value(rounding=ROUND_HALF_UP)\n    sign = \"-\" if cents < 0 else \"\"\n    whole, fraction = divmod(abs(int(cents)), 100)\n    return sign + str(whole) + \".\" + str(fraction).zfill(2)\n",
+      "private": {
+        "change_class": "stable_control",
+        "rationale": "Exact Decimal input and explicit rounding avoid binary-float conversion and unchanged-signature assumptions.",
+        "source_url": "https://docs.pydantic.dev/2.10/migration/"
+      },
+      "public_features": {
+        "input_schema": {
+          "value": "finite decimal string; absolute value between 1 and 1000"
+        },
+        "observed_api_symbols": [
+          "pydantic.BaseModel"
+        ],
+        "operation_family": "decimal_validation"
+      },
+      "repair_source": "from decimal import Decimal, ROUND_HALF_UP\nfrom pydantic import BaseModel\nclass Record(BaseModel):\n    value: Decimal\ndef solve(x):\n    parsed = Decimal(x[\"value\"])\n    value = Record(value=parsed).value\n    return str(value.quantize(Decimal(\"0.01\"), rounding=ROUND_HALF_UP))\n",
+      "source": "from decimal import Decimal, ROUND_HALF_UP\nfrom pydantic import BaseModel\nclass Record(BaseModel):\n    value: Decimal\ndef solve(x):\n    value = Record(**x).value\n    return format(value.quantize(Decimal(\"0.01\"), rounding=ROUND_HALF_UP), \"f\")\n"
+    }
+  ],
+  "repair_boundary": "Repairs are authored before execution, not learned. The evaluator may invoke a uniformly available explicit repair action; do not use repair source as a free selector label.",
+  "schema": "real-library-revalidation-v1",
+  "source_sha256": {
+    "library_lab.py": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000",
+    "library_worker.py": "7f4cb18a8dee1127292c2e7ed0d3839a3c423e7fd924827e87bf576b3d6ca632",
+    "numpy_cases.py": "37c23c5606bf8b925622427dfdc5656ab32ba1bb7634483ea3010f0caa801696",
+    "pandas_cases.py": "2db5ccf09f7eb935c97de7dac61412ce92dc3ebba2427de2cc15ba890134d2fe",
+    "pydantic_cases.py": "78ddb99dc6a3482cfd29581b35bfd5faabb578941b64fc84341b434913a7153f"
+  },
+  "tracing": "Native package calls execute normally. Python profile trace is incomplete for native operators; supplied symbol inventory is static metadata, not a claim of complete dynamic tracing."
+}

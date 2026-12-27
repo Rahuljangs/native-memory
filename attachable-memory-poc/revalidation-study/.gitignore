@@ -1,0 +1,7 @@
+.python/
+.cache/
+*.sqlite
+*.sqlite-*
+*.db
+*.npy
+*.npz

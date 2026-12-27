@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-12-27T10:36:22.797841+00:00",
+  "environment": "old",
+  "manifest_sha256": "56da29c399686ad1f1c87bfd4237abf35c3b9b93ac694f210a1bb0e0cf115f44",
+  "scope": "Raw evaluator-only full grid; no selector may inspect unselected probes or downstream outcomes.",
+  "source_sha256": {
+    "library_lab.py": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000",
+    "library_worker.py": "7f4cb18a8dee1127292c2e7ed0d3839a3c423e7fd924827e87bf576b3d6ca632",
+    "numpy_cases.py": "37c23c5606bf8b925622427dfdc5656ab32ba1bb7634483ea3010f0caa801696",
+    "pandas_cases.py": "2db5ccf09f7eb935c97de7dac61412ce92dc3ebba2427de2cc15ba890134d2fe",
+    "pydantic_cases.py": "78ddb99dc6a3482cfd29581b35bfd5faabb578941b64fc84341b434913a7153f"
+  }
+}

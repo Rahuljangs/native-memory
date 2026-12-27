@@ -1,0 +1,62 @@
+{
+  "archive_index_sha256": "865a3335c8eaa34a9c6cc63369ff92fc57f2c2b3f6e0519b0cde78fa22f1fe4f",
+  "curve_rows": 480,
+  "frozen_protocol_sha256": "192395731a23915f9b31ccd2628309ee05bd34bc99becf71d6c7969d54e0ddd1",
+  "library_executions": 0,
+  "limits": [
+    "Replays selector/storage decisions from previously executed observation grids.",
+    "Original run protocol is rewritten only inside the disposable workspace; original evidence is unchanged.",
+    "Common store.py and __init__.py were not pinned by the original selector protocol; their current hashes are reported separately."
+  ],
+  "model_calls": 0,
+  "original_selection_sha256": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1",
+  "passed": true,
+  "primary_rows": 360,
+  "raw_input_files_checked": 8,
+  "replayed_selection_sha256": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1",
+  "schema": "frozen-selection-replay-v1",
+  "semantic_result_equal": true,
+  "source_resolution": [
+    {
+      "original_path": "revalidation-study/policy.py",
+      "resolved_from": "live",
+      "sha256": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c"
+    },
+    {
+      "original_path": "revalidation-study/POLICY_PROTOCOL.md",
+      "resolved_from": "live",
+      "sha256": "cb8b0d586f8cdbb1545a64e62cb47e31a83682d92a1c79c237a4b137ac3c931a"
+    },
+    {
+      "original_path": "revalidation-study/library_manifest.json",
+      "resolved_from": "live",
+      "sha256": "56da29c399686ad1f1c87bfd4237abf35c3b9b93ac694f210a1bb0e0cf115f44"
+    },
+    {
+      "archive_path": "revalidation-study/source-archive/0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3.py",
+      "original_path": "src/attachable_memory/revalidation.py",
+      "resolved_from": "archive",
+      "sha256": "0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3"
+    },
+    {
+      "original_path": "revalidation-study/run_selection.py",
+      "resolved_from": "live",
+      "sha256": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17"
+    },
+    {
+      "archive_path": "revalidation-study/source-archive/21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453.py",
+      "original_path": "revalidation-study/json_memory.py",
+      "resolved_from": "archive",
+      "sha256": "21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453"
+    },
+    {
+      "original_path": "revalidation-study/library_lab.py",
+      "resolved_from": "live",
+      "sha256": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000"
+    }
+  ],
+  "supporting_live_sources_sha256": {
+    "src/attachable_memory/__init__.py": "5ca29cc87196508cd02e20a835dbfd177a9e6d03fe41edaa19c2e6c36190f2e0",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+  }
+}

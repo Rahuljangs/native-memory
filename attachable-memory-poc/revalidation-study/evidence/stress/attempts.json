@@ -1,0 +1,3330 @@
+[
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "a": 113,
+      "b": 28
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "a": 111,
+      "b": 26
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "a": 56,
+      "b": 13
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "a": 0,
+      "b": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "a": -118,
+      "b": -20
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "a": -120,
+      "b": -22
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "a": -60,
+      "b": -11
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "numpy_int8_add",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "a": 0,
+      "b": 0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "a": 18,
+      "b": 19
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "a": 16,
+      "b": 17
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "a": 8,
+      "b": 9
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "a": 0,
+      "b": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "a": 211,
+      "b": 4
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "a": 209,
+      "b": 2
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "a": 105,
+      "b": 1
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "numpy_uint8_multiply",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "a": 0,
+      "b": 0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "a": -31999,
+      "b": 1001
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "a": -32001,
+      "b": 999
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "a": -16000,
+      "b": 500
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "a": 0,
+      "b": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "a": 32001,
+      "b": -899
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "a": 31999,
+      "b": -901
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "a": 16000,
+      "b": -450
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "numpy_int16_subtract",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "a": 0,
+      "b": 0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "a": 17.0,
+      "b": 1.0000004768371582
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "a": 15.0,
+      "b": -0.9999995231628418
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "a": 8.0,
+      "b": 2.384185791015625e-07
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "a": 0.0,
+      "b": 0.0
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "a": 33.0,
+      "b": 1.0000009536743164
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "a": 31.0,
+      "b": -0.9999990463256836
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "a": 16.0,
+      "b": 4.76837158203125e-07
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float32_add",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "a": 0.0,
+      "b": 0.0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "value": 9043
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "value": 9041
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "value": 4521
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "value": 0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "value": -70002
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "value": -70004
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "value": -35002
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_scalar_repr",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "value": 0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "value": "12.875"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "value": "12.875"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "value": "12.875"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "value": "12.875"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "value": -18.5
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "value": -20.5
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "value": -9.75
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_float_alias",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "value": 0.0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        8,
+        9,
+        3
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        6,
+        7,
+        1
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        3,
+        4,
+        1
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        -2,
+        -3,
+        6
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        -4,
+        -5,
+        4
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        -2,
+        -2,
+        2
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "numpy_product_alias",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        18,
+        32,
+        43
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        16,
+        30,
+        41
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        8,
+        15,
+        21
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        -111,
+        -18,
+        4
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        -113,
+        -20,
+        2
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        -56,
+        -10,
+        1
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "numpy_explicit_sum",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        9,
+        3,
+        8,
+        3
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        7,
+        1,
+        6,
+        1
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        4,
+        1,
+        3,
+        1
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        -18,
+        1,
+        32,
+        -7
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        -20,
+        -1,
+        30,
+        -9
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        -10,
+        0,
+        15,
+        -4
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "numpy_sort",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "lower": -2,
+      "upper": 10,
+      "values": [
+        -9,
+        13,
+        8
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "lower": -4,
+      "upper": 8,
+      "values": [
+        -11,
+        11,
+        6
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "lower": -2,
+      "upper": 4,
+      "values": [
+        -5,
+        6,
+        3
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "lower": 0,
+      "upper": 0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "lower": -11,
+      "upper": 21,
+      "values": [
+        45,
+        -30,
+        9
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "lower": -13,
+      "upper": 19,
+      "values": [
+        43,
+        -32,
+        7
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "lower": -6,
+      "upper": 10,
+      "values": [
+        22,
+        -16,
+        4
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "numpy_clip",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "lower": 0,
+      "upper": 0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "left": [
+        -28,
+        -26
+      ],
+      "right": [
+        54,
+        54
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "left": [
+        -30,
+        -28
+      ],
+      "right": [
+        52,
+        52
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "left": [
+        -15,
+        -14
+      ],
+      "right": [
+        26,
+        26
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "left": [
+        0,
+        0
+      ],
+      "right": [
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "left": [
+        68,
+        70
+      ],
+      "right": [
+        -10,
+        -10
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "left": [
+        66,
+        68
+      ],
+      "right": [
+        -12,
+        -12
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "left": [
+        33,
+        34
+      ],
+      "right": [
+        -6,
+        -6
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p01",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "left": [
+        0,
+        0
+      ],
+      "right": [
+        0,
+        0
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "labels": [
+        "west84",
+        "east-26"
+      ],
+      "values": [
+        85,
+        -25
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "labels": [
+        "west84",
+        "east-26"
+      ],
+      "values": [
+        83,
+        -27
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "labels": [
+        "west84",
+        "east-26"
+      ],
+      "values": [
+        42,
+        -13
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "labels": [
+        "west84",
+        "east-26"
+      ],
+      "values": [
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "labels": [
+        "west95",
+        "east33"
+      ],
+      "values": [
+        96,
+        34
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "labels": [
+        "west95",
+        "east33"
+      ],
+      "values": [
+        94,
+        32
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "labels": [
+        "west95",
+        "east33"
+      ],
+      "values": [
+        47,
+        16
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p02",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "labels": [
+        "west95",
+        "east33"
+      ],
+      "values": [
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 7
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "a": 59,
+          "b": 73
+        },
+        {
+          "a": 74,
+          "b": 58
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "a": 57,
+          "b": 71
+        },
+        {
+          "a": 72,
+          "b": 56
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "a": 29,
+          "b": 36
+        },
+        {
+          "a": 36,
+          "b": 28
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "a": 0,
+          "b": 0
+        },
+        {
+          "a": 0,
+          "b": 0
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "a": -80,
+          "b": 65
+        },
+        {
+          "a": 66,
+          "b": -81
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "a": -82,
+          "b": 63
+        },
+        {
+          "a": 64,
+          "b": -83
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "a": -41,
+          "b": 32
+        },
+        {
+          "a": 32,
+          "b": -41
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p03",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "a": 0,
+          "b": 0
+        },
+        {
+          "a": 0,
+          "b": 0
+        }
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 58,
+          "group": "A57"
+        },
+        {
+          "amount": -21,
+          "group": "B-22"
+        },
+        {
+          "amount": -78,
+          "group": "A57"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 56,
+          "group": "A57"
+        },
+        {
+          "amount": -23,
+          "group": "B-22"
+        },
+        {
+          "amount": -80,
+          "group": "A57"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 28,
+          "group": "A57"
+        },
+        {
+          "amount": -11,
+          "group": "B-22"
+        },
+        {
+          "amount": -40,
+          "group": "A57"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 0,
+          "group": "A57"
+        },
+        {
+          "amount": 0,
+          "group": "B-22"
+        },
+        {
+          "amount": 0,
+          "group": "A57"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 69,
+          "group": "A68"
+        },
+        {
+          "amount": 92,
+          "group": "B91"
+        },
+        {
+          "amount": 24,
+          "group": "A68"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 67,
+          "group": "A68"
+        },
+        {
+          "amount": 90,
+          "group": "B91"
+        },
+        {
+          "amount": 22,
+          "group": "A68"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 34,
+          "group": "A68"
+        },
+        {
+          "amount": 45,
+          "group": "B91"
+        },
+        {
+          "amount": 11,
+          "group": "A68"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p04",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 0,
+          "group": "A68"
+        },
+        {
+          "amount": 0,
+          "group": "B91"
+        },
+        {
+          "amount": 0,
+          "group": "A68"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 7
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "dates": [
+        "2024-07-14",
+        "Jul 29, 2024"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "dates": [
+        "2024-07-14",
+        "Jul 29, 2024"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "dates": [
+        "2024-07-14",
+        "Jul 29, 2024"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "dates": [
+        "2024-07-14",
+        "Jul 29, 2024"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "dates": [
+        "Aug 16, 2025",
+        "2025-08-31"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "dates": [
+        "Aug 16, 2025",
+        "2025-08-31"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "dates": [
+        "Aug 16, 2025",
+        "2025-08-31"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p05",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "dates": [
+        "Aug 16, 2025",
+        "2025-08-31"
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "a": 68,
+          "b": -30,
+          "label": "first"
+        },
+        {
+          "a": 72,
+          "b": -32,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "a": 66,
+          "b": -32,
+          "label": "first"
+        },
+        {
+          "a": 70,
+          "b": -34,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "a": 33,
+          "b": -16,
+          "label": "first"
+        },
+        {
+          "a": 35,
+          "b": -17,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "a": 0,
+          "b": 0,
+          "label": "first"
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "a": 90,
+          "b": 75,
+          "label": "first"
+        },
+        {
+          "a": 94,
+          "b": 73,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "a": 88,
+          "b": 73,
+          "label": "first"
+        },
+        {
+          "a": 92,
+          "b": 71,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "a": 44,
+          "b": 37,
+          "label": "first"
+        },
+        {
+          "a": 46,
+          "b": 36,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p06",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "a": 0,
+          "b": 0,
+          "label": "first"
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "label": "second"
+        }
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 72,
+          "group": "oak"
+        },
+        {
+          "amount": -47,
+          "group": "pine"
+        },
+        {
+          "amount": 24,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 70,
+          "group": "oak"
+        },
+        {
+          "amount": -49,
+          "group": "pine"
+        },
+        {
+          "amount": 22,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 35,
+          "group": "oak"
+        },
+        {
+          "amount": -24,
+          "group": "pine"
+        },
+        {
+          "amount": 11,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 0,
+          "group": "oak"
+        },
+        {
+          "amount": 0,
+          "group": "pine"
+        },
+        {
+          "amount": 0,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 84,
+          "group": "oak"
+        },
+        {
+          "amount": 98,
+          "group": "pine"
+        },
+        {
+          "amount": 181,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 82,
+          "group": "oak"
+        },
+        {
+          "amount": 96,
+          "group": "pine"
+        },
+        {
+          "amount": 179,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 41,
+          "group": "oak"
+        },
+        {
+          "amount": 48,
+          "group": "pine"
+        },
+        {
+          "amount": 90,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p07",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "amount": 0,
+          "group": "oak"
+        },
+        {
+          "amount": 0,
+          "group": "pine"
+        },
+        {
+          "amount": 0,
+          "group": "oak"
+        }
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        -71,
+        null,
+        50,
+        -120
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        -73,
+        null,
+        48,
+        -122
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        -36,
+        null,
+        24,
+        -61
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        null,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "values": [
+        87,
+        null,
+        56,
+        32
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "values": [
+        85,
+        null,
+        54,
+        30
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "values": [
+        43,
+        null,
+        27,
+        15
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p08",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "values": [
+        0,
+        null,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha69",
+          "rank": 32
+        },
+        {
+          "label": "beta31",
+          "rank": 70
+        },
+        {
+          "label": "gamma69",
+          "rank": 32
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha69",
+          "rank": 30
+        },
+        {
+          "label": "beta31",
+          "rank": 68
+        },
+        {
+          "label": "gamma69",
+          "rank": 30
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha69",
+          "rank": 15
+        },
+        {
+          "label": "beta31",
+          "rank": 34
+        },
+        {
+          "label": "gamma69",
+          "rank": 15
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha69",
+          "rank": 0
+        },
+        {
+          "label": "beta31",
+          "rank": 0
+        },
+        {
+          "label": "gamma69",
+          "rank": 0
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha-82",
+          "rank": 95
+        },
+        {
+          "label": "beta94",
+          "rank": -81
+        },
+        {
+          "label": "gamma-82",
+          "rank": 95
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha-82",
+          "rank": 93
+        },
+        {
+          "label": "beta94",
+          "rank": -83
+        },
+        {
+          "label": "gamma-82",
+          "rank": 93
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha-82",
+          "rank": 47
+        },
+        {
+          "label": "beta94",
+          "rank": -41
+        },
+        {
+          "label": "gamma-82",
+          "rank": 47
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p09",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "rows": [
+        {
+          "label": "alpha-82",
+          "rank": 0
+        },
+        {
+          "label": "beta94",
+          "rank": 0
+        },
+        {
+          "label": "gamma-82",
+          "rank": 0
+        }
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 7
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "threshold": 74,
+      "values": [
+        69,
+        59,
+        74,
+        56
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "threshold": 72,
+      "values": [
+        67,
+        57,
+        72,
+        54
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "threshold": 36,
+      "values": [
+        34,
+        29,
+        36,
+        27
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "threshold": 0,
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "threshold": -83,
+      "values": [
+        -88,
+        -68,
+        -83,
+        -71
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "threshold": -85,
+      "values": [
+        -90,
+        -70,
+        -85,
+        -73
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "threshold": -42,
+      "values": [
+        -45,
+        -35,
+        -42,
+        -36
+      ]
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pandas-p10",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "threshold": 0,
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "value": "62"
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "value": "60"
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "value": "30"
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "value": "0"
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "value": "+73"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "value": "+73"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "value": "+73"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p01",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "value": "+73"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "value": 70.875
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "value": 68.875
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "value": 34.9375
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "value": 0.0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "value": -80.125
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "value": -82.125
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "value": -40.5625
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pydantic-p02",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "value": 0.0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "value": 70.25
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "value": 68.25
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "value": 34.625
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "value": 0.0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "value": -82
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "value": -84
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "value": -42
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pydantic-p03",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "value": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 7
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "name": "garnet"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "name": "garnet"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "name": "garnet"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "name": "garnet"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "name": "hazel"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "name": "hazel"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "name": "hazel"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p04",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "name": "hazel"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "code": "grove",
+      "score": 40
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "code": "grove",
+      "score": 38
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "code": "grove",
+      "score": 19
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "code": "grove",
+      "score": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "code": "harbor",
+      "score": -50
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "code": "harbor",
+      "score": -52
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "code": "harbor",
+      "score": -26
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pydantic-p05",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "code": "harbor",
+      "score": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 7
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "json_text": "[50, 53, -56]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "json_text": "[50, 53, -56]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "json_text": "[50, 53, -56]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "json_text": "[50, 53, -56]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "json_text": "[-59, 62, 65, 68]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "json_text": "[-59, 62, 65, 68]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "json_text": "[-59, 62, 65, 68]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p06",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "json_text": "[-59, 62, 65, 68]"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "quantity": 247
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "quantity": 245
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "quantity": 123
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "quantity": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "quantity": 512
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "quantity": 510
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "quantity": 255
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pydantic-p07",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "quantity": 0
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "location": {
+        "city": "Sendai",
+        "postal": "980-0001"
+      },
+      "name": "Gita"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "location": {
+        "city": "Sendai",
+        "postal": "980-0001"
+      },
+      "name": "Gita"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "location": {
+        "city": "Sendai",
+        "postal": "980-0001"
+      },
+      "name": "Gita"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "location": {
+        "city": "Sendai",
+        "postal": "980-0001"
+      },
+      "name": "Gita"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "location": {
+        "city": "Leeds",
+        "postal": "LS1"
+      },
+      "name": "Hugo"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "location": {
+        "city": "Leeds",
+        "postal": "LS1"
+      },
+      "name": "Hugo"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "location": {
+        "city": "Leeds",
+        "postal": "LS1"
+      },
+      "name": "Hugo"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p08",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "location": {
+        "city": "Leeds",
+        "postal": "LS1"
+      },
+      "name": "Hugo"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "color": "red",
+      "intensity": 182
+    },
+    "unique_new_input": true,
+    "challenge_index": 0
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "color": "red",
+      "intensity": 180
+    },
+    "unique_new_input": true,
+    "challenge_index": 1
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "color": "red",
+      "intensity": 90
+    },
+    "unique_new_input": true,
+    "challenge_index": 2
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "color": "red",
+      "intensity": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 3
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "color": "green",
+      "intensity": 240
+    },
+    "unique_new_input": true,
+    "challenge_index": 4
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "color": "green",
+      "intensity": 238
+    },
+    "unique_new_input": true,
+    "challenge_index": 5
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "color": "green",
+      "intensity": 119
+    },
+    "unique_new_input": true,
+    "challenge_index": 6
+  },
+  {
+    "procedure_id": "pydantic-p09",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "color": "green",
+      "intensity": 0
+    },
+    "unique_new_input": true,
+    "challenge_index": 7
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 0,
+    "transform": "increment",
+    "candidate": {
+      "value": "78.995"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 0,
+    "transform": "decrement",
+    "candidate": {
+      "value": "78.995"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 0,
+    "transform": "halve",
+    "candidate": {
+      "value": "78.995"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 0,
+    "transform": "zero",
+    "candidate": {
+      "value": "78.995"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 1,
+    "transform": "increment",
+    "candidate": {
+      "value": "-89.005"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 1,
+    "transform": "decrement",
+    "candidate": {
+      "value": "-89.005"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 1,
+    "transform": "halve",
+    "candidate": {
+      "value": "-89.005"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  },
+  {
+    "procedure_id": "pydantic-p10",
+    "base_index": 1,
+    "transform": "zero",
+    "candidate": {
+      "value": "-89.005"
+    },
+    "unique_new_input": false,
+    "challenge_index": null
+  }
+]

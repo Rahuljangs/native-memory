@@ -1,0 +1,27 @@
+# Frozen selective revalidation protocol
+
+This is a directed, authored real-library replay lab, separate from the LLM interface ablation. The `.nmem` runtime stores a procedure, successful old probe outputs, observed package fingerprints and scoped validation receipts. It never treats a version match or a passing sample as proof of semantic correctness.
+
+Thirty procedures cover NumPy 1.26.4→2.0.2, pandas 1.5.3→2.0.3 and Pydantic 1.10.21→2.10.6. Each has two build inputs, four validation inputs and two distinct downstream inputs. The bank is selected from known migration documentation and stable controls, not a random sample of real programs. Old source must pass all eight old inputs; invalid cases remain recorded and are excluded uniformly before target results. No replacement cases after target observation.
+
+## Policies fixed before target execution
+
+1. Raw reuse without validation.
+2. Exact-version retirement: changed package means abstention.
+3. Full replay: all six old build/validation inputs, stop at first mismatch.
+4. Nearest-input selective replay with budget in {1,2,4,6}.
+5. Random-prefix replay at the SAME budget selected for nearest-input replay, plus a separately leave-one-library-out tuned random policy. Seed 271828, fixed before outcomes. This is one fixed random ordering, not an expected-random-performance estimate. Report all budgets for both rankings as a risk/cost curve.
+
+Nearest-input distance uses recursively extracted JSON types, dictionary keys, list positions/lengths, string length/digit fraction and signed-log numeric values; absolute differences are normalized by the maximum magnitude across query and old bank. Distance ties use input-content hashes. No procedure IDs, family names, code, API symbols, migration descriptions, authored class, repair text, old warnings or current downstream labels enter features. Selection sees only the current downstream INPUT, old successful probe results, and target observations of probes it explicitly requests. Private evaluator labels are never returned by that capability. The bank contains build inputs too; full replay and selective replay share the same bank.
+
+Three leave-one-library-out folds choose the nearest policy's budget by minimizing `10*unsafe_reuse + unnecessary_abstention + 0.05*paid_probe_calls` on only the other two libraries' downstream tasks; ties use the smaller budget. The loss and candidates are fixed in source. Downstream labels of a held-out library cannot tune that fold. Humans did see all migration docs while authoring cases: 'unseen family' means held out from policy calibration, not a genuinely unknown upgrade or a test of model generalization. Only three library clusters exist.
+
+An executed probe passes iff accepted and JSON-normalized result matches its stored successful OLD observation. No oracle value from the target environment is used to validate it. Warnings remain recorded but do not themselves reject. An accepted procedure may still be wrong on the downstream input. Stop at first failed probe; report actual probes, planned budget, unsafe reuse (accepted wrong or exception on downstream), its accepted-wrong subset, correct reuse, unnecessary abstention and appropriate abstention. Abstention is not task completion. Authored repairs are reported separately as a feasibility upper bound; no automatic repair-agent claim.
+
+## `.nmem` and comparison boundary
+
+Receipts bind the procedure content, observed package fingerprint, validator version and exact downstream query digest. The procedure document includes source and the full old input/result probe bank; its content hash binds those references. Fold-specific files isolate validation state. Exact scope means only an identical query can use the same receipt; no cross-input safety guarantee. Environment or source changes expire evidence; unrelated records must survive. Reopening the file must preserve evidence. Runtime tests include stale writes, ABA changes and wrong scope. Identical validation policy and observations are replayed with persisted JSON; JSON can reproduce decisions. The contribution under test is a portable `.nmem` lifecycle, not a file extension that raises accuracy.
+
+Raw full-grid target execution may be materialized once as evaluator evidence. Policy replay must expose and charge ONLY requested probe observations; unselected probes and downstream outcomes are inaccessible to `policy.validate`. Costs are policy action counts, not repeated physical subprocess calls. Report this offline-replay accounting explicitly. Downstream execution cost is one call for each reused procedure and zero for abstention; separate from validation calls. Old-bank construction cost (six calls per procedure, plus held-out old validity checks) is reported separately. Cold validation and repeated identical-query reuse are distinct; no token/latency advantage follows from this experiment.
+
+Actual Python/C callable traces and package versions are recorded. Native operators can be absent from profiler output, so complete dependency discovery is not claimed. Package environment is observed by host import/version fingerprint; source code is trusted authored fixture code. Target signatures are not available free: this policy does not use signature introspection. Each selected target probe supplies actual output, error, warnings and trace. Dependency-aware full replay is equivalent to full replay for the main own-library-upgrade events; there is no special selective advantage from calling the same baseline by a new name.

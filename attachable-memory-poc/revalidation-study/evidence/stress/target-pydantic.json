@@ -1,0 +1,1621 @@
+{
+  "machine": "arm64",
+  "manifest_sha256": "6f6c4031082cf94652e85f6731837567a3cd4086b9a3b401ffb334b975ae0eff",
+  "mlx_imported": false,
+  "model_calls": 0,
+  "network_attempts": [],
+  "package_versions": {
+    "pydantic": "2.10.6"
+  },
+  "platform": "darwin",
+  "python": "3.11.14",
+  "rows": [
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "kind": "int",
+          "value": 62
+        },
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": "62"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "kind": "str",
+          "value": "62"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.2260738750010205,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "kind": "int",
+          "value": 60
+        },
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": "60"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "kind": "str",
+          "value": "60"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.0008124999985739123,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "kind": "int",
+          "value": 30
+        },
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": "30"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "kind": "str",
+          "value": "30"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.0005180000007385388,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "kind": "int",
+          "value": 0
+        },
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": "0"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "kind": "str",
+          "value": "0"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.0004895829988527112,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 70,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": 70.875
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=70.875, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/int_from_float",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.0005145840004843194,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 68,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": 68.875
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=68.875, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/int_from_float",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.0004982499995094258,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 34,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": 34.9375
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=34.9375, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/int_from_float",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00034170800063293427,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": 0.0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": 0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00039729200216243044,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -80,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "value": -80.125
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=-80.125, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/int_from_float",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00029320799876586534,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -82,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "value": -82.125
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=-82.125, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/int_from_float",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00048445799984619953,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -40,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "value": -40.5625
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid integer, got a number with a fractional part [type=int_from_float, input_value=-40.5625, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/int_from_float",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00027387500085751526,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "70.25",
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": 70.25
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=70.25, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00026050000087707303,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "68.25",
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": 68.25
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=68.25, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.000263625002844492,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "34.625",
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": 34.625
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=34.625, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00024408299941569567,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "0.0",
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": 0.0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=0.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.0002512499995646067,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "-82",
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "value": -82
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=-82, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00023904100089566782,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "-84",
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "value": -84
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=-84, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.000251124998612795,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "-42",
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "value": -42
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=-42, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00035533300251699984,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "0",
+        "oracle_error": null
+      },
+      "index": 7,
+      "input": {
+        "value": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nvalue\n  Input should be a valid string [type=string_type, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.10/v/string_type",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.0002568339987192303,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "grove",
+          "score": 40
+        },
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "code": "grove",
+        "score": 40
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "grove"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0011353330010024365,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "grove",
+          "score": 38
+        },
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "code": "grove",
+        "score": 38
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "grove"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0011175409999850672,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "grove",
+          "score": 19
+        },
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "code": "grove",
+        "score": 19
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "grove"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0010814169982040767,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "grove",
+          "score": 0
+        },
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "code": "grove",
+        "score": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "grove"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0009552919982525054,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "harbor",
+          "score": -50
+        },
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "code": "harbor",
+        "score": -50
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "harbor"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.000897541998710949,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "harbor",
+          "score": -52
+        },
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "code": "harbor",
+        "score": -52
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "harbor"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0014676249993499368,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "harbor",
+          "score": -26
+        },
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "code": "harbor",
+        "score": -26
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "harbor"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0008271659971796907,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": {
+          "code": "harbor",
+          "score": 0
+        },
+        "oracle_error": null
+      },
+      "index": 7,
+      "input": {
+        "code": "harbor",
+        "score": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__",
+          "pydantic._internal._model_construction.__instancecheck__",
+          "pydantic.main.dict",
+          "pydantic.warnings.__init__",
+          "pydantic.main.model_dump"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": {
+          "code": "harbor"
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.10/migration/",
+            "type": "PydanticDeprecatedSince20"
+          }
+        ]
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0008328750009241048,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 494,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "quantity": 247
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": 494,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0005997500011289958,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 490,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "quantity": 245
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": 490,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.00039454099896829575,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 246,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "quantity": 123
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": 246,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0003590829983295407,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": null,
+        "oracle_error": {
+          "message": "Quantity out of range",
+          "type": "ValueError"
+        }
+      },
+      "index": 3,
+      "input": {
+        "quantity": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nquantity\n  Input should be greater than 0 [type=greater_than, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.10/v/greater_than",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0003761670013773255,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 1024,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "quantity": 512
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": 1024,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0003532090013322886,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 1020,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "quantity": 510
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": 1020,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0003465000008873176,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 510,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "quantity": 255
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": 510,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0003505419990688097,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          182,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "color": "red",
+        "intensity": 182
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": [
+          182,
+          0,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.000715124999260297,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          180,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "color": "red",
+        "intensity": 180
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": [
+          180,
+          0,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0005135829997016117,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          90,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "color": "red",
+        "intensity": 90
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": [
+          90,
+          0,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0004868340001848992,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": [
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "color": "red",
+        "intensity": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nintensity\n  Input should be greater than 0 [type=greater_than, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.10/v/greater_than",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0007075829998939298,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          240,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "color": "green",
+        "intensity": 240
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": [
+          0,
+          240,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0005475829966599122,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          238,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "color": "green",
+        "intensity": 238
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": [
+          0,
+          238,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.000521958001627354,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          119,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "color": "green",
+        "intensity": 119
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": null,
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": [
+          0,
+          119,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0004977919998054858,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": [
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 7,
+      "input": {
+        "color": "green",
+        "intensity": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "pydantic.main.__init__"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nintensity\n  Input should be greater than 0 [type=greater_than, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.10/v/greater_than",
+          "type": "ValidationError"
+        },
+        "package_versions": {
+          "pydantic": "2.10.6"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0006677090023003984,
+      "split": "downstream",
+      "variant": "source"
+    }
+  ],
+  "worker_stderr": ""
+}

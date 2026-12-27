@@ -15,6 +15,8 @@ selected-view, retrieval and workflow experiments have separate
 from their own recorded protocols; the baseline measurements do not establish
 benefits for the new mechanisms.
 
+The newer [procedure revalidation study](revalidation-study/README.md) adds scoped validation receipts to the same `.nmem` file, standardizes finite tool calls with JSON Schema, and tests real NumPy, pandas and Pydantic upgrades. Its matched JSON/existing-system controls and supplementary failure cases are retained separately.
+
 ## What the file contains
 
 `.nmem` is a versioned **SQLite application file**, with four tables:

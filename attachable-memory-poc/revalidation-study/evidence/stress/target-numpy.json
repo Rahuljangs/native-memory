@@ -1,0 +1,2479 @@
+{
+  "machine": "arm64",
+  "manifest_sha256": "6f6c4031082cf94652e85f6731837567a3cd4086b9a3b401ffb334b975ae0eff",
+  "mlx_imported": false,
+  "model_calls": 0,
+  "network_attempts": [],
+  "package_versions": {
+    "numpy": "2.0.2"
+  },
+  "platform": "darwin",
+  "python": "3.12.14",
+  "rows": [
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 141,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": 113,
+        "b": 28
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -115,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar add",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 0.2515918329991109,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 137,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": 111,
+        "b": 26
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -119,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar add",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 0.00010858300083782524,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 69,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": 56,
+        "b": 13
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 69,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 7.329199797823094e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 0,
+        "b": 0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 6.866699914098717e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -138,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": -118,
+        "b": -20
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 118,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar add",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 6.895800106576644e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -142,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "a": -120,
+        "b": -22
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 114,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar add",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 6.387499888660386e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": -71,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "a": -60,
+        "b": -11
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -71,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 5.866700303158723e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 342,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": 18,
+        "b": 19
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 86,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar multiply",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 8.970800263341516e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 272,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": 16,
+        "b": 17
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 16,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar multiply",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 6.658300117123872e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 72,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": 8,
+        "b": 9
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 72,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 5.804100146633573e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 0,
+        "b": 0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 5.824999971082434e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 844,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": 211,
+        "b": 4
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 76,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar multiply",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 6.162499994388781e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 418,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "a": 209,
+        "b": 2
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 162,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar multiply",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 6.0458998632384464e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 105,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "a": 105,
+        "b": 1
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 105,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 5.7249999372288585e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -33000,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": -31999,
+        "b": 1001
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 32536,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar subtract",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 6.41250007902272e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -33000,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": -32001,
+        "b": 999
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 32536,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar subtract",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 6.075000055716373e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": -16500,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": -16000,
+        "b": 500
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -16500,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 5.9541998780332506e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 0,
+        "b": 0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 5.704100112779997e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 32900,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": 32001,
+        "b": -899
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -32636,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar subtract",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 6.104099884396419e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 32900,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "a": 31999,
+        "b": -901
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -32636,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "overflow encountered in scalar subtract",
+            "type": "RuntimeWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 6.212500011315569e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 16450,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "a": 16000,
+        "b": -450
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 16450,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 5.75420017412398e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 18.000000476837158,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": 17.0,
+        "b": 1.0000004768371582
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 18.0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 6.245899930945598e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 14.000000476837158,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": 15.0,
+        "b": -0.9999995231628418
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 14.0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 6.025000038789585e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0.0,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": 0.0,
+        "b": 0.0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 0.0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 5.908299863222055e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 34.000000953674316,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 33.0,
+        "b": 1.0000009536743164
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 34.0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 5.791700095869601e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 30.000000953674316,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": 31.0,
+        "b": -0.9999990463256836
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 30.0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 5.795800097985193e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "9043",
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": 9043
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": "np.int64(9043)",
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 6.25829998170957e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "9041",
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": 9041
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": "np.int64(9041)",
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 5.6542001402704045e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "4521",
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": 4521
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": "np.int64(4521)",
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 6.30409995210357e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "-70002",
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": -70002
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": "np.int64(-70002)",
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 5.679199966834858e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "-70004",
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "value": -70004
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": "np.int64(-70004)",
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 5.558300108532421e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": "-35002",
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "value": -35002
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": "np.int64(-35002)",
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 5.479099854710512e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -18.5,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": -18.5
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "`np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 6.991700138314627e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -20.5,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": -20.5
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "`np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 5.700000110664405e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": -9.75,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": -9.75
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "`np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 5.412500104284845e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 0.0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": 0.0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "`np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 5.3416999435285106e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 216,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "values": [
+          8,
+          9,
+          3
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "module 'numpy' has no attribute 'product'",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 7.833299969206564e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 42,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "values": [
+          6,
+          7,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "module 'numpy' has no attribute 'product'",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 0.0001381660003971774,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 12,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "values": [
+          3,
+          4,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "module 'numpy' has no attribute 'product'",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 0.00010800000018207356,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "module 'numpy' has no attribute 'product'",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 7.46669975342229e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 36,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "values": [
+          -2,
+          -3,
+          6
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "module 'numpy' has no attribute 'product'",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 6.550000034621917e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 80,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "values": [
+          -4,
+          -5,
+          4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "module 'numpy' has no attribute 'product'",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 6.41249971522484e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": false,
+        "oracle": 8,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "values": [
+          -2,
+          -2,
+          2
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.__getattr__"
+        ],
+        "error": {
+          "message": "module 'numpy' has no attribute 'product'",
+          "type": "AttributeError"
+        },
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": null,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 6.266700074775144e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 93,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "values": [
+          18,
+          32,
+          43
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sum_dispatcher",
+          "numpy._core.fromnumeric.sum",
+          "numpy._core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 93,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 0.0004697919976024423,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 87,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "values": [
+          16,
+          30,
+          41
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sum_dispatcher",
+          "numpy._core.fromnumeric.sum",
+          "numpy._core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 87,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 0.00010358299914514646,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 44,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "values": [
+          8,
+          15,
+          21
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sum_dispatcher",
+          "numpy._core.fromnumeric.sum",
+          "numpy._core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 44,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 8.391699884668924e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sum_dispatcher",
+          "numpy._core.fromnumeric.sum",
+          "numpy._core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": 0,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 7.816699871909805e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": -125,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "values": [
+          -111,
+          -18,
+          4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sum_dispatcher",
+          "numpy._core.fromnumeric.sum",
+          "numpy._core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -125,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 7.774999903631397e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": -131,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "values": [
+          -113,
+          -20,
+          2
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sum_dispatcher",
+          "numpy._core.fromnumeric.sum",
+          "numpy._core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -131,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 7.554199692094699e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": -65,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "values": [
+          -56,
+          -10,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sum_dispatcher",
+          "numpy._core.fromnumeric.sum",
+          "numpy._core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": -65,
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 7.604199709021486e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          3,
+          3,
+          8,
+          9
+        ],
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "values": [
+          9,
+          3,
+          8,
+          3
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sort_dispatcher",
+          "numpy._core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          3,
+          3,
+          8,
+          9
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 0.0005967920005787164,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          1,
+          1,
+          6,
+          7
+        ],
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "values": [
+          7,
+          1,
+          6,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sort_dispatcher",
+          "numpy._core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          1,
+          1,
+          6,
+          7
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 0.00014245800048229285,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          1,
+          1,
+          3,
+          4
+        ],
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "values": [
+          4,
+          1,
+          3,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sort_dispatcher",
+          "numpy._core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          1,
+          1,
+          3,
+          4
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 9.475000115344301e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sort_dispatcher",
+          "numpy._core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 8.312499994644895e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -18,
+          -7,
+          1,
+          32
+        ],
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "values": [
+          -18,
+          1,
+          32,
+          -7
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sort_dispatcher",
+          "numpy._core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          -18,
+          -7,
+          1,
+          32
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 9.116699948208407e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -20,
+          -9,
+          -1,
+          30
+        ],
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "values": [
+          -20,
+          -1,
+          30,
+          -9
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sort_dispatcher",
+          "numpy._core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          -20,
+          -9,
+          -1,
+          30
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 7.433399878209457e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -10,
+          -4,
+          0,
+          15
+        ],
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "values": [
+          -10,
+          0,
+          15,
+          -4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._sort_dispatcher",
+          "numpy._core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          -10,
+          -4,
+          0,
+          15
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 7.349999941652641e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -2,
+          10,
+          8
+        ],
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "lower": -2,
+        "upper": 10,
+        "values": [
+          -9,
+          13,
+          8
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._clip_dispatcher",
+          "numpy._core.fromnumeric.clip",
+          "numpy._core.fromnumeric._wrapfunc",
+          "numpy._core._methods._clip"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          -2,
+          10,
+          8
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 0.00011487499796203338,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -4,
+          8,
+          6
+        ],
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "lower": -4,
+        "upper": 8,
+        "values": [
+          -11,
+          11,
+          6
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._clip_dispatcher",
+          "numpy._core.fromnumeric.clip",
+          "numpy._core.fromnumeric._wrapfunc",
+          "numpy._core._methods._clip"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          -4,
+          8,
+          6
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 9.537500227452256e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -2,
+          4,
+          3
+        ],
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "lower": -2,
+        "upper": 4,
+        "values": [
+          -5,
+          6,
+          3
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._clip_dispatcher",
+          "numpy._core.fromnumeric.clip",
+          "numpy._core.fromnumeric._wrapfunc",
+          "numpy._core._methods._clip"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          -2,
+          4,
+          3
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 8.366600013687275e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "lower": 0,
+        "upper": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._clip_dispatcher",
+          "numpy._core.fromnumeric.clip",
+          "numpy._core.fromnumeric._wrapfunc",
+          "numpy._core._methods._clip"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          0,
+          0,
+          0
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 9.037499694386497e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          21,
+          -11,
+          9
+        ],
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "lower": -11,
+        "upper": 21,
+        "values": [
+          45,
+          -30,
+          9
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._clip_dispatcher",
+          "numpy._core.fromnumeric.clip",
+          "numpy._core.fromnumeric._wrapfunc",
+          "numpy._core._methods._clip"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          21,
+          -11,
+          9
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 8.395900294999592e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          19,
+          -13,
+          7
+        ],
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "lower": -13,
+        "upper": 19,
+        "values": [
+          43,
+          -32,
+          7
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._clip_dispatcher",
+          "numpy._core.fromnumeric.clip",
+          "numpy._core.fromnumeric._wrapfunc",
+          "numpy._core._methods._clip"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          19,
+          -13,
+          7
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 8.129200068651699e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "target",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          10,
+          -6,
+          4
+        ],
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "lower": -6,
+        "upper": 10,
+        "values": [
+          22,
+          -16,
+          4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy._core.fromnumeric._clip_dispatcher",
+          "numpy._core.fromnumeric.clip",
+          "numpy._core.fromnumeric._wrapfunc",
+          "numpy._core._methods._clip"
+        ],
+        "error": null,
+        "package_versions": {
+          "numpy": "2.0.2"
+        },
+        "result": [
+          10,
+          -6,
+          4
+        ],
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 7.891600034781732e-05,
+      "split": "downstream",
+      "variant": "source"
+    }
+  ],
+  "worker_stderr": ""
+}

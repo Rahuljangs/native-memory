@@ -1,0 +1,2008 @@
+{
+  "machine": "arm64",
+  "manifest_sha256": "6f6c4031082cf94652e85f6731837567a3cd4086b9a3b401ffb334b975ae0eff",
+  "mlx_imported": false,
+  "model_calls": 0,
+  "network_attempts": [],
+  "package_versions": {
+    "pydantic": "1.10.21"
+  },
+  "platform": "darwin",
+  "python": "3.11.14",
+  "rows": [
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "kind": "int",
+          "value": 62
+        },
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": "62"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 0.18589337500088732,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "kind": "int",
+          "value": 62
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.0032923750004556496,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "kind": "int",
+          "value": 60
+        },
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": "60"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "kind": "int",
+          "value": 60
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.00040387500121141784,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "kind": "int",
+          "value": 30
+        },
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": "30"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "kind": "int",
+          "value": 30
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.00029887499840697274,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "kind": "int",
+          "value": 0
+        },
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": "0"
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "kind": "int",
+          "value": 0
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p01",
+      "seconds": 0.0002743340010056272,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 70,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": 70.875
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 2.1083000319777057e-05,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 70,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00018437499966239557,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 68,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": 68.875
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 68,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00016724999659345485,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 34,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": 34.9375
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 34,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.0001604999997653067,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": 0.0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 0,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00016120799773489125,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -80,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "value": -80.125
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": -80,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00014537500101141632,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -82,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "value": -82.125
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": -82,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00014170900249155238,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -40,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "value": -40.5625
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": -40,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p02",
+      "seconds": 0.00014575000022887252,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "70.25",
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": 70.25
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 1.9832998077617958e-05,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "70.25",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.0001512080016254913,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "68.25",
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": 68.25
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "68.25",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00030374999914783984,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "34.625",
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": 34.625
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "34.625",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00015654199887649156,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "0.0",
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": 0.0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "0.0",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.0001462500003981404,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "-82",
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "value": -82
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "-82",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00014195800031302497,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "-84",
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "value": -84
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "-84",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00013874999785912223,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "-42",
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "value": -42
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "-42",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00014675000056740828,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "0",
+        "oracle_error": null
+      },
+      "index": 7,
+      "input": {
+        "value": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": "0",
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p03",
+      "seconds": 0.00013854200005880557,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "grove",
+          "score": 40
+        },
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "code": "grove",
+        "score": 40
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 7.537500277976505e-05,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "grove",
+          "score": 40
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0008327089999511372,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "grove",
+          "score": 38
+        },
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "code": "grove",
+        "score": 38
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "grove",
+          "score": 38
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0005526670029212255,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "grove",
+          "score": 19
+        },
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "code": "grove",
+        "score": 19
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "grove",
+          "score": 19
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0005260830002953298,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "grove",
+          "score": 0
+        },
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "code": "grove",
+        "score": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "grove",
+          "score": 0
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0006676250013697427,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "harbor",
+          "score": -50
+        },
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "code": "harbor",
+        "score": -50
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "harbor",
+          "score": -50
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.000506290998600889,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "harbor",
+          "score": -52
+        },
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "code": "harbor",
+        "score": -52
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "harbor",
+          "score": -52
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0004899169980490115,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "harbor",
+          "score": -26
+        },
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "code": "harbor",
+        "score": -26
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "harbor",
+          "score": -26
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0004893329969490878,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": {
+          "code": "harbor",
+          "score": 0
+        },
+        "oracle_error": null
+      },
+      "index": 7,
+      "input": {
+        "code": "harbor",
+        "score": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": {
+          "code": "harbor",
+          "score": 0
+        },
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.BaseModel.dict": {
+            "available": true,
+            "signature": "(self, *, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny']]\" = None, by_alias: 'bool' = False, skip_defaults: 'Optional[bool]' = None, exclude_unset: 'bool' = False, exclude_defaults: 'bool' = False, exclude_none: 'bool' = False) -> \"'DictStrAny'\"",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p05",
+      "seconds": 0.0004839169996557757,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 494,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "quantity": 247
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 0.00011195800107088871,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 494,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0016855410030984785,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 490,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "quantity": 245
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 490,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.00022370800070348196,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 246,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "quantity": 123
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 246,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.00020708399824798107,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": false,
+        "oracle": null,
+        "oracle_error": {
+          "message": "Quantity out of range",
+          "type": "ValueError"
+        }
+      },
+      "index": 3,
+      "input": {
+        "quantity": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nquantity\n  ensure this value is greater than 0 (type=value_error.number.not_gt; limit_value=0)",
+          "type": "ValidationError"
+        },
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": null,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0011004999978467822,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 1024,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "quantity": 512
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 1024,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.00036483399890130386,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 1020,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "quantity": 510
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 1020,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.0002703749996726401,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 510,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "quantity": 255
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": 510,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p07",
+      "seconds": 0.00022399999943445437,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          182,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "color": "red",
+        "intensity": 182
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 0.00010616600047796965,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": [
+          182,
+          0,
+          0
+        ],
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.000649958001304185,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          180,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "color": "red",
+        "intensity": 180
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": [
+          180,
+          0,
+          0
+        ],
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0003267499996582046,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          90,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "color": "red",
+        "intensity": 90
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": [
+          90,
+          0,
+          0
+        ],
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.00030833300115773454,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": false,
+        "oracle": [
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "color": "red",
+        "intensity": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nintensity\n  ensure this value is greater than 0 (type=value_error.number.not_gt; limit_value=0)",
+          "type": "ValidationError"
+        },
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": null,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.00030995799897937104,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          240,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "color": "green",
+        "intensity": 240
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": [
+          0,
+          240,
+          0
+        ],
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.00028970899802516215,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          238,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "color": "green",
+        "intensity": 238
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": [
+          0,
+          238,
+          0
+        ],
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.0002883749984903261,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          119,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "color": "green",
+        "intensity": 119
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": [
+          0,
+          119,
+          0
+        ],
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.00046891599777154624,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": false,
+        "oracle": [
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 7,
+      "input": {
+        "color": "green",
+        "intensity": 0
+      },
+      "library": "pydantic",
+      "observation": {
+        "accepted": false,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": {
+          "message": "1 validation error for Record\nintensity\n  ensure this value is greater than 0 (type=value_error.number.not_gt; limit_value=0)",
+          "type": "ValidationError"
+        },
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "pydantic": "1.10.21"
+        },
+        "result": null,
+        "signatures": {
+          "pydantic.BaseModel": {
+            "available": true,
+            "signature": "() -> None",
+            "type": "pydantic.main.ModelMetaclass"
+          },
+          "pydantic.Field": {
+            "available": true,
+            "signature": "(default: 'Any' = PydanticUndefined, *, default_factory: 'Optional[NoArgAnyCallable]' = None, alias: 'Optional[str]' = None, title: 'Optional[str]' = None, description: 'Optional[str]' = None, exclude: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, include: \"Optional[Union['AbstractSetIntStr', 'MappingIntStrAny', Any]]\" = None, const: 'Optional[bool]' = None, gt: 'Optional[float]' = None, ge: 'Optional[float]' = None, lt: 'Optional[float]' = None, le: 'Optional[float]' = None, multiple_of: 'Optional[float]' = None, allow_inf_nan: 'Optional[bool]' = None, max_digits: 'Optional[int]' = None, decimal_places: 'Optional[int]' = None, min_items: 'Optional[int]' = None, max_items: 'Optional[int]' = None, unique_items: 'Optional[bool]' = None, min_length: 'Optional[int]' = None, max_length: 'Optional[int]' = None, allow_mutation: 'bool' = True, regex: 'Optional[str]' = None, discriminator: 'Optional[str]' = None, repr: 'bool' = True, **extra: 'Any') -> 'Any'",
+            "type": "_cython_3_0_11.cython_function_or_method"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "pydantic-p09",
+      "seconds": 0.00031591699735145085,
+      "split": "downstream",
+      "variant": "source"
+    }
+  ],
+  "worker_stderr": ""
+}

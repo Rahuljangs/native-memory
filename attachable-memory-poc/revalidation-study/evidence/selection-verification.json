@@ -1,0 +1,363 @@
+{
+  "accounting": {
+    "downstream_tasks": 60,
+    "independent_procedures": 30,
+    "library_clusters": 3,
+    "old_introspection_calls": 30,
+    "old_reference_construction_calls": 180,
+    "old_source_validity_checks": 240,
+    "target_signature_introspection_calls": 0
+  },
+  "authored_repair_upper_bound": {
+    "accepted_wrong": 0,
+    "appropriate_abstention": 0,
+    "correct_reuse": 60,
+    "downstream_calls": 60,
+    "probe_calls": 0,
+    "reuse": 60,
+    "tasks": 60,
+    "unnecessary_abstention": 0,
+    "unsafe_reuse": 0
+  },
+  "checks": 10613,
+  "curve_rows_verified": 480,
+  "curves_summary": {
+    "nearest": {
+      "1": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 60,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "2": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 82,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "4": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 126,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "6": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 170,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      }
+    },
+    "random": {
+      "1": {
+        "accepted_wrong": 12,
+        "appropriate_abstention": 16,
+        "correct_reuse": 22,
+        "downstream_calls": 44,
+        "probe_calls": 60,
+        "reuse": 44,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 22
+      },
+      "2": {
+        "accepted_wrong": 4,
+        "appropriate_abstention": 24,
+        "correct_reuse": 22,
+        "downstream_calls": 36,
+        "probe_calls": 104,
+        "reuse": 36,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 14
+      },
+      "4": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 162,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "6": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 206,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      }
+    }
+  },
+  "errors": [],
+  "folds": [
+    {
+      "held_out_library": "numpy",
+      "tuning": {
+        "nearest": {
+          "chosen_budget": 1,
+          "loss_by_budget": {
+            "1": 2.0,
+            "2": 2.8000000000000003,
+            "4": 4.4,
+            "6": 6.0
+          },
+          "training_libraries": [
+            "pandas",
+            "pydantic"
+          ],
+          "training_tasks_per_budget": 40
+        },
+        "random": {
+          "chosen_budget": 4,
+          "loss_by_budget": {
+            "1": 142.0,
+            "2": 143.5,
+            "4": 5.800000000000001,
+            "6": 7.4
+          },
+          "training_libraries": [
+            "pandas",
+            "pydantic"
+          ],
+          "training_tasks_per_budget": 40
+        }
+      }
+    },
+    {
+      "held_out_library": "pandas",
+      "tuning": {
+        "nearest": {
+          "chosen_budget": 1,
+          "loss_by_budget": {
+            "1": 2.0,
+            "2": 2.7,
+            "4": 4.1000000000000005,
+            "6": 5.5
+          },
+          "training_libraries": [
+            "numpy",
+            "pydantic"
+          ],
+          "training_tasks_per_budget": 40
+        },
+        "random": {
+          "chosen_budget": 4,
+          "loss_by_budget": {
+            "1": 182.0,
+            "2": 103.6,
+            "4": 5.5,
+            "6": 6.9
+          },
+          "training_libraries": [
+            "numpy",
+            "pydantic"
+          ],
+          "training_tasks_per_budget": 40
+        }
+      }
+    },
+    {
+      "held_out_library": "pydantic",
+      "tuning": {
+        "nearest": {
+          "chosen_budget": 1,
+          "loss_by_budget": {
+            "1": 2.0,
+            "2": 2.7,
+            "4": 4.1000000000000005,
+            "6": 5.5
+          },
+          "training_libraries": [
+            "numpy",
+            "pandas"
+          ],
+          "training_tasks_per_budget": 40
+        },
+        "random": {
+          "chosen_budget": 4,
+          "loss_by_budget": {
+            "1": 122.0,
+            "2": 43.3,
+            "4": 4.9,
+            "6": 6.300000000000001
+          },
+          "training_libraries": [
+            "numpy",
+            "pandas"
+          ],
+          "training_tasks_per_budget": 40
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Reexecutes only frozen stdlib task oracles; does not rerun target libraries or models.",
+    "Reconstructs expected receipt bytes/hashes; lifecycle flags are frozen-runner assertions, not a replay of deleted SQLite histories.",
+    "Environment binding covers declared package versions/Python/platform, not complete transitive binaries/configuration.",
+    "Historical receipt API v1 predates stricter malformed-observation validation. Every recorded observation here has an explicit result and accepted boolean; exact archived sources preserve the original run.",
+    "180 reference calls are included in 240 old-source validity checks, not additional calls.",
+    "Probe counts are charged offline replay actions; raw materialization executed 960 library operations once."
+  ],
+  "passed": true,
+  "primary_rows_verified": 360,
+  "raw_operations_verified": 960,
+  "schema_version": 1,
+  "selection_sha256": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1",
+  "source_resolution": [
+    {
+      "original_path": "revalidation-study/policy.py",
+      "resolution": "current",
+      "sha256": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c"
+    },
+    {
+      "original_path": "revalidation-study/POLICY_PROTOCOL.md",
+      "resolution": "current",
+      "sha256": "cb8b0d586f8cdbb1545a64e62cb47e31a83682d92a1c79c237a4b137ac3c931a"
+    },
+    {
+      "original_path": "revalidation-study/library_manifest.json",
+      "resolution": "current",
+      "sha256": "56da29c399686ad1f1c87bfd4237abf35c3b9b93ac694f210a1bb0e0cf115f44"
+    },
+    {
+      "archive_path": "revalidation-study/source-archive/0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3.py",
+      "original_path": "src/attachable_memory/revalidation.py",
+      "reason": "Exact implementation used for the completed selection study, preserved before hardening malformed probe validation. Study inputs and results are unchanged.",
+      "resolution": "indexed_archive",
+      "sha256": "0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3"
+    },
+    {
+      "original_path": "revalidation-study/run_selection.py",
+      "resolution": "current",
+      "sha256": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17"
+    },
+    {
+      "archive_path": "revalidation-study/source-archive/21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453.py",
+      "original_path": "revalidation-study/json_memory.py",
+      "reason": "Exact implementation used for the completed selection study, preserved before hardening malformed probe validation. Study inputs and results are unchanged.",
+      "resolution": "indexed_archive",
+      "sha256": "21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453"
+    },
+    {
+      "original_path": "revalidation-study/library_lab.py",
+      "resolution": "current",
+      "sha256": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000"
+    },
+    {
+      "original_path": "revalidation-study/library_worker.py",
+      "resolution": "current",
+      "sha256": "7f4cb18a8dee1127292c2e7ed0d3839a3c423e7fd924827e87bf576b3d6ca632"
+    },
+    {
+      "original_path": "revalidation-study/numpy_cases.py",
+      "resolution": "current",
+      "sha256": "37c23c5606bf8b925622427dfdc5656ab32ba1bb7634483ea3010f0caa801696"
+    },
+    {
+      "original_path": "revalidation-study/pandas_cases.py",
+      "resolution": "current",
+      "sha256": "2db5ccf09f7eb935c97de7dac61412ce92dc3ebba2427de2cc15ba890134d2fe"
+    },
+    {
+      "original_path": "revalidation-study/pydantic_cases.py",
+      "resolution": "current",
+      "sha256": "78ddb99dc6a3482cfd29581b35bfd5faabb578941b64fc84341b434913a7153f"
+    }
+  ],
+  "status": "complete",
+  "summary": {
+    "full": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 38,
+      "correct_reuse": 22,
+      "downstream_calls": 22,
+      "probe_calls": 250,
+      "reuse": 22,
+      "tasks": 60,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 0
+    },
+    "random_matched": {
+      "accepted_wrong": 12,
+      "appropriate_abstention": 16,
+      "correct_reuse": 22,
+      "downstream_calls": 44,
+      "probe_calls": 60,
+      "reuse": 44,
+      "tasks": 60,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 22
+    },
+    "random_tuned": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 38,
+      "correct_reuse": 22,
+      "downstream_calls": 22,
+      "probe_calls": 162,
+      "reuse": 22,
+      "tasks": 60,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 0
+    },
+    "raw": {
+      "accepted_wrong": 16,
+      "appropriate_abstention": 0,
+      "correct_reuse": 22,
+      "downstream_calls": 60,
+      "probe_calls": 0,
+      "reuse": 60,
+      "tasks": 60,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 38
+    },
+    "retire": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 38,
+      "correct_reuse": 0,
+      "downstream_calls": 0,
+      "probe_calls": 0,
+      "reuse": 0,
+      "tasks": 60,
+      "unnecessary_abstention": 22,
+      "unsafe_reuse": 0
+    },
+    "selective": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 38,
+      "correct_reuse": 22,
+      "downstream_calls": 22,
+      "probe_calls": 60,
+      "reuse": 22,
+      "tasks": 60,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 0
+    }
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "environments": {
+    "numpy-old": {
+      "implementation": "CPython",
+      "machine": "arm64",
+      "packages": [
+        {
+          "hashed_bytes": 45391730,
+          "hashed_files": 793,
+          "installed_file_manifest_sha256": "9339414b253457eae103e135aa287ac9efc538a6b1390f6802de5a486b09f8fe",
+          "metadata_files": [
+            {
+              "bytes": 61064,
+              "name": "numpy-1.26.4.dist-info/METADATA",
+              "sha256": "804ce5ed37916ab3a6d4a50b7e13769fe64aa9f1265cfe3aefb6f90737bacc66"
+            },
+            {
+              "bytes": 72972,
+              "name": "numpy-1.26.4.dist-info/RECORD",
+              "sha256": "0a4e95a747df49b56fecce9b6ed0fb07c3f48e698669d417ee8547376ce3daf2"
+            },
+            {
+              "bytes": 93,
+              "name": "numpy-1.26.4.dist-info/WHEEL",
+              "sha256": "06581da0677628d54490fc83f10c3b234e0177d49ad046f7111462eb2271222b"
+            }
+          ],
+          "name": "numpy",
+          "version": "1.26.4"
+        }
+      ],
+      "platform": "darwin",
+      "python": "3.12.14",
+      "python_binary_sha256": "746f3c20e5d05c32d55e36234b2c3213a757eabcbebeed9248a112ba4e9f18dd",
+      "requirements_lock_sha256": "e77e7045d01a9431264f9262c6b199d8e7988c139276a5266a3cf689588ad66e",
+      "scientific_library_imports": []
+    },
+    "numpy-target": {
+      "implementation": "CPython",
+      "machine": "arm64",
+      "packages": [
+        {
+          "hashed_bytes": 18519228,
+          "hashed_files": 805,
+          "installed_file_manifest_sha256": "0c9c9bd8a8efd46eadcf02e5f86181065f704c2520e64715a5208d80872cbfc6",
+          "metadata_files": [
+            {
+              "bytes": 60934,
+              "name": "numpy-2.0.2.dist-info/METADATA",
+              "sha256": "177e3a03d192d343eeae65b7a4cc736218ee591bad8d3875c54859d7b9753ebc"
+            },
+            {
+              "bytes": 74185,
+              "name": "numpy-2.0.2.dist-info/RECORD",
+              "sha256": "5bbd0e4e904cb8d091ce86f4ac76d98942942d9c3413374c44766b6404fef907"
+            },
+            {
+              "bytes": 93,
+              "name": "numpy-2.0.2.dist-info/WHEEL",
+              "sha256": "c9205a833e45c2523ee63f7e23ee099ae0a8f4ce52f5bd09a07208776c4a19eb"
+            }
+          ],
+          "name": "numpy",
+          "version": "2.0.2"
+        }
+      ],
+      "platform": "darwin",
+      "python": "3.12.14",
+      "python_binary_sha256": "746f3c20e5d05c32d55e36234b2c3213a757eabcbebeed9248a112ba4e9f18dd",
+      "requirements_lock_sha256": "5e7cb66d2a3374454132a5ff73596f40061357a52fe40d3f100840077d8cc547",
+      "scientific_library_imports": []
+    },
+    "pandas-old": {
+      "implementation": "CPython",
+      "machine": "arm64",
+      "packages": [
+        {
+          "hashed_bytes": 46366969,
+          "hashed_files": 918,
+          "installed_file_manifest_sha256": "c0f28550af385b89009024fd5a1f0250e724b2e2b877f6f3adbfd3cee779dbf6",
+          "metadata_files": [
+            {
+              "bytes": 114793,
+              "name": "numpy-1.26.4.dist-info/METADATA",
+              "sha256": "c7e07fd91847cb89b28c262e481e5656b4cd417b34d121a056b817b10b66fc01"
+            },
+            {
+              "bytes": 84680,
+              "name": "numpy-1.26.4.dist-info/RECORD",
+              "sha256": "c3612236164edee7037d18aca792b4b359feb8556ed01ef934c51087e938b19f"
+            },
+            {
+              "bytes": 93,
+              "name": "numpy-1.26.4.dist-info/WHEEL",
+              "sha256": "976300a8a51abec0c6ea17907bb4985385a1db133a9f079666586ad16b7b028e"
+            }
+          ],
+          "name": "numpy",
+          "version": "1.26.4"
+        },
+        {
+          "hashed_bytes": 39208274,
+          "hashed_files": 1537,
+          "installed_file_manifest_sha256": "2a72db03a92133b4c5644695005c0314b38a574b498719cc2e164b86a254b9b2",
+          "metadata_files": [
+            {
+              "bytes": 11900,
+              "name": "pandas-1.5.3.dist-info/METADATA",
+              "sha256": "ef8fafebf59a102fbf9ec76375500989eeda5179e8ac2fe2bd74b24a74058d70"
+            },
+            {
+              "bytes": 146349,
+              "name": "pandas-1.5.3.dist-info/RECORD",
+              "sha256": "f17dea565822d4e8f71eb03c0fedc9cad3b2fd03d396376594f1d80725536823"
+            },
+            {
+              "bytes": 110,
+              "name": "pandas-1.5.3.dist-info/WHEEL",
+              "sha256": "57832039d2fc841d0c38d373c845e48ea83a7c24348be313f942088ace1fb8a5"
+            }
+          ],
+          "name": "pandas",
+          "version": "1.5.3"
+        },
+        {
+          "hashed_bytes": 324489,
+          "hashed_files": 28,
+          "installed_file_manifest_sha256": "82543ded34a06b309679ceb87bd2dc6bd387a8caa3c700366c2167be8b2c8b01",
+          "metadata_files": [
+            {
+              "bytes": 7341,
+              "name": "python_dateutil-4.0.0.dist-info/METADATA",
+              "sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907"
+            },
+            {
+              "bytes": 2294,
+              "name": "python_dateutil-4.0.0.dist-info/RECORD",
+              "sha256": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd"
+            },
+            {
+              "bytes": 87,
+              "name": "python_dateutil-4.0.0.dist-info/WHEEL",
+              "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+            }
+          ],
+          "name": "python-dateutil",
+          "version": "4.0.0"
+        },
+        {
+          "hashed_bytes": 1002831,
+          "hashed_files": 618,
+          "installed_file_manifest_sha256": "d4f762a4795400b267921aa34e5a5579f8ba711d624cc6df224dc7c1b574b032",
+          "metadata_files": [
+            {
+              "bytes": 22904,
+              "name": "pytz-2026.6.dist-info/METADATA",
+              "sha256": "25de974e5d389a44fdedb89074f9ce19de3c7ab685b682e9a945d1ab36fc60a5"
+            },
+            {
+              "bytes": 52215,
+              "name": "pytz-2026.6.dist-info/RECORD",
+              "sha256": "9ac9c5626ec6f64645358ca2677b23cccdc4b7b70d659b7e7cf39cce0b12bc28"
+            },
+            {
+              "bytes": 110,
+              "name": "pytz-2026.6.dist-info/WHEEL",
+              "sha256": "f86fedd281ae13b503d03ad2a55667ab584730157d0c3d97912e6fed7a664e79"
+            }
+          ],
+          "name": "pytz",
+          "version": "2026.6"
+        },
+        {
+          "hashed_bytes": 582614,
+          "hashed_files": 635,
+          "installed_file_manifest_sha256": "17cbc3a952e4e7be3911dc66060d1ca4648506e788a5152d7b63c40c07c0e8fd",
+          "metadata_files": [
+            {
+              "bytes": 1358,
+              "name": "tzdata-2026.6.dist-info/METADATA",
+              "sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+            },
+            {
+              "bytes": 54873,
+              "name": "tzdata-2026.6.dist-info/RECORD",
+              "sha256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e"
+            },
+            {
+              "bytes": 109,
+              "name": "tzdata-2026.6.dist-info/WHEEL",
+              "sha256": "52f960d9a36510a76296cc85489b75417e667b47846c28d0cd1de765e164bf2e"
+            }
+          ],
+          "name": "tzdata",
+          "version": "2026.6"
+        }
+      ],
+      "platform": "darwin",
+      "python": "3.11.14",
+      "python_binary_sha256": "e6eedfbc57422e986a0e3b24b18ee45764b809ff1385d3af42e9c22b5bd00de5",
+      "requirements_lock_sha256": "e48322cbe90c387f7ac8926e0a3a9cde7dc203efa77b30650d3abe4dc0ce1707",
+      "scientific_library_imports": []
+    },
+    "pandas-target": {
+      "implementation": "CPython",
+      "machine": "arm64",
+      "packages": [
+        {
+          "hashed_bytes": 46366972,
+          "hashed_files": 918,
+          "installed_file_manifest_sha256": "8faf515a54e874b5e7dfb15db18392e493ef7dbde529fdc1d611608391dd3f65",
+          "metadata_files": [
+            {
+              "bytes": 114793,
+              "name": "numpy-1.26.4.dist-info/METADATA",
+              "sha256": "c7e07fd91847cb89b28c262e481e5656b4cd417b34d121a056b817b10b66fc01"
+            },
+            {
+              "bytes": 84680,
+              "name": "numpy-1.26.4.dist-info/RECORD",
+              "sha256": "829e6ed95a405712ab17533fbcaaf13e715733ff0e44a969f03839e21704c7a5"
+            },
+            {
+              "bytes": 93,
+              "name": "numpy-1.26.4.dist-info/WHEEL",
+              "sha256": "976300a8a51abec0c6ea17907bb4985385a1db133a9f079666586ad16b7b028e"
+            }
+          ],
+          "name": "numpy",
+          "version": "1.26.4"
+        },
+        {
+          "hashed_bytes": 38347112,
+          "hashed_files": 1557,
+          "installed_file_manifest_sha256": "1830696679fe7c546a29c0b23db6be88ea45c0ff48112a90d17c126d2c1ea6ab",
+          "metadata_files": [
+            {
+              "bytes": 18209,
+              "name": "pandas-2.0.3.dist-info/METADATA",
+              "sha256": "7ae2d923ae2bbb681637f5333fe923ecb04db1e9eaa65042fc0d4c1996bab646"
+            },
+            {
+              "bytes": 148287,
+              "name": "pandas-2.0.3.dist-info/RECORD",
+              "sha256": "0ff1d677145107ce96306d571ba60011c74097ae6dfbac547fbe0723a0d041c2"
+            },
+            {
+              "bytes": 110,
+              "name": "pandas-2.0.3.dist-info/WHEEL",
+              "sha256": "198593d50ffad122366c051a1ab90bc24100e726039a98626fa5dc63a2b7d194"
+            }
+          ],
+          "name": "pandas",
+          "version": "2.0.3"
+        },
+        {
+          "hashed_bytes": 324489,
+          "hashed_files": 28,
+          "installed_file_manifest_sha256": "82543ded34a06b309679ceb87bd2dc6bd387a8caa3c700366c2167be8b2c8b01",
+          "metadata_files": [
+            {
+              "bytes": 7341,
+              "name": "python_dateutil-4.0.0.dist-info/METADATA",
+              "sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907"
+            },
+            {
+              "bytes": 2294,
+              "name": "python_dateutil-4.0.0.dist-info/RECORD",
+              "sha256": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd"
+            },
+            {
+              "bytes": 87,
+              "name": "python_dateutil-4.0.0.dist-info/WHEEL",
+              "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+            }
+          ],
+          "name": "python-dateutil",
+          "version": "4.0.0"
+        },
+        {
+          "hashed_bytes": 1002831,
+          "hashed_files": 618,
+          "installed_file_manifest_sha256": "d4f762a4795400b267921aa34e5a5579f8ba711d624cc6df224dc7c1b574b032",
+          "metadata_files": [
+            {
+              "bytes": 22904,
+              "name": "pytz-2026.6.dist-info/METADATA",
+              "sha256": "25de974e5d389a44fdedb89074f9ce19de3c7ab685b682e9a945d1ab36fc60a5"
+            },
+            {
+              "bytes": 52215,
+              "name": "pytz-2026.6.dist-info/RECORD",
+              "sha256": "9ac9c5626ec6f64645358ca2677b23cccdc4b7b70d659b7e7cf39cce0b12bc28"
+            },
+            {
+              "bytes": 110,
+              "name": "pytz-2026.6.dist-info/WHEEL",
+              "sha256": "f86fedd281ae13b503d03ad2a55667ab584730157d0c3d97912e6fed7a664e79"
+            }
+          ],
+          "name": "pytz",
+          "version": "2026.6"
+        },
+        {
+          "hashed_bytes": 582614,
+          "hashed_files": 635,
+          "installed_file_manifest_sha256": "17cbc3a952e4e7be3911dc66060d1ca4648506e788a5152d7b63c40c07c0e8fd",
+          "metadata_files": [
+            {
+              "bytes": 1358,
+              "name": "tzdata-2026.6.dist-info/METADATA",
+              "sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+            },
+            {
+              "bytes": 54873,
+              "name": "tzdata-2026.6.dist-info/RECORD",
+              "sha256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e"
+            },
+            {
+              "bytes": 109,
+              "name": "tzdata-2026.6.dist-info/WHEEL",
+              "sha256": "52f960d9a36510a76296cc85489b75417e667b47846c28d0cd1de765e164bf2e"
+            }
+          ],
+          "name": "tzdata",
+          "version": "2026.6"
+        }
+      ],
+      "platform": "darwin",
+      "python": "3.11.14",
+      "python_binary_sha256": "e6eedfbc57422e986a0e3b24b18ee45764b809ff1385d3af42e9c22b5bd00de5",
+      "requirements_lock_sha256": "8292e76c3fb8c15691e0da727b28ffbcb41ff6383b2a2c372c4b26b2f0f513f9",
+      "scientific_library_imports": []
+    },
+    "pydantic-old": {
+      "implementation": "CPython",
+      "machine": "arm64",
+      "packages": [
+        {
+          "hashed_bytes": 7955098,
+          "hashed_files": 86,
+          "installed_file_manifest_sha256": "dbf6eec93e6bdfe63e1c8479402c026c9226df0df68721a182617201a45b2dc8",
+          "metadata_files": [
+            {
+              "bytes": 153874,
+              "name": "pydantic-1.10.21.dist-info/METADATA",
+              "sha256": "49d611e6360d81b56b22121c866477332970e36adfda155b1e2f7e21dc76b29c"
+            },
+            {
+              "bytes": 7276,
+              "name": "pydantic-1.10.21.dist-info/RECORD",
+              "sha256": "94d014222622d05f5f082bdf746579203d517c521c2a238e274015587ed92a6d"
+            },
+            {
+              "bytes": 109,
+              "name": "pydantic-1.10.21.dist-info/WHEEL",
+              "sha256": "356d51b2463dce8c3563af16fa05e0d2867205102e808d491f2c08cc021a8b9a"
+            }
+          ],
+          "name": "pydantic",
+          "version": "1.10.21"
+        },
+        {
+          "hashed_bytes": 182965,
+          "hashed_files": 7,
+          "installed_file_manifest_sha256": "e2c7b67050ebc3604ebe3d64a5028e65b9cd1af64ba4ab4a7cdf7055b07a5b7e",
+          "metadata_files": [
+            {
+              "bytes": 3310,
+              "name": "typing_extensions-4.16.0.dist-info/METADATA",
+              "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+            },
+            {
+              "bytes": 623,
+              "name": "typing_extensions-4.16.0.dist-info/RECORD",
+              "sha256": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1"
+            },
+            {
+              "bytes": 82,
+              "name": "typing_extensions-4.16.0.dist-info/WHEEL",
+              "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+            }
+          ],
+          "name": "typing_extensions",
+          "version": "4.16.0"
+        }
+      ],
+      "platform": "darwin",
+      "python": "3.11.14",
+      "python_binary_sha256": "e6eedfbc57422e986a0e3b24b18ee45764b809ff1385d3af42e9c22b5bd00de5",
+      "requirements_lock_sha256": "77cfb2c762deccbce059ae302579f488530689f84c3ca8cb3e51043b0c1ff951",
+      "scientific_library_imports": []
+    },
+    "pydantic-target": {
+      "implementation": "CPython",
+      "machine": "arm64",
+      "packages": [
+        {
+          "hashed_bytes": 36539,
+          "hashed_files": 9,
+          "installed_file_manifest_sha256": "d853e1841105f221e039af7747924aaa2b250d885b113befb79cb9c5885e9d0f",
+          "metadata_files": [
+            {
+              "bytes": 15009,
+              "name": "annotated_types-0.8.0.dist-info/METADATA",
+              "sha256": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298"
+            },
+            {
+              "bytes": 775,
+              "name": "annotated_types-0.8.0.dist-info/RECORD",
+              "sha256": "8191d3aa1ac93480688819b4db2385606219a3f7a453b85e086646134ded4f96"
+            },
+            {
+              "bytes": 87,
+              "name": "annotated_types-0.8.0.dist-info/WHEEL",
+              "sha256": "942926c567d0b1273d09f20295879abd37507845f6b683eab9f87d808df91100"
+            }
+          ],
+          "name": "annotated-types",
+          "version": "0.8.0"
+        },
+        {
+          "hashed_bytes": 1701601,
+          "hashed_files": 111,
+          "installed_file_manifest_sha256": "e15854e3c8e9349f6b8d88f13f691920b595a43eef941d3a4aff5c16b93f58a8",
+          "metadata_files": [
+            {
+              "bytes": 30869,
+              "name": "pydantic-2.10.6.dist-info/METADATA",
+              "sha256": "7e8565173dfd4aae5be7b71ae4c06a91da249d05ee1b64a858bebadf46a80d97"
+            },
+            {
+              "bytes": 9325,
+              "name": "pydantic-2.10.6.dist-info/RECORD",
+              "sha256": "5d1687d8c2fefb634134a6228a154b3268b789a6065b0f85ca11be653bfd0a25"
+            },
+            {
+              "bytes": 87,
+              "name": "pydantic-2.10.6.dist-info/WHEEL",
+              "sha256": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724"
+            }
+          ],
+          "name": "pydantic",
+          "version": "2.10.6"
+        },
+        {
+          "hashed_bytes": 4204135,
+          "hashed_files": 11,
+          "installed_file_manifest_sha256": "6e7a3e839a42cd85a25081f210ae254f2994a6ed30644762028129ba943ae411",
+          "metadata_files": [
+            {
+              "bytes": 6585,
+              "name": "pydantic_core-2.27.2.dist-info/METADATA",
+              "sha256": "aea95fc5f6d8fa4d66b9c0e3e0656362311c1d02dba77b4a4e189161affb3519"
+            },
+            {
+              "bytes": 965,
+              "name": "pydantic_core-2.27.2.dist-info/RECORD",
+              "sha256": "73ad0818c5cd95b19fa6b6f16a71ee0523b06589aec485d52ed1b0aeeea71ca0"
+            },
+            {
+              "bytes": 104,
+              "name": "pydantic_core-2.27.2.dist-info/WHEEL",
+              "sha256": "0260146936780d57cb4ee47e64edb731b261ada082064b4b2a56b20d3ab8fe8d"
+            }
+          ],
+          "name": "pydantic_core",
+          "version": "2.27.2"
+        },
+        {
+          "hashed_bytes": 182965,
+          "hashed_files": 7,
+          "installed_file_manifest_sha256": "e2c7b67050ebc3604ebe3d64a5028e65b9cd1af64ba4ab4a7cdf7055b07a5b7e",
+          "metadata_files": [
+            {
+              "bytes": 3310,
+              "name": "typing_extensions-4.16.0.dist-info/METADATA",
+              "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+            },
+            {
+              "bytes": 623,
+              "name": "typing_extensions-4.16.0.dist-info/RECORD",
+              "sha256": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1"
+            },
+            {
+              "bytes": 82,
+              "name": "typing_extensions-4.16.0.dist-info/WHEEL",
+              "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+            }
+          ],
+          "name": "typing_extensions",
+          "version": "4.16.0"
+        }
+      ],
+      "platform": "darwin",
+      "python": "3.11.14",
+      "python_binary_sha256": "e6eedfbc57422e986a0e3b24b18ee45764b809ff1385d3af42e9c22b5bd00de5",
+      "requirements_lock_sha256": "b4e824bdb07e53b69953efd739b91368ac015efd2122d2014f918fcf06d18bea",
+      "scientific_library_imports": []
+    }
+  },
+  "hash_scope": "Installed distribution files listed by package metadata, excluding generated pyc files; canonical sorted name/sha256/bytes manifest. This is not a wheel archive hash or all interpreter dependency files.",
+  "manifest_sha256": "56da29c399686ad1f1c87bfd4237abf35c3b9b93ac694f210a1bb0e0cf115f44",
+  "schema": "library-environment-provenance-v1",
+  "source_sha256": {
+    "environment_provenance.py": "cbb5db8162b2694640d7ecc04544635816ffd323da27cdcf3f096d324441f78c",
+    "setup_environments.py": "ef63ec59b1a22e0de6a7b6edca5d8e15d201fbd74535cd0d9c6b30c29c02e8f1"
+  }
+}

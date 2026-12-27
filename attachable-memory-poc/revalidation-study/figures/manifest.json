@@ -1,0 +1,337 @@
+{
+  "data": {
+    "revalidation-main": {
+      "denominator": 60,
+      "full_replay_order": "nearest",
+      "labels": [
+        "Raw reuse",
+        "Retire after upgrade",
+        "Random, tuned budget",
+        "Full replay\n(nearest order)",
+        "Selective replay"
+      ],
+      "method_order": [
+        "raw",
+        "retire",
+        "random_tuned",
+        "full",
+        "selective"
+      ],
+      "rows": {
+        "full": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "correct_reuse": 22,
+          "downstream_calls": 22,
+          "probe_calls": 170,
+          "reuse": 22,
+          "tasks": 60,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 0
+        },
+        "random_tuned": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "correct_reuse": 22,
+          "downstream_calls": 22,
+          "probe_calls": 162,
+          "reuse": 22,
+          "tasks": 60,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 0
+        },
+        "raw": {
+          "accepted_wrong": 16,
+          "appropriate_abstention": 0,
+          "correct_reuse": 22,
+          "downstream_calls": 60,
+          "probe_calls": 0,
+          "reuse": 60,
+          "tasks": 60,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 38
+        },
+        "retire": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "correct_reuse": 0,
+          "downstream_calls": 0,
+          "probe_calls": 0,
+          "reuse": 0,
+          "tasks": 60,
+          "unnecessary_abstention": 22,
+          "unsafe_reuse": 0
+        },
+        "selective": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "correct_reuse": 22,
+          "downstream_calls": 22,
+          "probe_calls": 60,
+          "reuse": 22,
+          "tasks": 60,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 0
+        }
+      }
+    },
+    "revalidation-overview": {
+      "main": {
+        "denominator": 60,
+        "full_replay_order": "nearest",
+        "labels": [
+          "Raw reuse",
+          "Retire after upgrade",
+          "Random, tuned budget",
+          "Full replay\n(nearest order)",
+          "Selective replay"
+        ],
+        "method_order": [
+          "raw",
+          "retire",
+          "random_tuned",
+          "full",
+          "selective"
+        ],
+        "rows": {
+          "full": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 38,
+            "correct_reuse": 22,
+            "downstream_calls": 22,
+            "probe_calls": 170,
+            "reuse": 22,
+            "tasks": 60,
+            "unnecessary_abstention": 0,
+            "unsafe_reuse": 0
+          },
+          "random_tuned": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 38,
+            "correct_reuse": 22,
+            "downstream_calls": 22,
+            "probe_calls": 162,
+            "reuse": 22,
+            "tasks": 60,
+            "unnecessary_abstention": 0,
+            "unsafe_reuse": 0
+          },
+          "raw": {
+            "accepted_wrong": 16,
+            "appropriate_abstention": 0,
+            "correct_reuse": 22,
+            "downstream_calls": 60,
+            "probe_calls": 0,
+            "reuse": 60,
+            "tasks": 60,
+            "unnecessary_abstention": 0,
+            "unsafe_reuse": 38
+          },
+          "retire": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 38,
+            "correct_reuse": 0,
+            "downstream_calls": 0,
+            "probe_calls": 0,
+            "reuse": 0,
+            "tasks": 60,
+            "unnecessary_abstention": 22,
+            "unsafe_reuse": 0
+          },
+          "selective": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 38,
+            "correct_reuse": 22,
+            "downstream_calls": 22,
+            "probe_calls": 60,
+            "reuse": 22,
+            "tasks": 60,
+            "unnecessary_abstention": 0,
+            "unsafe_reuse": 0
+          }
+        }
+      },
+      "stress": {
+        "denominator": 169,
+        "full_replay_order": "bank",
+        "labels": [
+          "Raw reuse",
+          "Retire after upgrade",
+          "Random, tuned budget",
+          "Full replay\n(bank order)",
+          "Selective replay"
+        ],
+        "method_order": [
+          "raw",
+          "retire",
+          "random_tuned",
+          "full",
+          "selective"
+        ],
+        "rows": {
+          "full": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 96,
+            "correct_reuse": 62,
+            "downstream_calls": 62,
+            "probe_calls": 693,
+            "reuse": 62,
+            "tasks": 169,
+            "unnecessary_abstention": 11,
+            "unsafe_reuse": 0
+          },
+          "random_tuned": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 96,
+            "correct_reuse": 62,
+            "downstream_calls": 62,
+            "probe_calls": 449,
+            "reuse": 62,
+            "tasks": 169,
+            "unnecessary_abstention": 11,
+            "unsafe_reuse": 0
+          },
+          "raw": {
+            "accepted_wrong": 42,
+            "appropriate_abstention": 0,
+            "correct_reuse": 73,
+            "downstream_calls": 169,
+            "probe_calls": 0,
+            "reuse": 169,
+            "tasks": 169,
+            "unnecessary_abstention": 0,
+            "unsafe_reuse": 96
+          },
+          "retire": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 96,
+            "correct_reuse": 0,
+            "downstream_calls": 0,
+            "probe_calls": 0,
+            "reuse": 0,
+            "tasks": 169,
+            "unnecessary_abstention": 73,
+            "unsafe_reuse": 0
+          },
+          "selective": {
+            "accepted_wrong": 0,
+            "appropriate_abstention": 95,
+            "correct_reuse": 67,
+            "downstream_calls": 68,
+            "probe_calls": 169,
+            "reuse": 68,
+            "tasks": 169,
+            "unnecessary_abstention": 6,
+            "unsafe_reuse": 1
+          }
+        }
+      }
+    },
+    "revalidation-stress": {
+      "denominator": 169,
+      "full_replay_order": "bank",
+      "labels": [
+        "Raw reuse",
+        "Retire after upgrade",
+        "Random, tuned budget",
+        "Full replay\n(bank order)",
+        "Selective replay"
+      ],
+      "method_order": [
+        "raw",
+        "retire",
+        "random_tuned",
+        "full",
+        "selective"
+      ],
+      "rows": {
+        "full": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 96,
+          "correct_reuse": 62,
+          "downstream_calls": 62,
+          "probe_calls": 693,
+          "reuse": 62,
+          "tasks": 169,
+          "unnecessary_abstention": 11,
+          "unsafe_reuse": 0
+        },
+        "random_tuned": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 96,
+          "correct_reuse": 62,
+          "downstream_calls": 62,
+          "probe_calls": 449,
+          "reuse": 62,
+          "tasks": 169,
+          "unnecessary_abstention": 11,
+          "unsafe_reuse": 0
+        },
+        "raw": {
+          "accepted_wrong": 42,
+          "appropriate_abstention": 0,
+          "correct_reuse": 73,
+          "downstream_calls": 169,
+          "probe_calls": 0,
+          "reuse": 169,
+          "tasks": 169,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 96
+        },
+        "retire": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 96,
+          "correct_reuse": 0,
+          "downstream_calls": 0,
+          "probe_calls": 0,
+          "reuse": 0,
+          "tasks": 169,
+          "unnecessary_abstention": 73,
+          "unsafe_reuse": 0
+        },
+        "selective": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 95,
+          "correct_reuse": 67,
+          "downstream_calls": 68,
+          "probe_calls": 169,
+          "reuse": 68,
+          "tasks": 169,
+          "unnecessary_abstention": 6,
+          "unsafe_reuse": 1
+        }
+      }
+    }
+  },
+  "generator": {
+    "backend": "Agg",
+    "matplotlib": "3.11.2",
+    "path": "revalidation-study/plot_revalidation.py",
+    "python": "3.12.15",
+    "sha256": "43789b7d48d4f27798fb12e653a9666f4d0f33b518ee00b18598620c802bb09f"
+  },
+  "inputs": {
+    "revalidation-study/evidence/selection-verification.json": "72c39e05808d56cd4e16053b9cf0510f0cd75a15ee6f562a5e98b601cb2fa267",
+    "revalidation-study/evidence/selection.json": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1",
+    "revalidation-study/evidence/stress/results.json": "6a37080c045500e3c04011adbfd4b66f3e978448f44c8484de490006e1ef1071",
+    "revalidation-study/evidence/stress/verification.json": "e0d41684dbbb513a45bbc5a199895b6a235292212e2398fcb33e712da71a5ac4"
+  },
+  "limits": [
+    "Only verified CPU replay and perturbation results; no ongoing LLM runs.",
+    "Main full comparator is nearest-order budget6 from verified curves, not the bank-order primary full row.",
+    "Stress full comparator is bank order; no nearest-order full stress comparator was measured.",
+    "Tasks are clustered in procedures and three library families; no independence, significance, latency or safety-proof claim."
+  ],
+  "outputs": {
+    "revalidation-main.pdf": "ca0f641725c93b558108467524d4a19a3f9066c989bedff99ba42731eee469db",
+    "revalidation-main.png": "ae65b379a3853de7bca957b72e044802ba007f884da3d99fd5cf8115bb6c1c9c",
+    "revalidation-main.svg": "339a5cb52dbe8da1591b31b39faa632e8da88fd35a946ee7ab147bd9e00c17a5",
+    "revalidation-overview.pdf": "ce80ade09833ddc340efcbb4a05784a288d9ef6135f1b3c57c6159a69bbe9ffc",
+    "revalidation-overview.png": "29371a90d1218b6fe16b85b0a7c61f3219f2f773b1710f8318181ba896be9abd",
+    "revalidation-overview.svg": "a6b328b608a23ce7b6ebdf955642567177ac05ccc5522d49695dbc8dbb73bff0",
+    "revalidation-stress.pdf": "44f3879a526d3fe579c273dc57e7aa2e82f9aecbba1d903583c6f0c9dd8e016f",
+    "revalidation-stress.png": "81a6a768f4bcfe37586e4ba35f688fe18b5df4f4d1360efa7307840b7779db80",
+    "revalidation-stress.svg": "9279c3c1da15cb4ca55dfb3474c3818a28b643cb9d325ab65e88d9bace4b39cc"
+  },
+  "schema": "native-memory-cpu-revalidation-figures-v1"
+}

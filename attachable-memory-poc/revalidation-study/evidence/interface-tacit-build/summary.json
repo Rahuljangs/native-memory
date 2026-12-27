@@ -1,0 +1,51 @@
+{
+  "completed": true,
+  "unique_episodes": 24,
+  "model_calls": 48,
+  "modes": {
+    "prompt_only": {
+      "none": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 18
+      },
+      "raw": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 6
+      },
+      "whole": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 6
+      },
+      "components": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 6
+      }
+    },
+    "constrained": {
+      "none": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 18
+      },
+      "raw": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 6
+      },
+      "whole": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 6
+      },
+      "components": {
+        "correct": 6,
+        "cases": 6,
+        "calls": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "attempts_verified": 240,
+  "checks": 5757,
+  "coverage": {
+    "numpy": {
+      "eligible": 64,
+      "eligible_procedures": 10,
+      "unique": 64
+    },
+    "pandas": {
+      "eligible": 66,
+      "eligible_procedures": 9,
+      "unique": 66
+    },
+    "pydantic": {
+      "eligible": 39,
+      "eligible_procedures": 6,
+      "unique": 42
+    }
+  },
+  "errors": [],
+  "limits": [
+    "Post-main deterministic perturbations of known families; not independent confirmation or additional families.",
+    "Offline recomputation uses only stdlib oracles, not new library/model execution.",
+    "Lifecycle booleans are preserved runner assertions; deleted SQLite histories are not replayed.",
+    "All unique candidates were materialized under both releases; paid validation counts are replay costs, not total execution cost."
+  ],
+  "main_verifier_checks": 10613,
+  "passed": true,
+  "raw_operations_verified": 344,
+  "results_sha256": "6a37080c045500e3c04011adbfd4b66f3e978448f44c8484de490006e1ef1071",
+  "rows_verified": 845,
+  "selective_counterexamples": [
+    {
+      "downstream_index": 6,
+      "paid_probes": [
+        {
+          "index": 3,
+          "observation_sha256": "77c1436611714c940e791fb51603749180a1c72b0ddcd6989fab2df368387db1",
+          "split": "probes",
+          "split_index": 1
+        }
+      ],
+      "policy": "selective",
+      "procedure_id": "pydantic-p02",
+      "query": {
+        "value": -40.5625
+      },
+      "raw_index": 6
+    }
+  ],
+  "source_resolution": [
+    {
+      "original_path": "revalidation-study/stress_inputs.py",
+      "resolution": "current",
+      "sha256": "7c4704ef47cb1e0b365fd1d809db17e17e567744f48032c190f78274d9436b2e"
+    },
+    {
+      "original_path": "revalidation-study/STRESS_PROTOCOL.md",
+      "resolution": "current",
+      "sha256": "f3d75db2c8a874aefcb3b1d3ad62d3aaacaaa2754c74ee96ade81245853f7a7b"
+    },
+    {
+      "original_path": "revalidation-study/policy.py",
+      "resolution": "current",
+      "sha256": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c"
+    },
+    {
+      "original_path": "revalidation-study/evidence/stress/manifest.json",
+      "resolution": "current",
+      "sha256": "6f6c4031082cf94652e85f6731837567a3cd4086b9a3b401ffb334b975ae0eff"
+    },
+    {
+      "original_path": "revalidation-study/evidence/stress/attempts.json",
+      "resolution": "current",
+      "sha256": "3e54a0e041cedcf8ea7b2d04404655924d2083990963a0ac8239ebb675da2409"
+    },
+    {
+      "original_path": "revalidation-study/evidence/selection.json",
+      "resolution": "current",
+      "sha256": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1"
+    },
+    {
+      "original_path": "revalidation-study/run_stress.py",
+      "resolution": "current",
+      "sha256": "8a91db5b1c4ba725d0d17504fe407a109eabf56a8b9d7b43cb41bdd4c0e6096e"
+    },
+    {
+      "original_path": "revalidation-study/run_selection.py",
+      "resolution": "current",
+      "sha256": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17"
+    },
+    {
+      "original_path": "revalidation-study/json_memory.py",
+      "resolution": "current",
+      "sha256": "228213f0043fa261da8ab4b708303170513175bf1dedd94d099949269e2adccd"
+    },
+    {
+      "original_path": "src/attachable_memory/revalidation.py",
+      "resolution": "current",
+      "sha256": "568713d5dbf51c37f3e6738428aacb52f38e05fecad90d3f711cb773ce66a7fb"
+    }
+  ],
+  "status": "complete",
+  "summary": {
+    "full": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 96,
+      "correct_reuse": 62,
+      "downstream_calls": 62,
+      "probe_calls": 693,
+      "reuse": 62,
+      "tasks": 169,
+      "unnecessary_abstention": 11,
+      "unsafe_reuse": 0
+    },
+    "random_tuned": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 96,
+      "correct_reuse": 62,
+      "downstream_calls": 62,
+      "probe_calls": 449,
+      "reuse": 62,
+      "tasks": 169,
+      "unnecessary_abstention": 11,
+      "unsafe_reuse": 0
+    },
+    "raw": {
+      "accepted_wrong": 42,
+      "appropriate_abstention": 0,
+      "correct_reuse": 73,
+      "downstream_calls": 169,
+      "probe_calls": 0,
+      "reuse": 169,
+      "tasks": 169,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 96
+    },
+    "retire": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 96,
+      "correct_reuse": 0,
+      "downstream_calls": 0,
+      "probe_calls": 0,
+      "reuse": 0,
+      "tasks": 169,
+      "unnecessary_abstention": 73,
+      "unsafe_reuse": 0
+    },
+    "selective": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 95,
+      "correct_reuse": 67,
+      "downstream_calls": 68,
+      "probe_calls": 169,
+      "reuse": 68,
+      "tasks": 169,
+      "unnecessary_abstention": 6,
+      "unsafe_reuse": 1
+    }
+  }
+}

@@ -1,0 +1,2 @@
+pydantic==1.10.21
+typing-extensions==4.16.0

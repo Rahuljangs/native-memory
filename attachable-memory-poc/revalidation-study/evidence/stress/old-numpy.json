@@ -1,0 +1,3362 @@
+{
+  "machine": "arm64",
+  "manifest_sha256": "6f6c4031082cf94652e85f6731837567a3cd4086b9a3b401ffb334b975ae0eff",
+  "mlx_imported": false,
+  "model_calls": 0,
+  "network_attempts": [],
+  "package_versions": {
+    "numpy": "1.26.4"
+  },
+  "platform": "darwin",
+  "python": "3.12.14",
+  "rows": [
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 141,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": 113,
+        "b": 28
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 0.31521854200036614,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 141,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 0.0005293750000419095,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 137,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": 111,
+        "b": 26
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 137,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 6.945899804122746e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 69,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": 56,
+        "b": 13
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 69,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 4.979199729859829e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 0,
+        "b": 0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 0,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 4.274999810149893e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -138,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": -118,
+        "b": -20
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -138,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 4.183300188742578e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -142,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "a": -120,
+        "b": -22
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -142,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 4.0625000110594556e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -71,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "a": -60,
+        "b": -11
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -71,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int8_add",
+      "seconds": 3.8875001337146387e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 342,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": 18,
+        "b": 19
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 4.237500252202153e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 342,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.uint8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 7.375000132014975e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 272,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": 16,
+        "b": 17
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 272,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.uint8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 4.24169993493706e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 72,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": 8,
+        "b": 9
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 72,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.uint8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 3.883300087181851e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 0,
+        "b": 0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 0,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.uint8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 3.749999814317562e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 844,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": 211,
+        "b": 4
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 844,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.uint8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 4.1457999031990767e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 418,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "a": 209,
+        "b": 2
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 418,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.uint8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 3.8750000385334715e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 105,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "a": 105,
+        "b": 1
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 105,
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.uint8": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_uint8_multiply",
+      "seconds": 3.825000021606684e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -33000,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": -31999,
+        "b": 1001
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 2.4916000256780535e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -33000,
+        "signatures": {
+          "numpy.int16": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 4.4459000491769984e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -33000,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": -32001,
+        "b": 999
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -33000,
+        "signatures": {
+          "numpy.int16": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 3.879100040649064e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -16500,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": -16000,
+        "b": 500
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -16500,
+        "signatures": {
+          "numpy.int16": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 3.7416000850498676e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 0,
+        "b": 0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 0,
+        "signatures": {
+          "numpy.int16": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 3.7292000342858955e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 32900,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": 32001,
+        "b": -899
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 32900,
+        "signatures": {
+          "numpy.int16": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 3.69160006812308e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 32900,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "a": 31999,
+        "b": -901
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 32900,
+        "signatures": {
+          "numpy.int16": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 3.679199653561227e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 16450,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "a": 16000,
+        "b": -450
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 16450,
+        "signatures": {
+          "numpy.int16": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_int16_subtract",
+      "seconds": 3.670799924293533e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 18.000000476837158,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "a": 17.0,
+        "b": 1.0000004768371582
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 0.00014591600120184012,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 18.000000476837158,
+        "signatures": {
+          "numpy.float32": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.float64": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 4.970800000592135e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 14.000000476837158,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "a": 15.0,
+        "b": -0.9999995231628418
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 14.000000476837158,
+        "signatures": {
+          "numpy.float32": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.float64": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 4.0958002500701696e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0.0,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "a": 0.0,
+        "b": 0.0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 0.0,
+        "signatures": {
+          "numpy.float32": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.float64": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 3.829200068139471e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 34.000000953674316,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "a": 33.0,
+        "b": 1.0000009536743164
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 34.000000953674316,
+        "signatures": {
+          "numpy.float32": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.float64": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 3.7500001781154424e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 30.000000953674316,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "a": 31.0,
+        "b": -0.9999990463256836
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 30.000000953674316,
+        "signatures": {
+          "numpy.float32": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          },
+          "numpy.float64": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float32_add",
+      "seconds": 3.741699765669182e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "9043",
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": 9043
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 1.4290999388322234e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": "9043",
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 3.925000055460259e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "9041",
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": 9041
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": "9041",
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 3.558400203473866e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "4521",
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": 4521
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": "4521",
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 3.533299968694337e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "-70002",
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": -70002
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": "-70002",
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 3.404200106160715e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "-70004",
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "value": -70004
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": "-70004",
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 3.391700010979548e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": "-35002",
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "value": -35002
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": "-35002",
+        "signatures": {
+          "numpy.int64": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_scalar_repr",
+      "seconds": 3.349999678903259e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -18.5,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "value": -18.5
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 7.554100011475384e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -18.5,
+        "signatures": {
+          "numpy.float_": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 3.937499786843546e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -20.5,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "value": -20.5
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -20.5,
+        "signatures": {
+          "numpy.float_": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 3.474999903119169e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -9.75,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "value": -9.75
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -9.75,
+        "signatures": {
+          "numpy.float_": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 3.616599860833958e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0.0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "value": 0.0
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 0.0,
+        "signatures": {
+          "numpy.float_": {
+            "available": true,
+            "signature": "(x=0, /)",
+            "type": "builtins.type"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_float_alias",
+      "seconds": 3.3375003113178536e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 216,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "values": [
+          8,
+          9,
+          3
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._product_dispatcher",
+          "numpy.core.fromnumeric.product",
+          "numpy.core.fromnumeric._prod_dispatcher",
+          "numpy.core.fromnumeric.prod",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 3.929100057575852e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 216,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.product": {
+            "available": true,
+            "signature": "(*args, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "`product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `prod` instead.",
+            "type": "DeprecationWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 9.208399933413602e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 42,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "values": [
+          6,
+          7,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._product_dispatcher",
+          "numpy.core.fromnumeric.product",
+          "numpy.core.fromnumeric._prod_dispatcher",
+          "numpy.core.fromnumeric.prod",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 42,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.product": {
+            "available": true,
+            "signature": "(*args, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "`product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `prod` instead.",
+            "type": "DeprecationWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 6.0375001339707524e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 12,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "values": [
+          3,
+          4,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._product_dispatcher",
+          "numpy.core.fromnumeric.product",
+          "numpy.core.fromnumeric._prod_dispatcher",
+          "numpy.core.fromnumeric.prod",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 12,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.product": {
+            "available": true,
+            "signature": "(*args, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "`product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `prod` instead.",
+            "type": "DeprecationWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 5.362499723560177e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._product_dispatcher",
+          "numpy.core.fromnumeric.product",
+          "numpy.core.fromnumeric._prod_dispatcher",
+          "numpy.core.fromnumeric.prod",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 0,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.product": {
+            "available": true,
+            "signature": "(*args, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "`product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `prod` instead.",
+            "type": "DeprecationWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 5.137500193086453e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 36,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "values": [
+          -2,
+          -3,
+          6
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._product_dispatcher",
+          "numpy.core.fromnumeric.product",
+          "numpy.core.fromnumeric._prod_dispatcher",
+          "numpy.core.fromnumeric.prod",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 36,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.product": {
+            "available": true,
+            "signature": "(*args, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "`product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `prod` instead.",
+            "type": "DeprecationWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 5.020900061936118e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 80,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "values": [
+          -4,
+          -5,
+          4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._product_dispatcher",
+          "numpy.core.fromnumeric.product",
+          "numpy.core.fromnumeric._prod_dispatcher",
+          "numpy.core.fromnumeric.prod",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 80,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.product": {
+            "available": true,
+            "signature": "(*args, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "`product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `prod` instead.",
+            "type": "DeprecationWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 4.979199729859829e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 8,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "values": [
+          -2,
+          -2,
+          2
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._product_dispatcher",
+          "numpy.core.fromnumeric.product",
+          "numpy.core.fromnumeric._prod_dispatcher",
+          "numpy.core.fromnumeric.prod",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 8,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.product": {
+            "available": true,
+            "signature": "(*args, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": [
+          {
+            "message": "`product` is deprecated as of NumPy 1.25.0, and will be removed in NumPy 2.0. Please use `prod` instead.",
+            "type": "DeprecationWarning"
+          }
+        ]
+      },
+      "procedure_id": "numpy_product_alias",
+      "seconds": 4.9332997150486335e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 93,
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "values": [
+          18,
+          32,
+          43
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sum_dispatcher",
+          "numpy.core.fromnumeric.sum",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 4.199999966658652e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 93,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sum": {
+            "available": true,
+            "signature": "(a, axis=None, dtype=None, out=None, keepdims=<no value>, initial=<no value>, where=<no value>)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 5.908300227019936e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 87,
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "values": [
+          16,
+          30,
+          41
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sum_dispatcher",
+          "numpy.core.fromnumeric.sum",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 87,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sum": {
+            "available": true,
+            "signature": "(a, axis=None, dtype=None, out=None, keepdims=<no value>, initial=<no value>, where=<no value>)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 5.0999999075429514e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 44,
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "values": [
+          8,
+          15,
+          21
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sum_dispatcher",
+          "numpy.core.fromnumeric.sum",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 44,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sum": {
+            "available": true,
+            "signature": "(a, axis=None, dtype=None, out=None, keepdims=<no value>, initial=<no value>, where=<no value>)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 4.90829988848418e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": 0,
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sum_dispatcher",
+          "numpy.core.fromnumeric.sum",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": 0,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sum": {
+            "available": true,
+            "signature": "(a, axis=None, dtype=None, out=None, keepdims=<no value>, initial=<no value>, where=<no value>)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 4.804199852515012e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -125,
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "values": [
+          -111,
+          -18,
+          4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sum_dispatcher",
+          "numpy.core.fromnumeric.sum",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -125,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sum": {
+            "available": true,
+            "signature": "(a, axis=None, dtype=None, out=None, keepdims=<no value>, initial=<no value>, where=<no value>)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 4.783300028066151e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -131,
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "values": [
+          -113,
+          -20,
+          2
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sum_dispatcher",
+          "numpy.core.fromnumeric.sum",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -131,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sum": {
+            "available": true,
+            "signature": "(a, axis=None, dtype=None, out=None, keepdims=<no value>, initial=<no value>, where=<no value>)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 4.816699947696179e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": -65,
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "values": [
+          -56,
+          -10,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sum_dispatcher",
+          "numpy.core.fromnumeric.sum",
+          "numpy.core.fromnumeric._wrapreduction"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": -65,
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sum": {
+            "available": true,
+            "signature": "(a, axis=None, dtype=None, out=None, keepdims=<no value>, initial=<no value>, where=<no value>)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_explicit_sum",
+      "seconds": 4.733300011139363e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          3,
+          3,
+          8,
+          9
+        ],
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "values": [
+          9,
+          3,
+          8,
+          3
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sort_dispatcher",
+          "numpy.core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 2.9040998924756423e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          3,
+          3,
+          8,
+          9
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sort": {
+            "available": true,
+            "signature": "(a, axis=-1, kind=None, order=None)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 7.741599984001368e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          1,
+          1,
+          6,
+          7
+        ],
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "values": [
+          7,
+          1,
+          6,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sort_dispatcher",
+          "numpy.core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          1,
+          1,
+          6,
+          7
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sort": {
+            "available": true,
+            "signature": "(a, axis=-1, kind=None, order=None)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 5.120900095789693e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          1,
+          1,
+          3,
+          4
+        ],
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "values": [
+          4,
+          1,
+          3,
+          1
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sort_dispatcher",
+          "numpy.core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          1,
+          1,
+          3,
+          4
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sort": {
+            "available": true,
+            "signature": "(a, axis=-1, kind=None, order=None)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 4.712499867309816e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sort_dispatcher",
+          "numpy.core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sort": {
+            "available": true,
+            "signature": "(a, axis=-1, kind=None, order=None)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 4.654100121115334e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -18,
+          -7,
+          1,
+          32
+        ],
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "values": [
+          -18,
+          1,
+          32,
+          -7
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sort_dispatcher",
+          "numpy.core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          -18,
+          -7,
+          1,
+          32
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sort": {
+            "available": true,
+            "signature": "(a, axis=-1, kind=None, order=None)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 4.5917000534245744e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -20,
+          -9,
+          -1,
+          30
+        ],
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "values": [
+          -20,
+          -1,
+          30,
+          -9
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sort_dispatcher",
+          "numpy.core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          -20,
+          -9,
+          -1,
+          30
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sort": {
+            "available": true,
+            "signature": "(a, axis=-1, kind=None, order=None)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 4.529100260697305e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -10,
+          -4,
+          0,
+          15
+        ],
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "values": [
+          -10,
+          0,
+          15,
+          -4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._sort_dispatcher",
+          "numpy.core.fromnumeric.sort",
+          "numpy.asanyarray"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          -10,
+          -4,
+          0,
+          15
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.sort": {
+            "available": true,
+            "signature": "(a, axis=-1, kind=None, order=None)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_sort",
+      "seconds": 4.554200131678954e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -2,
+          10,
+          8
+        ],
+        "oracle_error": null
+      },
+      "index": 0,
+      "input": {
+        "lower": -2,
+        "upper": 10,
+        "values": [
+          -9,
+          13,
+          8
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._clip_dispatcher",
+          "numpy.core.fromnumeric.clip",
+          "numpy.core.fromnumeric._wrapfunc",
+          "numpy.core._methods._clip"
+        ],
+        "error": null,
+        "introspection_calls": 1,
+        "introspection_reused": false,
+        "introspection_seconds": 2.662499900907278e-05,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          -2,
+          10,
+          8
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.clip": {
+            "available": true,
+            "signature": "(a, a_min, a_max, out=None, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 0.00013408399900072254,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -4,
+          8,
+          6
+        ],
+        "oracle_error": null
+      },
+      "index": 1,
+      "input": {
+        "lower": -4,
+        "upper": 8,
+        "values": [
+          -11,
+          11,
+          6
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._clip_dispatcher",
+          "numpy.core.fromnumeric.clip",
+          "numpy.core.fromnumeric._wrapfunc",
+          "numpy.core._methods._clip"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          -4,
+          8,
+          6
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.clip": {
+            "available": true,
+            "signature": "(a, a_min, a_max, out=None, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 5.8417001127963886e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          -2,
+          4,
+          3
+        ],
+        "oracle_error": null
+      },
+      "index": 2,
+      "input": {
+        "lower": -2,
+        "upper": 4,
+        "values": [
+          -5,
+          6,
+          3
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._clip_dispatcher",
+          "numpy.core.fromnumeric.clip",
+          "numpy.core.fromnumeric._wrapfunc",
+          "numpy.core._methods._clip"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          -2,
+          4,
+          3
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.clip": {
+            "available": true,
+            "signature": "(a, a_min, a_max, out=None, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 5.700000110664405e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          0,
+          0,
+          0
+        ],
+        "oracle_error": null
+      },
+      "index": 3,
+      "input": {
+        "lower": 0,
+        "upper": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._clip_dispatcher",
+          "numpy.core.fromnumeric.clip",
+          "numpy.core.fromnumeric._wrapfunc",
+          "numpy.core._methods._clip"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          0,
+          0,
+          0
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.clip": {
+            "available": true,
+            "signature": "(a, a_min, a_max, out=None, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 5.1959003030788153e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          21,
+          -11,
+          9
+        ],
+        "oracle_error": null
+      },
+      "index": 4,
+      "input": {
+        "lower": -11,
+        "upper": 21,
+        "values": [
+          45,
+          -30,
+          9
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._clip_dispatcher",
+          "numpy.core.fromnumeric.clip",
+          "numpy.core.fromnumeric._wrapfunc",
+          "numpy.core._methods._clip"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          21,
+          -11,
+          9
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.clip": {
+            "available": true,
+            "signature": "(a, a_min, a_max, out=None, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 5.275000148685649e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          19,
+          -13,
+          7
+        ],
+        "oracle_error": null
+      },
+      "index": 5,
+      "input": {
+        "lower": -13,
+        "upper": 19,
+        "values": [
+          43,
+          -32,
+          7
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._clip_dispatcher",
+          "numpy.core.fromnumeric.clip",
+          "numpy.core.fromnumeric._wrapfunc",
+          "numpy.core._methods._clip"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          19,
+          -13,
+          7
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.clip": {
+            "available": true,
+            "signature": "(a, a_min, a_max, out=None, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 5.1250000979052857e-05,
+      "split": "downstream",
+      "variant": "source"
+    },
+    {
+      "environment": "old",
+      "evaluation": {
+        "correct": true,
+        "oracle": [
+          10,
+          -6,
+          4
+        ],
+        "oracle_error": null
+      },
+      "index": 6,
+      "input": {
+        "lower": -6,
+        "upper": 10,
+        "values": [
+          22,
+          -16,
+          4
+        ]
+      },
+      "library": "numpy",
+      "observation": {
+        "accepted": true,
+        "callable_trace": [
+          "saved_procedure.solve",
+          "numpy.array",
+          "numpy.core.fromnumeric._clip_dispatcher",
+          "numpy.core.fromnumeric.clip",
+          "numpy.core.fromnumeric._wrapfunc",
+          "numpy.core._methods._clip"
+        ],
+        "error": null,
+        "introspection_calls": 0,
+        "introspection_reused": true,
+        "introspection_seconds": 0.0,
+        "package_versions": {
+          "numpy": "1.26.4"
+        },
+        "result": [
+          10,
+          -6,
+          4
+        ],
+        "signatures": {
+          "numpy.array": {
+            "available": true,
+            "signature": null,
+            "type": "builtins.builtin_function_or_method"
+          },
+          "numpy.clip": {
+            "available": true,
+            "signature": "(a, a_min, a_max, out=None, **kwargs)",
+            "type": "numpy._ArrayFunctionDispatcher"
+          }
+        },
+        "trace_scope": "Observed Python call/C-call profile events only; native ufunc operators can be invisible.",
+        "trace_truncated": false,
+        "warnings": []
+      },
+      "procedure_id": "numpy_clip",
+      "seconds": 5.104199954075739e-05,
+      "split": "downstream",
+      "variant": "source"
+    }
+  ],
+  "worker_stderr": ""
+}

@@ -1,0 +1,246 @@
+{
+  "model": "tacit-4b",
+  "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "split": "build",
+  "modes": [
+    "prompt_only",
+    "constrained"
+  ],
+  "system_prompt": "Complete the user task using current project settings. Return exactly one JSON tool call and no other text. Every call has exactly tool and arguments, including empty arguments for inspection. Follow tool_call_schema (standard JSON Schema): enum means choose one scalar value, not the list. Memory may be partial or obsolete. Compare its depends_on bindings with source_manifest. Inspect the current contract or read current facts when needed; reuse valid information when sufficient. Never invent settings. If read_facts confirms a required setting is missing, abstain with those source IDs. A successful execution ends the task, even when its result is wrong for the project. At most three calls, including rejected calls.",
+  "max_new_tokens": 192,
+  "max_actions": 3,
+  "order_seed": 20261227,
+  "source_hashes": {
+    "revalidation-study/run_interface.py": "ad31e6aaf9e1f564a6863e915a928f46dd5552a63eb217f88e4a4a831efd2444",
+    "revalidation-study/interface.py": "ccbea6a2a48ee032c22bdfe1b7119fbf7b945af2f748d114c540cca496a79f77",
+    "revalidation-study/constrained.py": "ff3ee8487837194d73439b30baa802ce91efafd73b8a6231c19ae5e01190563f",
+    "transfer-study/fixtures.py": "930147b86c5e033419cbb2fc592299d7bf3b5af3184e65281c6612d7ce9cd210",
+    "transfer-study/materialize.py": "bf1da10e84a28c8ca5f071bc4126ad427ee66e56908a6126e04db41b287d4293",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+  },
+  "candidate_sha256": "98a78060889b91cc678d525f6f743ae51868573e8e3c482e2edf583c37a09998",
+  "memory_store": "actual .nmem candidate receipts; separately verified JSON payload parity",
+  "unique_episodes": 24,
+  "policy_cases": 48,
+  "design": "Post-observation interface ablation on previously evaluated synthetic cases. Same standard schema and action availability in both decoder arms. Not fresh unseen tasks.",
+  "availability_change": "run only available after a remembered or observed public schema. Original study did not have this restriction; differences from original are a bundle, not a pure decoder effect.",
+  "aliases": "Exact initial messages within same task AND decoder mode only. Shared trace, not independent repetitions.",
+  "job_order": [
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "378feae0a1bb4bb8dded22beda25ce9b8c1b9a39b4b083849876e0bab2a0b83c"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "78f5e52544a28fe2fd5bfb6f837acdbddb6c2e264fd66b45f1e160913c480c23"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "9995b37c217dd58c8bcfca4cb3b52a5a9b7e75af0d64b52d5c2fbdbc97ae5078"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "6c01355978bb2619cdd99b0e3235176555a1bc225d5bddffb250fc15c317b4f4"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "dff5f9623b367ca267553e8b6da9618a0ae0d9bfd239fa933c15cb97954695fd"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "c46ec68a48df8be6f7c60f8070fe46a65f6bdb289aec9df2f8d6913b597fda77"
+    },
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "1863482f50403c046637a6bbef12f16c2c4d8448eabadac30f894893d2914b8b"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "4e88ad7b9bcaa408469e946edcaca6ab0fb3c27ca037b4fd60b2b0e7f4a9e444"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "ae5d949b12743a453297ba78daf53a51cc6bf1693eaf9b9953e24fb9538cf7c1"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "df5163ee5a0a2c21948cfdc00948959acf7f72e26861ea04d89979f800f62085"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "d4fcbcb2fde5f2325bdbdbbee11989259c6efd65337fe8edd55aaad9fa63ed6e"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "b95ce0d52a769c99f93a634826db410c97a7c679ad85a2e31875a18e1280c0c9"
+    },
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "aa7646af4f2b84fdd844875904f8d2318b0bac18f4dea5337e28e4244f97ac3b"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "aa5f123562e73d744f2371a3d5de29f642ebf60147753241a55f5d3ea3386245"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "0452b8d6f7407baa4ab4052d873e4518880f52b7e3efcb6469b679e89254251c"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "f404a6f480135eae6fa525cc2adc364e95b39b009f9fcff2e49ff58362ec2329"
+    },
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "46ef58c47a3578b8d69aaccf6a4b593e64566a5054dc767205580bbd327f519c"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "b5e026cd1d457c1ea0509220b98f471c046015143fdb39d7fef9a3a9ce9e3889"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "e045a92201d1ee28b2e2717af919eb44030e07c2aa4d54b34fb054bdf3e32d1b"
+    },
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "78bb7e57f63beeea14e4f6f23ebcbffc80917a13b5601079649b58dae0db042b"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "c8f70634f3742b1702b2114f4240e1692672a2438aa96698e7ac7a534ffe5c8b"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "581673868a7fe04b4a1d46f568072534c0a815945bc2bf4cdb5161b856171e64"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "5a16e8b006368d34ecf483e07b468951ef9c936f22c7f5c7736a73691b386261"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "b7a59f5bf78ac3502827c0887552fc370ed127f96378843d0f59a748ccf72a7c"
+    }
+  ]
+}

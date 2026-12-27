@@ -1,0 +1,16 @@
+{
+  "frozen_at_utc": "2026-12-27T10:45:57.063363+00:00",
+  "status": "before any stress task execution",
+  "source_sha256": {
+    "revalidation-study/stress_inputs.py": "7c4704ef47cb1e0b365fd1d809db17e17e567744f48032c190f78274d9436b2e",
+    "revalidation-study/STRESS_PROTOCOL.md": "f3d75db2c8a874aefcb3b1d3ad62d3aaacaaa2754c74ee96ade81245853f7a7b",
+    "revalidation-study/policy.py": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c",
+    "revalidation-study/evidence/stress/manifest.json": "6f6c4031082cf94652e85f6731837567a3cd4086b9a3b401ffb334b975ae0eff",
+    "revalidation-study/evidence/stress/attempts.json": "3e54a0e041cedcf8ea7b2d04404655924d2083990963a0ac8239ebb675da2409",
+    "revalidation-study/evidence/selection.json": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1"
+  },
+  "attempts": 240,
+  "unique_candidates": 172,
+  "policy_retraining": false,
+  "post_main_result": true
+}

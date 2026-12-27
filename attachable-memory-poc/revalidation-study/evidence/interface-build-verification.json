@@ -1,0 +1,896 @@
+{
+  "candidate_audit": {
+    "candidate_rows_by_system": {
+      "json": 126,
+      "nmem": 126
+    },
+    "checks": 1389,
+    "errors": [],
+    "heldout_independent_instances": 6,
+    "passed": true,
+    "task_cases": 42,
+    "warnings": []
+  },
+  "limits": [
+    "Replays frozen interface and simulator; does not rerun model inference.",
+    "Legal-call hashes and canonical texts verified; tokenizer-free replay cannot prove output tokenization/trie membership. Use audit_tokenizations.py.",
+    "Conditions share six input instances. Aliased policies/backends are not independent trials.",
+    "Comparison with the old study combines schema, markers and action availability; this is a post-observation interface ablation."
+  ],
+  "passed": true,
+  "runs": [
+    {
+      "actual_model_calls": 48,
+      "by_condition": {
+        "stable_unseen_instance": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 22045,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21407,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 325,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          }
+        }
+      },
+      "checks": 1147,
+      "completed": true,
+      "errors": [],
+      "independent_instances": 6,
+      "model": "tacit-4b",
+      "modes": {
+        "constrained": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 119,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 18,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 6,
+            "input_tokens": 22045,
+            "interface_errors": 0,
+            "mean_calls": 3.0,
+            "output_tokens": 257,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 6,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 119,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 119,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          }
+        },
+        "prompt_only": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 147,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 18,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 6,
+            "input_tokens": 21407,
+            "interface_errors": 0,
+            "mean_calls": 3.0,
+            "output_tokens": 325,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 6,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 147,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 147,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          }
+        }
+      },
+      "paired_decoders": {
+        "components": {
+          "benefit": 0,
+          "both_correct": 6,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        },
+        "none": {
+          "benefit": 0,
+          "both_correct": 6,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        },
+        "raw": {
+          "benefit": 0,
+          "both_correct": 6,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        },
+        "whole": {
+          "benefit": 0,
+          "both_correct": 6,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        }
+      },
+      "paired_policies": {
+        "constrained": {
+          "components_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "components_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          },
+          "none_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 12,
+            "call_delta_both_correct": 12,
+            "harm": 0,
+            "n": 6
+          },
+          "raw_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          }
+        },
+        "prompt_only": {
+          "components_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "components_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          },
+          "none_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 12,
+            "call_delta_both_correct": 12,
+            "harm": 0,
+            "n": 6
+          },
+          "raw_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          }
+        }
+      },
+      "passed": true,
+      "policy_cases": 48,
+      "run": "interface-tacit-build",
+      "split": "build",
+      "unique_episodes": 24,
+      "warnings": []
+    },
+    {
+      "actual_model_calls": 48,
+      "by_condition": {
+        "stable_unseen_instance": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21371,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21162,
+              "interface_errors": 1,
+              "mean_calls": 3.0,
+              "output_tokens": 327,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8913,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          }
+        }
+      },
+      "checks": 1147,
+      "completed": true,
+      "errors": [],
+      "independent_instances": 6,
+      "model": "qwen3-14b",
+      "modes": {
+        "constrained": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 119,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 18,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 6,
+            "input_tokens": 21371,
+            "interface_errors": 0,
+            "mean_calls": 3.0,
+            "output_tokens": 257,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 6,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 119,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 119,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          }
+        },
+        "prompt_only": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 163,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 18,
+            "cases": 6,
+            "correct": 5,
+            "get_contract_calls": 6,
+            "input_tokens": 21162,
+            "interface_errors": 1,
+            "mean_calls": 3.0,
+            "output_tokens": 327,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 6,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 163,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 6,
+            "cases": 6,
+            "correct": 6,
+            "get_contract_calls": 0,
+            "input_tokens": 8913,
+            "interface_errors": 0,
+            "mean_calls": 1.0,
+            "output_tokens": 163,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 0
+          }
+        }
+      },
+      "paired_decoders": {
+        "components": {
+          "benefit": 0,
+          "both_correct": 6,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        },
+        "none": {
+          "benefit": 1,
+          "both_correct": 5,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        },
+        "raw": {
+          "benefit": 0,
+          "both_correct": 6,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        },
+        "whole": {
+          "benefit": 0,
+          "both_correct": 6,
+          "both_wrong": 0,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 6
+        }
+      },
+      "paired_policies": {
+        "constrained": {
+          "components_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "components_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          },
+          "none_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 12,
+            "call_delta_both_correct": 12,
+            "harm": 0,
+            "n": 6
+          },
+          "raw_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_none": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -12,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          }
+        },
+        "prompt_only": {
+          "components_vs_none": {
+            "benefit": 1,
+            "both_correct": 5,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -10,
+            "harm": 0,
+            "n": 6
+          },
+          "components_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          },
+          "none_vs_raw": {
+            "benefit": 0,
+            "both_correct": 5,
+            "both_wrong": 0,
+            "call_delta": 12,
+            "call_delta_both_correct": 10,
+            "harm": 1,
+            "n": 6
+          },
+          "raw_vs_none": {
+            "benefit": 1,
+            "both_correct": 5,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -10,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_none": {
+            "benefit": 1,
+            "both_correct": 5,
+            "both_wrong": 0,
+            "call_delta": -12,
+            "call_delta_both_correct": -10,
+            "harm": 0,
+            "n": 6
+          },
+          "whole_vs_raw": {
+            "benefit": 0,
+            "both_correct": 6,
+            "both_wrong": 0,
+            "call_delta": 0,
+            "call_delta_both_correct": 0,
+            "harm": 0,
+            "n": 6
+          }
+        }
+      },
+      "passed": true,
+      "policy_cases": 48,
+      "run": "interface-qwen-build",
+      "split": "build",
+      "unique_episodes": 24,
+      "warnings": []
+    }
+  ],
+  "schema_version": 1
+}

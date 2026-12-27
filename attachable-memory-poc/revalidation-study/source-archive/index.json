@@ -1,0 +1,17 @@
+{
+  "schema": "native-memory-source-archive-v1",
+  "entries": [
+    {
+      "original_path": "src/attachable_memory/revalidation.py",
+      "sha256": "0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3",
+      "archive_path": "revalidation-study/source-archive/0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3.py",
+      "reason": "Exact implementation used for the completed selection study, preserved before hardening malformed probe validation. Study inputs and results are unchanged."
+    },
+    {
+      "original_path": "revalidation-study/json_memory.py",
+      "sha256": "21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453",
+      "archive_path": "revalidation-study/source-archive/21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453.py",
+      "reason": "Exact implementation used for the completed selection study, preserved before hardening malformed probe validation. Study inputs and results are unchanged."
+    }
+  ]
+}

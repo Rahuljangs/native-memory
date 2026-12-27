@@ -44,3 +44,23 @@ jobs:
         run: >-
           python -S transfer-study/real-api-pilot/verify.py
           --directory transfer-study/real-api-pilot/evidence
+      - name: Procedure revalidation tests
+        working-directory: attachable-memory-poc
+        env:
+          PYTHONPATH: src
+        run: python -S -m unittest discover -s revalidation-study -p 'test_*.py' -v
+      - name: Verify real-library and selective-revalidation evidence
+        working-directory: attachable-memory-poc
+        run: |
+          python -S revalidation-study/verify_library_receipts.py revalidation-study/evidence/old-grid
+          python -S revalidation-study/verify_library_receipts.py revalidation-study/evidence/target-grid
+          python -S revalidation-study/verify_selection.py --check-current-sources --output /tmp/nmem-selection-audit.json
+          python -S revalidation-study/verify_stress.py --check-current-sources --output /tmp/nmem-stress-audit.json
+          python -S revalidation-study/replay_frozen_selection.py --output /tmp/nmem-frozen-replay.json
+      - name: Verify standardized interface build receipts
+        working-directory: attachable-memory-poc
+        run: >-
+          python -S revalidation-study/verify_interface.py
+          --run revalidation-study/evidence/interface-tacit-build
+          --run revalidation-study/evidence/interface-qwen-build
+          --output /tmp/nmem-interface-build-audit.json

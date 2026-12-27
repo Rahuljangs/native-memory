@@ -1,0 +1,13 @@
+{
+  "frozen_at_utc": "2026-12-27T10:39:23.894798+00:00",
+  "phase": "before any target task execution",
+  "sha256": {
+    "revalidation-study/policy.py": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c",
+    "revalidation-study/POLICY_PROTOCOL.md": "cb8b0d586f8cdbb1545a64e62cb47e31a83682d92a1c79c237a4b137ac3c931a",
+    "revalidation-study/library_manifest.json": "56da29c399686ad1f1c87bfd4237abf35c3b9b93ac694f210a1bb0e0cf115f44",
+    "src/attachable_memory/revalidation.py": "0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3"
+  },
+  "all_old_source_checks_passed": 240,
+  "no_exclusions": true,
+  "target_results_observed": false
+}

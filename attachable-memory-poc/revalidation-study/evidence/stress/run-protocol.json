@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-12-27T10:47:06.821012+00:00",
+  "freeze_sha256": "f3a6c10b50e0a1c5ec6e7411e08687a35cf383418d21be4dd034029c663241e4",
+  "source_sha256": {
+    "revalidation-study/run_stress.py": "8a91db5b1c4ba725d0d17504fe407a109eabf56a8b9d7b43cb41bdd4c0e6096e",
+    "revalidation-study/run_selection.py": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17",
+    "revalidation-study/json_memory.py": "228213f0043fa261da8ab4b708303170513175bf1dedd94d099949269e2adccd",
+    "src/attachable_memory/revalidation.py": "568713d5dbf51c37f3e6738428aacb52f38e05fecad90d3f711cb773ce66a7fb"
+  },
+  "classification": "Post-main-result stress with unchanged selectors/budgets and old reference bank. New real-library calls on every unique candidate before old-only eligibility filtering."
+}

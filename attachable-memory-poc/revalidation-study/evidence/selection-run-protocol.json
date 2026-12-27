@@ -1,0 +1,21 @@
+{
+  "created_at_utc": "2026-12-27T10:42:54.009898+00:00",
+  "implementation_timing": "Runner completed after fixture/selector freeze and target materialization; selector,loss,features,budgets and fixtures unchanged. This is not an independently registered study.",
+  "source_sha256": {
+    "revalidation-study/run_selection.py": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17",
+    "revalidation-study/json_memory.py": "21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453",
+    "revalidation-study/policy.py": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c",
+    "src/attachable_memory/revalidation.py": "0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3"
+  },
+  "inputs": {
+    "revalidation-study/evidence/old-grid/numpy.json": "45a4adcea9943d3702b1e05df17c183ae9b847ef70a1e5a1a1255c047fb140f6",
+    "revalidation-study/evidence/old-grid/pandas.json": "56d677dc8001450c56ea2a348167759bef7c2a4017fc6c91472fbc944c0c46bd",
+    "revalidation-study/evidence/old-grid/protocol.json": "8cbf82fcf8838c416372c6fda1511532cd3543474fdf048bf04011f734b3de0d",
+    "revalidation-study/evidence/old-grid/pydantic.json": "dbcf777ec75c9df08cf6027336451660130bfdd8cd435b197b782609d30a1217",
+    "revalidation-study/evidence/target-grid/numpy.json": "6b0191b9b32ecbbd7d83d9ae8d191ea6d66511f16860f3834cd4f07f2b89d137",
+    "revalidation-study/evidence/target-grid/pandas.json": "a79ee567c87d0b235a3420b95d26652e2d26ecb3704e126a5c44441af7c76f96",
+    "revalidation-study/evidence/target-grid/protocol.json": "fad9ef4d0846d582a71f4d20af8466c6758b7a5b732132dea08bb8bc52f0d70b",
+    "revalidation-study/evidence/target-grid/pydantic.json": "09b82a3e68ed6cfaa135cdd7d0549a9f808d68df6a3c1dada3d3f9207951b431"
+  },
+  "cost_scope": "Offline replay charges requested probe observations; materialization ran the full grid once. No latency claim. JSON uses non-fsync writes; native uses SQLite sync."
+}
