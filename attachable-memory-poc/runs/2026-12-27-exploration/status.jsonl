@@ -1,0 +1,6 @@
+{"model": "tacit-4b", "stage": "all", "status": "started"}
+{"model": "tacit-4b", "stage": "all", "status": "completed"}
+{"model": "tacit-4b", "stage": "restart", "status": "started"}
+{"model": "tacit-4b", "stage": "restart", "status": "completed"}
+{"model": "qwen3-14b", "stage": "decisions", "status": "started"}
+{"model": "qwen3-14b", "stage": "decisions", "status": "completed"}

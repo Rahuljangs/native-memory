@@ -1,0 +1,14 @@
+{
+  "client_date": "2026-12-27",
+  "stage": "during Qwen3-14B retrieval follow-up after direct-3",
+  "hardware": "Apple M4 Pro",
+  "physical_memory_bytes": 51539607552,
+  "swap_observation": "total = 4096.00M  used = 2937.00M  free = 1159.00M  (encrypted)",
+  "measurement_limits": [
+    "Ordinary local desktop session with other applications active; not an isolated serving host.",
+    "No pre-run swap baseline was captured, so swap cannot be attributed to this experiment.",
+    "No OS cache flush, repeated full timing trials, temperature or power instrumentation.",
+    "Method order rotated across questions; immediate-repeat order was fresh, disk, hot.",
+    "Timing differences are descriptive of this workload and session, not general latency estimates."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": 86649,
+  "startup_seconds": 3.5562872079990484,
+  "text": "violet",
+  "token_ids": [
+    85,
+    30912,
+    151645
+  ],
+  "memory_revision": 9,
+  "memory_digest": "1dee7795dab1df93ffcc4650545712ef8424e535d267b3a7d0e6664c0d55cd10",
+  "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+  "cache_source": "disk",
+  "prefix_tokens": 135,
+  "reused_tokens": 135,
+  "suffix_tokens": 28,
+  "artifact_key": "5eab59b04440c107094e50d1c1ef42cd7c5d1a53922cfe754cee95249e4987e4",
+  "hypothetical": false,
+  "timings": {
+    "prepare_seconds": 0.008284125000500353,
+    "restore_or_prefill_seconds": 0.01961483299965039,
+    "generate_seconds": 0.2304905000000872,
+    "decode_seconds": 6.924999979673885e-05,
+    "request_seconds": 0.2584587080000347
+  },
+  "scope": "focus",
+  "selected_keys": [
+    "word"
+  ],
+  "missing_keys": [],
+  "citations": [
+    {
+      "key": "word",
+      "source": "fixture-update",
+      "record_revision": 9
+    }
+  ],
+  "artifact_admitted": true
+}

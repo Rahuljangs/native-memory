@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-27",
+  "source_hashes": {
+    "experiments/exploration_fixtures.py": "cc8898f02d4b9241aacaaf10d8823337c5d92b57b8fd6cc814845b0dbbbdf748",
+    "experiments/run_exploration.py": "feeb6c1a360babb6faa0f2211d01ed62658990ad043a13444e33dcfb6d0b5eda",
+    "src/attachable_memory/__init__.py": "5ca29cc87196508cd02e20a835dbfd177a9e6d03fe41edaa19c2e6c36190f2e0",
+    "src/attachable_memory/__main__.py": "d8b4fb43ee2e5bff9845925e313b9d364b4203d8bd1c56b3d890bd84ed08c4d7",
+    "src/attachable_memory/host.py": "e2c03db1fcd5ed648bf383d082deb71a8e3fb72268e2d54d9c86283ea7c3861b",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10",
+    "src/attachable_memory/views.py": "d04fe272b225556debc508c71ff3f7f01f2567587dc88ed26f92da6304792f4e",
+    "src/attachable_memory/workflow.py": "2f16d916688b8ab2d55fa3bbff6cdbe306b810040e9871979c4b469b491601ed"
+  },
+  "models": [
+    {
+      "name": "tacit-4b",
+      "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+      "stage": "all"
+    },
+    {
+      "name": "qwen3-14b",
+      "model_ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "stage": "decisions"
+    }
+  ],
+  "decision_worlds": [
+    {
+      "id": "routing-0",
+      "kind": "routing",
+      "rule": "If urgent is true, choose AIR; otherwise choose ROAD.",
+      "state": {
+        "urgent": false
+      },
+      "changed": {
+        "urgent": true
+      },
+      "old_advice": "ROAD"
+    },
+    {
+      "id": "routing-1",
+      "kind": "routing",
+      "rule": "If urgent is true, choose AIR; otherwise choose ROAD.",
+      "state": {
+        "urgent": true
+      },
+      "changed": {
+        "urgent": false
+      },
+      "old_advice": "AIR"
+    },
+    {
+      "id": "budget-0",
+      "kind": "budget",
+      "rule": "If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.",
+      "state": {
+        "credits": 17,
+        "threshold": 20
+      },
+      "changed": {
+        "credits": 23,
+        "threshold": 20
+      },
+      "old_advice": "BASIC"
+    },
+    {
+      "id": "budget-1",
+      "kind": "budget",
+      "rule": "If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.",
+      "state": {
+        "credits": 22,
+        "threshold": 19
+      },
+      "changed": {
+        "credits": 16,
+        "threshold": 19
+      },
+      "old_advice": "PREMIUM"
+    },
+    {
+      "id": "access-0",
+      "kind": "access",
+      "rule": "Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.",
+      "state": {
+        "badge": "active",
+        "trained": false
+      },
+      "changed": {
+        "badge": "active",
+        "trained": true
+      },
+      "old_advice": "HOLD"
+    },
+    {
+      "id": "access-1",
+      "kind": "access",
+      "rule": "Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.",
+      "state": {
+        "badge": "active",
+        "trained": true
+      },
+      "changed": {
+        "badge": "active",
+        "trained": false
+      },
+      "old_advice": "ALLOW"
+    }
+  ],
+  "decision_stages": [
+    "base",
+    "hypothetical",
+    "return_to_base",
+    "correction",
+    "deletion"
+  ],
+  "representations": [
+    "event_history",
+    "effective_with_old_advice",
+    "dependency_validated"
+  ],
+  "retrieval_fixture": {
+    "documents": {
+      "project-alder": {
+        "project": "Alder",
+        "launch_word": "amber",
+        "relay": "R700",
+        "links": [
+          "relay-r700"
+        ],
+        "note": "The Alder workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r700": {
+        "relay": "R700",
+        "city": "Porto",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-birch": {
+        "project": "Birch",
+        "launch_word": "cobalt",
+        "relay": "R701",
+        "links": [
+          "relay-r701"
+        ],
+        "note": "The Birch workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r701": {
+        "relay": "R701",
+        "city": "Kyoto",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-cedar": {
+        "project": "Cedar",
+        "launch_word": "violet",
+        "relay": "R702",
+        "links": [
+          "relay-r702"
+        ],
+        "note": "The Cedar workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r702": {
+        "relay": "R702",
+        "city": "Lima",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-dahlia": {
+        "project": "Dahlia",
+        "launch_word": "ivory",
+        "relay": "R703",
+        "links": [
+          "relay-r703"
+        ],
+        "note": "The Dahlia workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r703": {
+        "relay": "R703",
+        "city": "Accra",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-elm": {
+        "project": "Elm",
+        "launch_word": "coral",
+        "relay": "R704",
+        "links": [
+          "relay-r704"
+        ],
+        "note": "The Elm workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r704": {
+        "relay": "R704",
+        "city": "Oslo",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-fir": {
+        "project": "Fir",
+        "launch_word": "teal",
+        "relay": "R705",
+        "links": [
+          "relay-r705"
+        ],
+        "note": "The Fir workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r705": {
+        "relay": "R705",
+        "city": "Perth",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-ginkgo": {
+        "project": "Ginkgo",
+        "launch_word": "silver",
+        "relay": "R706",
+        "links": [
+          "relay-r706"
+        ],
+        "note": "The Ginkgo workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r706": {
+        "relay": "R706",
+        "city": "Dakar",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-hazel": {
+        "project": "Hazel",
+        "launch_word": "indigo",
+        "relay": "R707",
+        "links": [
+          "relay-r707"
+        ],
+        "note": "The Hazel workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r707": {
+        "relay": "R707",
+        "city": "Turin",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-iris": {
+        "project": "Iris",
+        "launch_word": "ochre",
+        "relay": "R708",
+        "links": [
+          "relay-r708"
+        ],
+        "note": "The Iris workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r708": {
+        "relay": "R708",
+        "city": "Salem",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-juniper": {
+        "project": "Juniper",
+        "launch_word": "olive",
+        "relay": "R709",
+        "links": [
+          "relay-r709"
+        ],
+        "note": "The Juniper workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r709": {
+        "relay": "R709",
+        "city": "Quito",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-kapok": {
+        "project": "Kapok",
+        "launch_word": "maroon",
+        "relay": "R710",
+        "links": [
+          "relay-r710"
+        ],
+        "note": "The Kapok workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r710": {
+        "relay": "R710",
+        "city": "Brno",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "project-larch": {
+        "project": "Larch",
+        "launch_word": "sienna",
+        "relay": "R711",
+        "links": [
+          "relay-r711"
+        ],
+        "note": "The Larch workspace owns this launch record. Its city is recorded separately in the relay directory."
+      },
+      "relay-r711": {
+        "relay": "R711",
+        "city": "Riga",
+        "note": "This directory record specifies the city for this relay. It does not assign any project's launch word."
+      },
+      "archive-00": {
+        "project": "Archive0",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-01": {
+        "project": "Archive1",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-02": {
+        "project": "Archive2",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-03": {
+        "project": "Archive3",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-04": {
+        "project": "Archive4",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-05": {
+        "project": "Archive5",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-06": {
+        "project": "Archive6",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-07": {
+        "project": "Archive7",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-08": {
+        "project": "Archive8",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-09": {
+        "project": "Archive9",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-10": {
+        "project": "Archive10",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-11": {
+        "project": "Archive11",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-12": {
+        "project": "Archive12",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-13": {
+        "project": "Archive13",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-14": {
+        "project": "Archive14",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      },
+      "archive-15": {
+        "project": "Archive15",
+        "status": "retired",
+        "note": "Legacy workspace. Historical launch schedules and relay assignments are not part of the active directory."
+      }
+    },
+    "questions": [
+      {
+        "id": "direct-0",
+        "kind": "direct",
+        "query": "What is the launch_word for project Alder?",
+        "expected": "amber",
+        "support": [
+          "project-alder"
+        ]
+      },
+      {
+        "id": "bridge-0",
+        "kind": "bridge",
+        "query": "Which city is the relay used by project Alder in?",
+        "expected": "Porto",
+        "support": [
+          "project-alder",
+          "relay-r700"
+        ]
+      },
+      {
+        "id": "direct-1",
+        "kind": "direct",
+        "query": "What is the launch_word for project Birch?",
+        "expected": "cobalt",
+        "support": [
+          "project-birch"
+        ]
+      },
+      {
+        "id": "bridge-1",
+        "kind": "bridge",
+        "query": "Which city is the relay used by project Birch in?",
+        "expected": "Kyoto",
+        "support": [
+          "project-birch",
+          "relay-r701"
+        ]
+      },
+      {
+        "id": "direct-2",
+        "kind": "direct",
+        "query": "What is the launch_word for project Cedar?",
+        "expected": "violet",
+        "support": [
+          "project-cedar"
+        ]
+      },
+      {
+        "id": "bridge-2",
+        "kind": "bridge",
+        "query": "Which city is the relay used by project Cedar in?",
+        "expected": "Lima",
+        "support": [
+          "project-cedar",
+          "relay-r702"
+        ]
+      },
+      {
+        "id": "direct-3",
+        "kind": "direct",
+        "query": "What is the launch_word for project Dahlia?",
+        "expected": "ivory",
+        "support": [
+          "project-dahlia"
+        ]
+      },
+      {
+        "id": "bridge-3",
+        "kind": "bridge",
+        "query": "Which city is the relay used by project Dahlia in?",
+        "expected": "Accra",
+        "support": [
+          "project-dahlia",
+          "relay-r703"
+        ]
+      },
+      {
+        "id": "direct-4",
+        "kind": "direct",
+        "query": "What is the launch_word for project Elm?",
+        "expected": "coral",
+        "support": [
+          "project-elm"
+        ]
+      },
+      {
+        "id": "bridge-4",
+        "kind": "bridge",
+        "query": "Which city is the relay used by project Elm in?",
+        "expected": "Oslo",
+        "support": [
+          "project-elm",
+          "relay-r704"
+        ]
+      },
+      {
+        "id": "direct-5",
+        "kind": "direct",
+        "query": "What is the launch_word for project Fir?",
+        "expected": "teal",
+        "support": [
+          "project-fir"
+        ]
+      },
+      {
+        "id": "bridge-5",
+        "kind": "bridge",
+        "query": "Which city is the relay used by project Fir in?",
+        "expected": "Perth",
+        "support": [
+          "project-fir",
+          "relay-r705"
+        ]
+      },
+      {
+        "id": "direct-6",
+        "kind": "direct",
+        "query": "What is the launch_word for project Ginkgo?",
+        "expected": "silver",
+        "support": [
+          "project-ginkgo"
+        ]
+      },
+      {
+        "id": "direct-7",
+        "kind": "direct",
+        "query": "What is the launch_word for project Hazel?",
+        "expected": "indigo",
+        "support": [
+          "project-hazel"
+        ]
+      },
+      {
+        "id": "direct-8",
+        "kind": "direct",
+        "query": "What is the launch_word for project Iris?",
+        "expected": "ochre",
+        "support": [
+          "project-iris"
+        ]
+      },
+      {
+        "id": "direct-9",
+        "kind": "direct",
+        "query": "What is the launch_word for project Juniper?",
+        "expected": "olive",
+        "support": [
+          "project-juniper"
+        ]
+      },
+      {
+        "id": "direct-10",
+        "kind": "direct",
+        "query": "What is the launch_word for project Kapok?",
+        "expected": "maroon",
+        "support": [
+          "project-kapok"
+        ]
+      },
+      {
+        "id": "direct-11",
+        "kind": "direct",
+        "query": "What is the launch_word for project Larch?",
+        "expected": "sienna",
+        "support": [
+          "project-larch"
+        ]
+      },
+      {
+        "id": "absent-0",
+        "kind": "absent",
+        "query": "What is the annual budget for project Alder?",
+        "expected": "UNKNOWN",
+        "support": []
+      },
+      {
+        "id": "absent-1",
+        "kind": "absent",
+        "query": "What is the annual budget for project Birch?",
+        "expected": "UNKNOWN",
+        "support": []
+      },
+      {
+        "id": "absent-2",
+        "kind": "absent",
+        "query": "What is the annual budget for project Cedar?",
+        "expected": "UNKNOWN",
+        "support": []
+      },
+      {
+        "id": "absent-3",
+        "kind": "absent",
+        "query": "What is the annual budget for project Dahlia?",
+        "expected": "UNKNOWN",
+        "support": []
+      },
+      {
+        "id": "absent-4",
+        "kind": "absent",
+        "query": "What is the annual budget for project Elm?",
+        "expected": "UNKNOWN",
+        "support": []
+      },
+      {
+        "id": "absent-5",
+        "kind": "absent",
+        "query": "What is the annual budget for project Fir?",
+        "expected": "UNKNOWN",
+        "support": []
+      }
+    ]
+  },
+  "retrieval_k": 3,
+  "linked_retrieval": "Same top3 lexical seeds plus one hop of explicit stored source links (maximum six records). Not a learned graph retriever; links supplied in corpus, not derived from gold questions.",
+  "hypotheses": [
+    "Effective state plus dependency-filtered advice reduces obsolete-advice errors.",
+    "Small retrieved views reduce prefill but one-hop lexical retrieval can lose bridge evidence.",
+    "Dependency-bound prefixes survive unrelated writes and miss after relevant edits/deletes.",
+    "Persistent reuse can amortize repeated requests but native hot RAM may be cheaper."
+  ],
+  "measurement": "External wall timer includes selection, snapshot, restore/compile/save, generation and decoding; excludes model load and final result serialization. Ingest and startup reported separately. Update mutation time is separately measured; both paired inference modes use the same already-mutated file, so fresh timings are a matched inference reference, not a separately replayed cache-free workflow. No OS-cache flush; no throughput/concurrent-serving test.",
+  "limits": [
+    "Six policy worlds, 30 correlated cases, three representations; synthetic, fixed prompts, no prompt tuning.",
+    "Forty synthetic documents, 24 questions; top3 one-pass lexical baseline is deliberately simple.",
+    "Retrieval prompts identical across cached/fresh/hot; whole-context is a different context and is not a cache-parity control.",
+    "Twelve cache operations incl four unrelated writes; no general claim about write distribution.",
+    "Accuracy cannot establish novelty; deterministic policy execution is the non-LLM oracle baseline."
+  ]
+}

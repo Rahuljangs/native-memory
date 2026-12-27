@@ -1,0 +1,361 @@
+{
+  "scope": "Exploratory synthetic local experiments; no training; not a production or publication benchmark",
+  "models": [
+    {
+      "name": "tacit-4b",
+      "architecture": "mlx_lm.models.qwen3.Model",
+      "decisions": {
+        "event_history": {
+          "correct": 23,
+          "n": 30,
+          "by_stage": {
+            "base": {
+              "correct": 6,
+              "n": 6
+            },
+            "hypothetical": {
+              "correct": 6,
+              "n": 6
+            },
+            "return_to_base": {
+              "correct": 6,
+              "n": 6
+            },
+            "correction": {
+              "correct": 5,
+              "n": 6
+            },
+            "deletion": {
+              "correct": 0,
+              "n": 6
+            }
+          }
+        },
+        "effective_with_old_advice": {
+          "correct": 24,
+          "n": 30,
+          "by_stage": {
+            "base": {
+              "correct": 6,
+              "n": 6
+            },
+            "hypothetical": {
+              "correct": 6,
+              "n": 6
+            },
+            "return_to_base": {
+              "correct": 6,
+              "n": 6
+            },
+            "correction": {
+              "correct": 6,
+              "n": 6
+            },
+            "deletion": {
+              "correct": 0,
+              "n": 6
+            }
+          }
+        },
+        "dependency_validated": {
+          "correct": 30,
+          "n": 30,
+          "by_stage": {
+            "base": {
+              "correct": 6,
+              "n": 6
+            },
+            "hypothetical": {
+              "correct": 6,
+              "n": 6
+            },
+            "return_to_base": {
+              "correct": 6,
+              "n": 6
+            },
+            "correction": {
+              "correct": 6,
+              "n": 6
+            },
+            "deletion": {
+              "correct": 6,
+              "n": 6
+            }
+          }
+        }
+      },
+      "retrieval": {
+        "ingest_seconds": 0.011966500000198721,
+        "facts_file_bytes": 53248,
+        "final_file_bytes": 757129216,
+        "methods": {
+          "full_fresh": {
+            "n": 24,
+            "answer_correct": 6,
+            "joint_correct": 6,
+            "mean_prefix_tokens": 2633,
+            "total_seconds_including_misses": 87.11308653999549,
+            "repeat_n": 0,
+            "repeat_mean_ms": null,
+            "cache_sources": {
+              "fresh": 24
+            },
+            "by_kind": {
+              "direct": {
+                "correct": 0,
+                "support_complete": 12,
+                "n": 12
+              },
+              "bridge": {
+                "correct": 0,
+                "support_complete": 6,
+                "n": 6
+              },
+              "absent": {
+                "correct": 6,
+                "support_complete": 6,
+                "n": 6
+              }
+            }
+          },
+          "rag_fresh": {
+            "n": 24,
+            "answer_correct": 11,
+            "joint_correct": 11,
+            "mean_prefix_tokens": 319.9583333333333,
+            "total_seconds_including_misses": 17.101868165998894,
+            "repeat_n": 8,
+            "repeat_mean_ms": 719.3702500001109,
+            "cache_sources": {
+              "fresh": 24
+            },
+            "by_kind": {
+              "direct": {
+                "correct": 5,
+                "support_complete": 12,
+                "n": 12
+              },
+              "bridge": {
+                "correct": 0,
+                "support_complete": 0,
+                "n": 6
+              },
+              "absent": {
+                "correct": 6,
+                "support_complete": 6,
+                "n": 6
+              }
+            }
+          },
+          "rag_disk": {
+            "n": 24,
+            "answer_correct": 11,
+            "joint_correct": 11,
+            "mean_prefix_tokens": 319.9583333333333,
+            "total_seconds_including_misses": 15.926640914000018,
+            "repeat_n": 8,
+            "repeat_mean_ms": 374.7606197503046,
+            "cache_sources": {
+              "compiled": 16,
+              "disk": 8
+            },
+            "by_kind": {
+              "direct": {
+                "correct": 5,
+                "support_complete": 12,
+                "n": 12
+              },
+              "bridge": {
+                "correct": 0,
+                "support_complete": 0,
+                "n": 6
+              },
+              "absent": {
+                "correct": 6,
+                "support_complete": 6,
+                "n": 6
+              }
+            }
+          },
+          "rag_hot": {
+            "n": 24,
+            "answer_correct": 11,
+            "joint_correct": 11,
+            "mean_prefix_tokens": 319.9583333333333,
+            "total_seconds_including_misses": 16.302891668003213,
+            "repeat_n": 8,
+            "repeat_mean_ms": 344.6602916253596,
+            "cache_sources": {
+              "ram": 2,
+              "ram_compiled": 22
+            },
+            "by_kind": {
+              "direct": {
+                "correct": 5,
+                "support_complete": 12,
+                "n": 12
+              },
+              "bridge": {
+                "correct": 0,
+                "support_complete": 0,
+                "n": 6
+              },
+              "absent": {
+                "correct": 6,
+                "support_complete": 6,
+                "n": 6
+              }
+            }
+          },
+          "linked_fresh": {
+            "n": 24,
+            "answer_correct": 12,
+            "joint_correct": 12,
+            "mean_prefix_tokens": 411.1666666666667,
+            "total_seconds_including_misses": 22.36475604399493,
+            "repeat_n": 0,
+            "repeat_mean_ms": null,
+            "cache_sources": {
+              "fresh": 24
+            },
+            "by_kind": {
+              "direct": {
+                "correct": 6,
+                "support_complete": 12,
+                "n": 12
+              },
+              "bridge": {
+                "correct": 0,
+                "support_complete": 6,
+                "n": 6
+              },
+              "absent": {
+                "correct": 6,
+                "support_complete": 6,
+                "n": 6
+              }
+            }
+          }
+        },
+        "cache_fresh_token_parity": {
+          "matched": 64,
+          "n": 64
+        }
+      },
+      "updates": {
+        "global": {
+          "n": 12,
+          "correct": 12,
+          "disk_hits": 4,
+          "compilations": 8,
+          "disk_total_seconds": 4.221316084995124,
+          "mutation_total_seconds": 0.03371229300137202,
+          "disk_sequence_seconds_with_mutations": 4.255028377996496,
+          "fresh_total_seconds": 4.6643568340005,
+          "fresh_token_parity": 12
+        },
+        "dependency": {
+          "n": 12,
+          "correct": 12,
+          "disk_hits": 8,
+          "compilations": 4,
+          "disk_total_seconds": 3.702194622997922,
+          "mutation_total_seconds": 0.02713399899948854,
+          "disk_sequence_seconds_with_mutations": 3.7293286219974107,
+          "fresh_total_seconds": 5.306344582002566,
+          "fresh_token_parity": 12
+        }
+      },
+      "restart": {
+        "different_pid": true,
+        "cache_source": "disk",
+        "token_parity": true,
+        "text": "violet"
+      }
+    },
+    {
+      "name": "qwen3-14b",
+      "architecture": "mlx_lm.models.qwen3.Model",
+      "decisions": {
+        "event_history": {
+          "correct": 26,
+          "n": 30,
+          "by_stage": {
+            "base": {
+              "correct": 6,
+              "n": 6
+            },
+            "hypothetical": {
+              "correct": 6,
+              "n": 6
+            },
+            "return_to_base": {
+              "correct": 6,
+              "n": 6
+            },
+            "correction": {
+              "correct": 6,
+              "n": 6
+            },
+            "deletion": {
+              "correct": 2,
+              "n": 6
+            }
+          }
+        },
+        "effective_with_old_advice": {
+          "correct": 27,
+          "n": 30,
+          "by_stage": {
+            "base": {
+              "correct": 6,
+              "n": 6
+            },
+            "hypothetical": {
+              "correct": 6,
+              "n": 6
+            },
+            "return_to_base": {
+              "correct": 6,
+              "n": 6
+            },
+            "correction": {
+              "correct": 6,
+              "n": 6
+            },
+            "deletion": {
+              "correct": 3,
+              "n": 6
+            }
+          }
+        },
+        "dependency_validated": {
+          "correct": 30,
+          "n": 30,
+          "by_stage": {
+            "base": {
+              "correct": 6,
+              "n": 6
+            },
+            "hypothetical": {
+              "correct": 6,
+              "n": 6
+            },
+            "return_to_base": {
+              "correct": 6,
+              "n": 6
+            },
+            "correction": {
+              "correct": 6,
+              "n": 6
+            },
+            "deletion": {
+              "correct": 6,
+              "n": 6
+            }
+          }
+        }
+      }
+    }
+  ]
+}

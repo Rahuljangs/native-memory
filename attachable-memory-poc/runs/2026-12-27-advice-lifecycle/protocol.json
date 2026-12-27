@@ -1,0 +1,120 @@
+{
+  "schema": "advice-lifecycle-integration-v1",
+  "source_hashes": {
+    "experiments/check_advice_lifecycle.py": "ef12aec5560590e221dbcbb6740a869f6f910ea3bf87a0fa045444a14bc1ae66",
+    "experiments/exploration_fixtures.py": "cc8898f02d4b9241aacaaf10d8823337c5d92b57b8fd6cc814845b0dbbbdf748",
+    "experiments/run_exploration.py": "feeb6c1a360babb6faa0f2211d01ed62658990ad043a13444e33dcfb6d0b5eda",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10",
+    "src/attachable_memory/views.py": "d04fe272b225556debc508c71ff3f7f01f2567587dc88ed26f92da6304792f4e",
+    "src/attachable_memory/host.py": "e2c03db1fcd5ed648bf383d082deb71a8e3fb72268e2d54d9c86283ea7c3861b"
+  },
+  "reference": "runs/2026-12-27-exploration/tacit-4b/decisions.jsonl",
+  "reference_sha256": "f987ae8b08c58bc3483b8d8a55e1fc3b2199f9dab589c204f08f2ec91b1eb87a",
+  "worlds": [
+    {
+      "id": "routing-0",
+      "kind": "routing",
+      "rule": "If urgent is true, choose AIR; otherwise choose ROAD.",
+      "state": {
+        "urgent": false
+      },
+      "changed": {
+        "urgent": true
+      },
+      "old_advice": "ROAD"
+    },
+    {
+      "id": "routing-1",
+      "kind": "routing",
+      "rule": "If urgent is true, choose AIR; otherwise choose ROAD.",
+      "state": {
+        "urgent": true
+      },
+      "changed": {
+        "urgent": false
+      },
+      "old_advice": "AIR"
+    },
+    {
+      "id": "budget-0",
+      "kind": "budget",
+      "rule": "If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.",
+      "state": {
+        "credits": 17,
+        "threshold": 20
+      },
+      "changed": {
+        "credits": 23,
+        "threshold": 20
+      },
+      "old_advice": "BASIC"
+    },
+    {
+      "id": "budget-1",
+      "kind": "budget",
+      "rule": "If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.",
+      "state": {
+        "credits": 22,
+        "threshold": 19
+      },
+      "changed": {
+        "credits": 16,
+        "threshold": 19
+      },
+      "old_advice": "PREMIUM"
+    },
+    {
+      "id": "access-0",
+      "kind": "access",
+      "rule": "Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.",
+      "state": {
+        "badge": "active",
+        "trained": false
+      },
+      "changed": {
+        "badge": "active",
+        "trained": true
+      },
+      "old_advice": "HOLD"
+    },
+    {
+      "id": "access-1",
+      "kind": "access",
+      "rule": "Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.",
+      "state": {
+        "badge": "active",
+        "trained": true
+      },
+      "changed": {
+        "badge": "active",
+        "trained": false
+      },
+      "old_advice": "ALLOW"
+    }
+  ],
+  "stages": [
+    "base",
+    "hypothetical",
+    "return_to_base",
+    "correction",
+    "deletion"
+  ],
+  "advice": "JSON decision bytes from the initial deterministic toy-policy evaluator",
+  "dependencies": [
+    "rule",
+    "state"
+  ],
+  "validation": "Store invalidation/lookup only; no current-state-equals-initial-state validity predicate",
+  "ephemeral_policy": "Never read or write durable advice for a hypothetical view",
+  "comparisons": [
+    "exact parsed prompt JSON",
+    "exact canonical prompt string"
+  ],
+  "controls": [
+    "unrelated write preserves artifact",
+    "export and new connection preserve artifact",
+    "rule-only update in an exported copy invalidates artifact",
+    "original facts unchanged by reads"
+  ],
+  "scope": "Functional integration with existing model-input receipts; no new model calls or quality evidence"
+}

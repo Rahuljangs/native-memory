@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-27",
+  "design": "post-observation fixed-task model replication",
+  "reason": "Tacit-4B produced answer/citation-format errors; test same task with Qwen3-14B.",
+  "model": {
+    "name": "qwen3-14b",
+    "ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18"
+  },
+  "original_protocol_sha256": "f9c531f544e8fc5f7730a24a838946d1c0fde0e94f9c83c78595b97c8441d58a",
+  "source_hashes": {
+    "experiments/exploration_fixtures.py": "cc8898f02d4b9241aacaaf10d8823337c5d92b57b8fd6cc814845b0dbbbdf748",
+    "experiments/run_exploration.py": "feeb6c1a360babb6faa0f2211d01ed62658990ad043a13444e33dcfb6d0b5eda",
+    "src/attachable_memory/__init__.py": "5ca29cc87196508cd02e20a835dbfd177a9e6d03fe41edaa19c2e6c36190f2e0",
+    "src/attachable_memory/__main__.py": "d8b4fb43ee2e5bff9845925e313b9d364b4203d8bd1c56b3d890bd84ed08c4d7",
+    "src/attachable_memory/host.py": "e2c03db1fcd5ed648bf383d082deb71a8e3fb72268e2d54d9c86283ea7c3861b",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10",
+    "src/attachable_memory/views.py": "d04fe272b225556debc508c71ff3f7f01f2567587dc88ed26f92da6304792f4e",
+    "src/attachable_memory/workflow.py": "2f16d916688b8ab2d55fa3bbff6cdbe306b810040e9871979c4b469b491601ed"
+  },
+  "followup_runner_sha256": "844f2e9f096b7fd8c559e2124ab1cc5f3734ce5e4ad4477e8b756c122f397272",
+  "unchanged": [
+    "documents",
+    "questions",
+    "instructions",
+    "scoring",
+    "retrieval",
+    "cache policies",
+    "method order"
+  ],
+  "measurement": "External wall timer includes selection, snapshot, restore/compile/save, generation and decoding; excludes model load and final result serialization. Ingest and startup reported separately. Update mutation time is separately measured; both paired inference modes use the same already-mutated file, so fresh timings are a matched inference reference, not a separately replayed cache-free workflow. No OS-cache flush; no throughput/concurrent-serving test.",
+  "limits": [
+    "Six policy worlds, 30 correlated cases, three representations; synthetic, fixed prompts, no prompt tuning.",
+    "Forty synthetic documents, 24 questions; top3 one-pass lexical baseline is deliberately simple.",
+    "Retrieval prompts identical across cached/fresh/hot; whole-context is a different context and is not a cache-parity control.",
+    "Twelve cache operations incl four unrelated writes; no general claim about write distribution.",
+    "Accuracy cannot establish novelty; deterministic policy execution is the non-LLM oracle baseline."
+  ]
+}

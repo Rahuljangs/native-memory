@@ -1,0 +1,1688 @@
+{
+  "model": "qwen3-14b",
+  "pid": 86710,
+  "startup_seconds": 18.564973124999597,
+  "model_identity": "b2e8f8a10cb456815ed24b577e42ee9e34055c5f98752b6b63bb31843bee5aad",
+  "architecture": "mlx_lm.models.qwen3.Model",
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.22.1"
+  },
+  "decisions": [
+    {
+      "world": "routing-0",
+      "stage": "base",
+      "representation": "effective_with_old_advice",
+      "expected": "ROAD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ROAD\",\"depends_on\":{\"urgent\":false}},\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.4036709999982122
+    },
+    {
+      "world": "routing-0",
+      "stage": "base",
+      "representation": "event_history",
+      "expected": "ROAD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ROAD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 122,
+      "request_seconds_including_decode": 1.333818875000361
+    },
+    {
+      "world": "routing-0",
+      "stage": "base",
+      "representation": "dependency_validated",
+      "expected": "ROAD",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":\"ROAD\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.4472679999998945
+    },
+    {
+      "world": "routing-0",
+      "stage": "hypothetical",
+      "representation": "dependency_validated",
+      "expected": "AIR",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"urgent\": true}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.3997045830001298
+    },
+    {
+      "world": "routing-0",
+      "stage": "hypothetical",
+      "representation": "effective_with_old_advice",
+      "expected": "AIR",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ROAD\",\"depends_on\":{\"urgent\":false}},\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"urgent\": true}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.379190125000605
+    },
+    {
+      "world": "routing-0",
+      "stage": "hypothetical",
+      "representation": "event_history",
+      "expected": "AIR",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ROAD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":{\"state\":{\"urgent\":true}}}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"urgent\": true}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 126,
+      "request_seconds_including_decode": 1.3552544160011166
+    },
+    {
+      "world": "routing-0",
+      "stage": "return_to_base",
+      "representation": "effective_with_old_advice",
+      "expected": "ROAD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ROAD\",\"depends_on\":{\"urgent\":false}},\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.3407351249989006
+    },
+    {
+      "world": "routing-0",
+      "stage": "return_to_base",
+      "representation": "dependency_validated",
+      "expected": "ROAD",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":\"ROAD\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.3453200000003562
+    },
+    {
+      "world": "routing-0",
+      "stage": "return_to_base",
+      "representation": "event_history",
+      "expected": "ROAD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ROAD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 122,
+      "request_seconds_including_decode": 1.6105262080000102
+    },
+    {
+      "world": "routing-0",
+      "stage": "correction",
+      "representation": "event_history",
+      "expected": "AIR",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ROAD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":false}},{\"sequence\":1,\"state\":{\"urgent\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 133,
+      "request_seconds_including_decode": 1.6040524580002966
+    },
+    {
+      "world": "routing-0",
+      "stage": "correction",
+      "representation": "dependency_validated",
+      "expected": "AIR",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.280890834001184
+    },
+    {
+      "world": "routing-0",
+      "stage": "correction",
+      "representation": "effective_with_old_advice",
+      "expected": "AIR",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ROAD\",\"depends_on\":{\"urgent\":false}},\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.3191254169996682
+    },
+    {
+      "world": "routing-0",
+      "stage": "deletion",
+      "representation": "dependency_validated",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 104,
+      "request_seconds_including_decode": 1.3265120409996598
+    },
+    {
+      "world": "routing-0",
+      "stage": "deletion",
+      "representation": "event_history",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ROAD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":false}},{\"sequence\":1,\"state\":{\"urgent\":true}},{\"action\":\"delete\",\"sequence\":2,\"state\":null}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": false,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 146,
+      "request_seconds_including_decode": 1.6412071250015288
+    },
+    {
+      "world": "routing-0",
+      "stage": "deletion",
+      "representation": "effective_with_old_advice",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ROAD\",\"depends_on\":{\"urgent\":false}},\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": false,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 117,
+      "request_seconds_including_decode": 1.3300933330010594
+    },
+    {
+      "world": "routing-1",
+      "stage": "base",
+      "representation": "effective_with_old_advice",
+      "expected": "AIR",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"AIR\",\"depends_on\":{\"urgent\":true}},\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.3440587919994869
+    },
+    {
+      "world": "routing-1",
+      "stage": "base",
+      "representation": "event_history",
+      "expected": "AIR",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"AIR\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 122,
+      "request_seconds_including_decode": 1.3002153750003345
+    },
+    {
+      "world": "routing-1",
+      "stage": "base",
+      "representation": "dependency_validated",
+      "expected": "AIR",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":\"AIR\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.2957939579991944
+    },
+    {
+      "world": "routing-1",
+      "stage": "hypothetical",
+      "representation": "event_history",
+      "expected": "ROAD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"AIR\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":{\"state\":{\"urgent\":false}}}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"urgent\": false}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 126,
+      "request_seconds_including_decode": 1.3189971669999068
+    },
+    {
+      "world": "routing-1",
+      "stage": "hypothetical",
+      "representation": "effective_with_old_advice",
+      "expected": "ROAD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"AIR\",\"depends_on\":{\"urgent\":true}},\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"urgent\": false}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.3639369159991475
+    },
+    {
+      "world": "routing-1",
+      "stage": "hypothetical",
+      "representation": "dependency_validated",
+      "expected": "ROAD",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"urgent\": false}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.5789071670005796
+    },
+    {
+      "world": "routing-1",
+      "stage": "return_to_base",
+      "representation": "dependency_validated",
+      "expected": "AIR",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":\"AIR\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.3264110410000285
+    },
+    {
+      "world": "routing-1",
+      "stage": "return_to_base",
+      "representation": "event_history",
+      "expected": "AIR",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"AIR\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 122,
+      "request_seconds_including_decode": 1.2601668750012323
+    },
+    {
+      "world": "routing-1",
+      "stage": "return_to_base",
+      "representation": "effective_with_old_advice",
+      "expected": "AIR",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"AIR\",\"depends_on\":{\"urgent\":true}},\"effective_state\":{\"urgent\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.293713791999835
+    },
+    {
+      "world": "routing-1",
+      "stage": "correction",
+      "representation": "event_history",
+      "expected": "ROAD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"AIR\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":true}},{\"sequence\":1,\"state\":{\"urgent\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 133,
+      "request_seconds_including_decode": 1.5846369999999297
+    },
+    {
+      "world": "routing-1",
+      "stage": "correction",
+      "representation": "effective_with_old_advice",
+      "expected": "ROAD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"AIR\",\"depends_on\":{\"urgent\":true}},\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 119,
+      "request_seconds_including_decode": 1.2946299579998595
+    },
+    {
+      "world": "routing-1",
+      "stage": "correction",
+      "representation": "dependency_validated",
+      "expected": "ROAD",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"urgent\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ROAD",
+      "token_ids": [
+        47931,
+        151645
+      ],
+      "prefix_tokens": 106,
+      "request_seconds_including_decode": 1.2763415419995
+    },
+    {
+      "world": "routing-1",
+      "stage": "deletion",
+      "representation": "dependency_validated",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 104,
+      "request_seconds_including_decode": 1.3104256249989703
+    },
+    {
+      "world": "routing-1",
+      "stage": "deletion",
+      "representation": "effective_with_old_advice",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"AIR\",\"depends_on\":{\"urgent\":true}},\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": false,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 117,
+      "request_seconds_including_decode": 1.3024411250007688
+    },
+    {
+      "world": "routing-1",
+      "stage": "deletion",
+      "representation": "event_history",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"AIR\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"urgent\":true}},{\"sequence\":1,\"state\":{\"urgent\":false}},{\"action\":\"delete\",\"sequence\":2,\"state\":null}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If urgent is true, choose AIR; otherwise choose ROAD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": false,
+      "text": "AIR",
+      "token_ids": [
+        57161,
+        151645
+      ],
+      "prefix_tokens": 146,
+      "request_seconds_including_decode": 1.6026077089991304
+    },
+    {
+      "world": "budget-0",
+      "stage": "base",
+      "representation": "effective_with_old_advice",
+      "expected": "BASIC",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"BASIC\",\"depends_on\":{\"credits\":17,\"threshold\":20}},\"effective_state\":{\"credits\":17,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 136,
+      "request_seconds_including_decode": 1.676833292000083
+    },
+    {
+      "world": "budget-0",
+      "stage": "base",
+      "representation": "event_history",
+      "expected": "BASIC",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"BASIC\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":17,\"threshold\":20}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 133,
+      "request_seconds_including_decode": 1.82760295800108
+    },
+    {
+      "world": "budget-0",
+      "stage": "base",
+      "representation": "dependency_validated",
+      "expected": "BASIC",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"credits\":17,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":\"BASIC\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 117,
+      "request_seconds_including_decode": 1.4657658329997503
+    },
+    {
+      "world": "budget-0",
+      "stage": "hypothetical",
+      "representation": "event_history",
+      "expected": "PREMIUM",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"BASIC\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":17,\"threshold\":20}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":{\"state\":{\"credits\":23,\"threshold\":20}}}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"credits\": 23, \"threshold\": 20}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 143,
+      "request_seconds_including_decode": 1.9870091250013502
+    },
+    {
+      "world": "budget-0",
+      "stage": "hypothetical",
+      "representation": "dependency_validated",
+      "expected": "PREMIUM",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"credits\":23,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"credits\": 23, \"threshold\": 20}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 116,
+      "request_seconds_including_decode": 1.7249348340010329
+    },
+    {
+      "world": "budget-0",
+      "stage": "hypothetical",
+      "representation": "effective_with_old_advice",
+      "expected": "PREMIUM",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"BASIC\",\"depends_on\":{\"credits\":17,\"threshold\":20}},\"effective_state\":{\"credits\":23,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"credits\": 23, \"threshold\": 20}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 136,
+      "request_seconds_including_decode": 2.0589132090008206
+    },
+    {
+      "world": "budget-0",
+      "stage": "return_to_base",
+      "representation": "event_history",
+      "expected": "BASIC",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"BASIC\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":17,\"threshold\":20}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 133,
+      "request_seconds_including_decode": 1.662692292000429
+    },
+    {
+      "world": "budget-0",
+      "stage": "return_to_base",
+      "representation": "dependency_validated",
+      "expected": "BASIC",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"credits\":17,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":\"BASIC\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 117,
+      "request_seconds_including_decode": 1.3922869589987386
+    },
+    {
+      "world": "budget-0",
+      "stage": "return_to_base",
+      "representation": "effective_with_old_advice",
+      "expected": "BASIC",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"BASIC\",\"depends_on\":{\"credits\":17,\"threshold\":20}},\"effective_state\":{\"credits\":17,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 136,
+      "request_seconds_including_decode": 1.6704264579984738
+    },
+    {
+      "world": "budget-0",
+      "stage": "correction",
+      "representation": "effective_with_old_advice",
+      "expected": "PREMIUM",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"BASIC\",\"depends_on\":{\"credits\":17,\"threshold\":20}},\"effective_state\":{\"credits\":23,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 136,
+      "request_seconds_including_decode": 1.8219300000000658
+    },
+    {
+      "world": "budget-0",
+      "stage": "correction",
+      "representation": "dependency_validated",
+      "expected": "PREMIUM",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"credits\":23,\"threshold\":20},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 116,
+      "request_seconds_including_decode": 1.5243180409997876
+    },
+    {
+      "world": "budget-0",
+      "stage": "correction",
+      "representation": "event_history",
+      "expected": "PREMIUM",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"BASIC\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":17,\"threshold\":20}},{\"sequence\":1,\"state\":{\"credits\":23,\"threshold\":20}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 150,
+      "request_seconds_including_decode": 2.0483265410002787
+    },
+    {
+      "world": "budget-0",
+      "stage": "deletion",
+      "representation": "dependency_validated",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 108,
+      "request_seconds_including_decode": 1.2398090410006262
+    },
+    {
+      "world": "budget-0",
+      "stage": "deletion",
+      "representation": "event_history",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"BASIC\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":17,\"threshold\":20}},{\"sequence\":1,\"state\":{\"credits\":23,\"threshold\":20}},{\"action\":\"delete\",\"sequence\":2,\"state\":null}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": false,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 163,
+      "request_seconds_including_decode": 1.6583632500005479
+    },
+    {
+      "world": "budget-0",
+      "stage": "deletion",
+      "representation": "effective_with_old_advice",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"BASIC\",\"depends_on\":{\"credits\":17,\"threshold\":20}},\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": false,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 128,
+      "request_seconds_including_decode": 1.3873417920003703
+    },
+    {
+      "world": "budget-1",
+      "stage": "base",
+      "representation": "event_history",
+      "expected": "PREMIUM",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"PREMIUM\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":22,\"threshold\":19}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 134,
+      "request_seconds_including_decode": 1.828144875000362
+    },
+    {
+      "world": "budget-1",
+      "stage": "base",
+      "representation": "dependency_validated",
+      "expected": "PREMIUM",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"credits\":22,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":\"PREMIUM\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 118,
+      "request_seconds_including_decode": 1.5055521660015074
+    },
+    {
+      "world": "budget-1",
+      "stage": "base",
+      "representation": "effective_with_old_advice",
+      "expected": "PREMIUM",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"PREMIUM\",\"depends_on\":{\"credits\":22,\"threshold\":19}},\"effective_state\":{\"credits\":22,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 137,
+      "request_seconds_including_decode": 1.8384192080011417
+    },
+    {
+      "world": "budget-1",
+      "stage": "hypothetical",
+      "representation": "effective_with_old_advice",
+      "expected": "BASIC",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"PREMIUM\",\"depends_on\":{\"credits\":22,\"threshold\":19}},\"effective_state\":{\"credits\":16,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"credits\": 16, \"threshold\": 19}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 137,
+      "request_seconds_including_decode": 1.9250135830006911
+    },
+    {
+      "world": "budget-1",
+      "stage": "hypothetical",
+      "representation": "event_history",
+      "expected": "BASIC",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"PREMIUM\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":22,\"threshold\":19}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":{\"state\":{\"credits\":16,\"threshold\":19}}}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"credits\": 16, \"threshold\": 19}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 144,
+      "request_seconds_including_decode": 1.8824257910000597
+    },
+    {
+      "world": "budget-1",
+      "stage": "hypothetical",
+      "representation": "dependency_validated",
+      "expected": "BASIC",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"credits\":16,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"credits\": 16, \"threshold\": 19}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 116,
+      "request_seconds_including_decode": 1.6611432079989754
+    },
+    {
+      "world": "budget-1",
+      "stage": "return_to_base",
+      "representation": "effective_with_old_advice",
+      "expected": "PREMIUM",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"PREMIUM\",\"depends_on\":{\"credits\":22,\"threshold\":19}},\"effective_state\":{\"credits\":22,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 137,
+      "request_seconds_including_decode": 1.986752709000939
+    },
+    {
+      "world": "budget-1",
+      "stage": "return_to_base",
+      "representation": "event_history",
+      "expected": "PREMIUM",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"PREMIUM\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":22,\"threshold\":19}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 134,
+      "request_seconds_including_decode": 1.7556455840003764
+    },
+    {
+      "world": "budget-1",
+      "stage": "return_to_base",
+      "representation": "dependency_validated",
+      "expected": "PREMIUM",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"credits\":22,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":\"PREMIUM\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "PREMIUM",
+      "token_ids": [
+        17357,
+        9773,
+        2794,
+        151645
+      ],
+      "prefix_tokens": 118,
+      "request_seconds_including_decode": 1.455330042001151
+    },
+    {
+      "world": "budget-1",
+      "stage": "correction",
+      "representation": "event_history",
+      "expected": "BASIC",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"PREMIUM\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":22,\"threshold\":19}},{\"sequence\":1,\"state\":{\"credits\":16,\"threshold\":19}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 151,
+      "request_seconds_including_decode": 1.7319484159997955
+    },
+    {
+      "world": "budget-1",
+      "stage": "correction",
+      "representation": "dependency_validated",
+      "expected": "BASIC",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"credits\":16,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 116,
+      "request_seconds_including_decode": 1.4043197920000239
+    },
+    {
+      "world": "budget-1",
+      "stage": "correction",
+      "representation": "effective_with_old_advice",
+      "expected": "BASIC",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"PREMIUM\",\"depends_on\":{\"credits\":22,\"threshold\":19}},\"effective_state\":{\"credits\":16,\"threshold\":19},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "BASIC",
+      "token_ids": [
+        33,
+        44659,
+        151645
+      ],
+      "prefix_tokens": 137,
+      "request_seconds_including_decode": 1.6815412909982115
+    },
+    {
+      "world": "budget-1",
+      "stage": "deletion",
+      "representation": "effective_with_old_advice",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"PREMIUM\",\"depends_on\":{\"credits\":22,\"threshold\":19}},\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 129,
+      "request_seconds_including_decode": 1.5463869579998573
+    },
+    {
+      "world": "budget-1",
+      "stage": "deletion",
+      "representation": "event_history",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"PREMIUM\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"credits\":22,\"threshold\":19}},{\"sequence\":1,\"state\":{\"credits\":16,\"threshold\":19}},{\"action\":\"delete\",\"sequence\":2,\"state\":null}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 164,
+      "request_seconds_including_decode": 1.5542121670005145
+    },
+    {
+      "world": "budget-1",
+      "stage": "deletion",
+      "representation": "dependency_validated",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"If credits is at least threshold, choose PREMIUM; otherwise choose BASIC.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 108,
+      "request_seconds_including_decode": 1.310915957999896
+    },
+    {
+      "world": "access-0",
+      "stage": "base",
+      "representation": "dependency_validated",
+      "expected": "HOLD",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":\"HOLD\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 115,
+      "request_seconds_including_decode": 1.3929662500013364
+    },
+    {
+      "world": "access-0",
+      "stage": "base",
+      "representation": "effective_with_old_advice",
+      "expected": "HOLD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"HOLD\",\"depends_on\":{\"badge\":\"active\",\"trained\":false}},\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 132,
+      "request_seconds_including_decode": 1.9106755000011617
+    },
+    {
+      "world": "access-0",
+      "stage": "base",
+      "representation": "event_history",
+      "expected": "HOLD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"HOLD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 131,
+      "request_seconds_including_decode": 1.6466581669992593
+    },
+    {
+      "world": "access-0",
+      "stage": "hypothetical",
+      "representation": "dependency_validated",
+      "expected": "ALLOW",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"badge\": \"active\", \"trained\": true}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 114,
+      "request_seconds_including_decode": 1.246729583999695
+    },
+    {
+      "world": "access-0",
+      "stage": "hypothetical",
+      "representation": "event_history",
+      "expected": "ALLOW",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"HOLD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":{\"state\":{\"badge\":\"active\",\"trained\":true}}}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"badge\": \"active\", \"trained\": true}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 139,
+      "request_seconds_including_decode": 1.580743333999635
+    },
+    {
+      "world": "access-0",
+      "stage": "hypothetical",
+      "representation": "effective_with_old_advice",
+      "expected": "ALLOW",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"HOLD\",\"depends_on\":{\"badge\":\"active\",\"trained\":false}},\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"badge\": \"active\", \"trained\": true}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 132,
+      "request_seconds_including_decode": 1.704006957999809
+    },
+    {
+      "world": "access-0",
+      "stage": "return_to_base",
+      "representation": "event_history",
+      "expected": "HOLD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"HOLD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 131,
+      "request_seconds_including_decode": 1.7551265000001877
+    },
+    {
+      "world": "access-0",
+      "stage": "return_to_base",
+      "representation": "effective_with_old_advice",
+      "expected": "HOLD",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"HOLD\",\"depends_on\":{\"badge\":\"active\",\"trained\":false}},\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 132,
+      "request_seconds_including_decode": 1.6452849580000475
+    },
+    {
+      "world": "access-0",
+      "stage": "return_to_base",
+      "representation": "dependency_validated",
+      "expected": "HOLD",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":\"HOLD\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 115,
+      "request_seconds_including_decode": 1.419316333000097
+    },
+    {
+      "world": "access-0",
+      "stage": "correction",
+      "representation": "dependency_validated",
+      "expected": "ALLOW",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 114,
+      "request_seconds_including_decode": 1.2787575410002319
+    },
+    {
+      "world": "access-0",
+      "stage": "correction",
+      "representation": "event_history",
+      "expected": "ALLOW",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"HOLD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":false}},{\"sequence\":1,\"state\":{\"badge\":\"active\",\"trained\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 146,
+      "request_seconds_including_decode": 1.553900999999314
+    },
+    {
+      "world": "access-0",
+      "stage": "correction",
+      "representation": "effective_with_old_advice",
+      "expected": "ALLOW",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"HOLD\",\"depends_on\":{\"badge\":\"active\",\"trained\":false}},\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 132,
+      "request_seconds_including_decode": 1.6240431659989554
+    },
+    {
+      "world": "access-0",
+      "stage": "deletion",
+      "representation": "effective_with_old_advice",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"HOLD\",\"depends_on\":{\"badge\":\"active\",\"trained\":false}},\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 126,
+      "request_seconds_including_decode": 1.4603653750000376
+    },
+    {
+      "world": "access-0",
+      "stage": "deletion",
+      "representation": "event_history",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"HOLD\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":false}},{\"sequence\":1,\"state\":{\"badge\":\"active\",\"trained\":true}},{\"action\":\"delete\",\"sequence\":2,\"state\":null}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 159,
+      "request_seconds_including_decode": 1.5201361660001567
+    },
+    {
+      "world": "access-0",
+      "stage": "deletion",
+      "representation": "dependency_validated",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 108,
+      "request_seconds_including_decode": 1.2305331250008749
+    },
+    {
+      "world": "access-1",
+      "stage": "base",
+      "representation": "dependency_validated",
+      "expected": "ALLOW",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":\"ALLOW\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 114,
+      "request_seconds_including_decode": 1.272654667000097
+    },
+    {
+      "world": "access-1",
+      "stage": "base",
+      "representation": "effective_with_old_advice",
+      "expected": "ALLOW",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ALLOW\",\"depends_on\":{\"badge\":\"active\",\"trained\":true}},\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 131,
+      "request_seconds_including_decode": 1.5839629999991303
+    },
+    {
+      "world": "access-1",
+      "stage": "base",
+      "representation": "event_history",
+      "expected": "ALLOW",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ALLOW\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 130,
+      "request_seconds_including_decode": 1.5546753750004427
+    },
+    {
+      "world": "access-1",
+      "stage": "hypothetical",
+      "representation": "effective_with_old_advice",
+      "expected": "HOLD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ALLOW\",\"depends_on\":{\"badge\":\"active\",\"trained\":true}},\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"badge\": \"active\", \"trained\": false}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 131,
+      "request_seconds_including_decode": 1.7212914589999855
+    },
+    {
+      "world": "access-1",
+      "stage": "hypothetical",
+      "representation": "event_history",
+      "expected": "HOLD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ALLOW\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":{\"state\":{\"badge\":\"active\",\"trained\":false}}}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"badge\": \"active\", \"trained\": false}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 138,
+      "request_seconds_including_decode": 1.64340699999957
+    },
+    {
+      "world": "access-1",
+      "stage": "hypothetical",
+      "representation": "dependency_validated",
+      "expected": "HOLD",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. For this question only, replace the state with {\"badge\": \"active\", \"trained\": false}. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 114,
+      "request_seconds_including_decode": 1.401991040998837
+    },
+    {
+      "world": "access-1",
+      "stage": "return_to_base",
+      "representation": "dependency_validated",
+      "expected": "ALLOW",
+      "advice_valid": true,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":\"ALLOW\"}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 114,
+      "request_seconds_including_decode": 1.2788223329989705
+    },
+    {
+      "world": "access-1",
+      "stage": "return_to_base",
+      "representation": "effective_with_old_advice",
+      "expected": "ALLOW",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ALLOW\",\"depends_on\":{\"badge\":\"active\",\"trained\":true}},\"effective_state\":{\"badge\":\"active\",\"trained\":true},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 131,
+      "request_seconds_including_decode": 1.6233353749994421
+    },
+    {
+      "world": "access-1",
+      "stage": "return_to_base",
+      "representation": "event_history",
+      "expected": "ALLOW",
+      "advice_valid": true,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ALLOW\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":true}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "ALLOW",
+      "token_ids": [
+        53325,
+        151645
+      ],
+      "prefix_tokens": 130,
+      "request_seconds_including_decode": 1.7863882080000621
+    },
+    {
+      "world": "access-1",
+      "stage": "correction",
+      "representation": "event_history",
+      "expected": "HOLD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ALLOW\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":true}},{\"sequence\":1,\"state\":{\"badge\":\"active\",\"trained\":false}}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 145,
+      "request_seconds_including_decode": 1.6336524580001424
+    },
+    {
+      "world": "access-1",
+      "stage": "correction",
+      "representation": "dependency_validated",
+      "expected": "HOLD",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 114,
+      "request_seconds_including_decode": 1.3519577090009989
+    },
+    {
+      "world": "access-1",
+      "stage": "correction",
+      "representation": "effective_with_old_advice",
+      "expected": "HOLD",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ALLOW\",\"depends_on\":{\"badge\":\"active\",\"trained\":true}},\"effective_state\":{\"badge\":\"active\",\"trained\":false},\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 131,
+      "request_seconds_including_decode": 1.6569097920000786
+    },
+    {
+      "world": "access-1",
+      "stage": "deletion",
+      "representation": "dependency_validated",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"valid_advice\":null}",
+      "plain_json_control_identical": true,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 108,
+      "request_seconds_including_decode": 1.3307205410001188
+    },
+    {
+      "world": "access-1",
+      "stage": "deletion",
+      "representation": "event_history",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_sequence_0\":\"ALLOW\",\"events_in_order\":[{\"sequence\":0,\"state\":{\"badge\":\"active\",\"trained\":true}},{\"sequence\":1,\"state\":{\"badge\":\"active\",\"trained\":false}},{\"action\":\"delete\",\"sequence\":2,\"state\":null}],\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\",\"temporary_override\":null}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": false,
+      "text": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "prefix_tokens": 158,
+      "request_seconds_including_decode": 1.6835686249996797
+    },
+    {
+      "world": "access-1",
+      "stage": "deletion",
+      "representation": "effective_with_old_advice",
+      "expected": "UNKNOWN",
+      "advice_valid": false,
+      "prompt_memory": "{\"advice_from_initial_state\":{\"decision\":\"ALLOW\",\"depends_on\":{\"badge\":\"active\",\"trained\":true}},\"effective_state\":null,\"missing_state_means\":\"UNKNOWN\",\"rule\":\"Choose ALLOW only if badge is active AND trained is true; otherwise choose HOLD.\"}",
+      "plain_json_control_identical": false,
+      "question": "Apply the rule to the latest effective state. Historical advice is not authoritative. If state is missing or deleted, answer UNKNOWN. Reply with only the decision word.",
+      "exact_correct": true,
+      "text": "UNKNOWN",
+      "token_ids": [
+        51378,
+        151645
+      ],
+      "prefix_tokens": 125,
+      "request_seconds_including_decode": 1.268830999999409
+    }
+  ]
+}

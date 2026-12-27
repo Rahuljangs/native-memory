@@ -1,0 +1,15 @@
+{
+  "gpu_lock": "/tmp/native-memory-gpu-suite.lock",
+  "models": [
+    {
+      "name": "tacit-4b",
+      "ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+      "path": "/absolute/path/to/Tacit-4B"
+    },
+    {
+      "name": "qwen3-14b",
+      "ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "path": "/absolute/path/to/Qwen3-14B"
+    }
+  ]
+}

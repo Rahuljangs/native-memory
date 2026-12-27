@@ -1,0 +1,2207 @@
+{
+  "schema": "nmem-exploration-independent-analysis-v1",
+  "status": "verified",
+  "models": {
+    "tacit-4b": {
+      "architecture": "mlx_lm.models.qwen3.Model",
+      "model_identity": "b4cd5805b2f6a73a66b036a05fa0c544ee76c6dc01fc4dda7277a894f75e9819",
+      "startup_seconds": 3.709398291999605,
+      "decisions": {
+        "independent_worlds": 6,
+        "correlated_rows": 90,
+        "representations": {
+          "event_history": {
+            "n": 30,
+            "correct": 23,
+            "measured_request_seconds": 12.705688124995504,
+            "stages": {
+              "base": {
+                "n": 6,
+                "correct": 6
+              },
+              "hypothetical": {
+                "n": 6,
+                "correct": 6
+              },
+              "return_to_base": {
+                "n": 6,
+                "correct": 6
+              },
+              "correction": {
+                "n": 6,
+                "correct": 5
+              },
+              "deletion": {
+                "n": 6,
+                "correct": 0
+              }
+            }
+          },
+          "effective_with_old_advice": {
+            "n": 30,
+            "correct": 24,
+            "measured_request_seconds": 12.362495250001302,
+            "stages": {
+              "base": {
+                "n": 6,
+                "correct": 6
+              },
+              "hypothetical": {
+                "n": 6,
+                "correct": 6
+              },
+              "return_to_base": {
+                "n": 6,
+                "correct": 6
+              },
+              "correction": {
+                "n": 6,
+                "correct": 6
+              },
+              "deletion": {
+                "n": 6,
+                "correct": 0
+              }
+            }
+          },
+          "dependency_validated": {
+            "n": 30,
+            "correct": 30,
+            "measured_request_seconds": 11.381749165002475,
+            "stages": {
+              "base": {
+                "n": 6,
+                "correct": 6
+              },
+              "hypothetical": {
+                "n": 6,
+                "correct": 6
+              },
+              "return_to_base": {
+                "n": 6,
+                "correct": 6
+              },
+              "correction": {
+                "n": 6,
+                "correct": 6
+              },
+              "deletion": {
+                "n": 6,
+                "correct": 6
+              }
+            }
+          }
+        },
+        "plain_json_control": "Same effective payload verified independently; no extra model call or format advantage claimed"
+      },
+      "retrieval": {
+        "receipt_rows": 144,
+        "unique_questions": 24,
+        "methods": {
+          "full_fresh": {
+            "initial": {
+              "n": 24,
+              "correct": 6,
+              "citation_correct": 11,
+              "joint_correct": 6
+            },
+            "repeated": {
+              "n": 0,
+              "correct": 0,
+              "joint_correct": 0
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 9,
+              "mention_present_but_primary_answer_wrong_cases": [
+                "bridge-0",
+                "bridge-1",
+                "direct-2",
+                "bridge-2",
+                "direct-3",
+                "direct-5",
+                "direct-7",
+                "direct-8",
+                "direct-9"
+              ],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 3,
+              "citation_parseable_rows": 21,
+              "overcitation_rows_among_parseable": 8,
+              "extra_source_entries_among_parseable": 8,
+              "missing_source_rows_among_parseable": 8,
+              "missing_source_entries_among_parseable": 11,
+              "duplicate_citation_rows_among_parseable": 1,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 0,
+              "answerable_rows": 0,
+              "expected_answer_whole_phrase_mentions": 0,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 0,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 0,
+              "missing_source_entries_among_parseable": 0,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 6,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 2633,
+            "cache_sources_all_requests": {
+              "fresh": 24
+            },
+            "all_measured_requests": {
+              "n": 24,
+              "sum_seconds": 87.11308653999549,
+              "mean_seconds": 3.6297119391664787,
+              "median_seconds": 3.600779354000224,
+              "min_seconds": 3.466693624999607,
+              "max_seconds": 4.0712162500003615
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 87.11308653999549,
+              "mean_seconds": 3.6297119391664787,
+              "median_seconds": 3.600779354000224,
+              "min_seconds": 3.466693624999607,
+              "max_seconds": 4.0712162500003615
+            },
+            "repeated_requests": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "logical_cache_misses": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          },
+          "rag_fresh": {
+            "initial": {
+              "n": 24,
+              "correct": 11,
+              "citation_correct": 18,
+              "joint_correct": 11
+            },
+            "repeated": {
+              "n": 8,
+              "correct": 2,
+              "joint_correct": 2
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 5,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 6,
+              "missing_source_entries_among_parseable": 12,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 8,
+              "answerable_rows": 8,
+              "expected_answer_whole_phrase_mentions": 2,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 8,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 4,
+              "missing_source_entries_among_parseable": 8,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 5,
+                "joint_correct": 5,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 0,
+                "required_support_records": 12,
+                "retrieved_support_records": 6,
+                "support_recall": 0.5
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 319.9583333333333,
+            "cache_sources_all_requests": {
+              "fresh": 32
+            },
+            "all_measured_requests": {
+              "n": 32,
+              "sum_seconds": 22.85683016599978,
+              "mean_seconds": 0.7142759426874932,
+              "median_seconds": 0.7001853130004747,
+              "min_seconds": 0.6240471669989347,
+              "max_seconds": 0.8373143339995295
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 17.101868165998894,
+              "mean_seconds": 0.712577840249954,
+              "median_seconds": 0.7005316459999449,
+              "min_seconds": 0.6240471669989347,
+              "max_seconds": 0.8373143339995295
+            },
+            "repeated_requests": {
+              "n": 8,
+              "sum_seconds": 5.754962000000887,
+              "mean_seconds": 0.7193702500001109,
+              "median_seconds": 0.7001853130004747,
+              "min_seconds": 0.6663479580001876,
+              "max_seconds": 0.8363880000015342
+            },
+            "logical_cache_misses": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          },
+          "rag_disk": {
+            "initial": {
+              "n": 24,
+              "correct": 11,
+              "citation_correct": 18,
+              "joint_correct": 11
+            },
+            "repeated": {
+              "n": 8,
+              "correct": 2,
+              "joint_correct": 2
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 5,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 6,
+              "missing_source_entries_among_parseable": 12,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 8,
+              "answerable_rows": 8,
+              "expected_answer_whole_phrase_mentions": 2,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 8,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 4,
+              "missing_source_entries_among_parseable": 8,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 5,
+                "joint_correct": 5,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 0,
+                "required_support_records": 12,
+                "retrieved_support_records": 6,
+                "support_recall": 0.5
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 319.9583333333333,
+            "cache_sources_all_requests": {
+              "compiled": 16,
+              "disk": 16
+            },
+            "all_measured_requests": {
+              "n": 32,
+              "sum_seconds": 18.924725872002455,
+              "mean_seconds": 0.5913976835000767,
+              "median_seconds": 0.6311877084999651,
+              "min_seconds": 0.29822812500060536,
+              "max_seconds": 0.9726113329998043
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 15.926640914000018,
+              "mean_seconds": 0.6636100380833341,
+              "median_seconds": 0.7847973124999044,
+              "min_seconds": 0.29822812500060536,
+              "max_seconds": 0.9726113329998043
+            },
+            "repeated_requests": {
+              "n": 8,
+              "sum_seconds": 2.998084958002437,
+              "mean_seconds": 0.3747606197503046,
+              "median_seconds": 0.3558803750001971,
+              "min_seconds": 0.2997720000003028,
+              "max_seconds": 0.5180422920002457
+            },
+            "logical_cache_misses": {
+              "n": 16,
+              "sum_seconds": 13.519708248997631,
+              "mean_seconds": 0.8449817655623519,
+              "median_seconds": 0.8268688749994908,
+              "min_seconds": 0.7443331249996845,
+              "max_seconds": 0.9726113329998043
+            },
+            "disk_hits": {
+              "n": 16,
+              "sum_seconds": 5.405017623004824,
+              "mean_seconds": 0.3378136014378015,
+              "median_seconds": 0.30139785400115215,
+              "min_seconds": 0.29822812500060536,
+              "max_seconds": 0.5180422920002457
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          },
+          "rag_hot": {
+            "initial": {
+              "n": 24,
+              "correct": 11,
+              "citation_correct": 18,
+              "joint_correct": 11
+            },
+            "repeated": {
+              "n": 8,
+              "correct": 2,
+              "joint_correct": 2
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 5,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 6,
+              "missing_source_entries_among_parseable": 12,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 8,
+              "answerable_rows": 8,
+              "expected_answer_whole_phrase_mentions": 2,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 8,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 4,
+              "missing_source_entries_among_parseable": 8,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 5,
+                "joint_correct": 5,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 0,
+                "required_support_records": 12,
+                "retrieved_support_records": 6,
+                "support_recall": 0.5
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 319.9583333333333,
+            "cache_sources_all_requests": {
+              "ram_compiled": 22,
+              "ram": 10
+            },
+            "all_measured_requests": {
+              "n": 32,
+              "sum_seconds": 19.06017400100609,
+              "mean_seconds": 0.5956304375314403,
+              "median_seconds": 0.6492654165003842,
+              "min_seconds": 0.26788945800035435,
+              "max_seconds": 0.8375993339996057
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 16.302891668003213,
+              "mean_seconds": 0.6792871528334672,
+              "median_seconds": 0.7029906665002272,
+              "min_seconds": 0.26862462499957473,
+              "max_seconds": 0.8375993339996057
+            },
+            "repeated_requests": {
+              "n": 8,
+              "sum_seconds": 2.757282333002877,
+              "mean_seconds": 0.3446602916253596,
+              "median_seconds": 0.3256922290001967,
+              "min_seconds": 0.26788945800035435,
+              "max_seconds": 0.4799937920015509
+            },
+            "logical_cache_misses": {
+              "n": 22,
+              "sum_seconds": 15.762167293003586,
+              "mean_seconds": 0.7164621496819812,
+              "median_seconds": 0.7295993540001291,
+              "min_seconds": 0.6244736250009737,
+              "max_seconds": 0.8375993339996057
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 10,
+              "sum_seconds": 3.2980067080025037,
+              "mean_seconds": 0.3298006708002504,
+              "median_seconds": 0.27274168750045646,
+              "min_seconds": 0.26788945800035435,
+              "max_seconds": 0.4799937920015509
+            }
+          },
+          "linked_fresh": {
+            "initial": {
+              "n": 24,
+              "correct": 12,
+              "citation_correct": 18,
+              "joint_correct": 12
+            },
+            "repeated": {
+              "n": 0,
+              "correct": 0,
+              "joint_correct": 0
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 9,
+              "mention_present_but_primary_answer_wrong_cases": [
+                "bridge-1",
+                "bridge-3",
+                "bridge-4"
+              ],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 4,
+              "citation_parseable_rows": 20,
+              "overcitation_rows_among_parseable": 2,
+              "extra_source_entries_among_parseable": 2,
+              "missing_source_rows_among_parseable": 2,
+              "missing_source_entries_among_parseable": 4,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 0,
+              "answerable_rows": 0,
+              "expected_answer_whole_phrase_mentions": 0,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 0,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 0,
+              "missing_source_entries_among_parseable": 0,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 6,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 411.1666666666667,
+            "cache_sources_all_requests": {
+              "fresh": 24
+            },
+            "all_measured_requests": {
+              "n": 24,
+              "sum_seconds": 22.36475604399493,
+              "mean_seconds": 0.9318648351664555,
+              "median_seconds": 0.8007613959989612,
+              "min_seconds": 0.6234339170005114,
+              "max_seconds": 1.646573542000624
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 22.36475604399493,
+              "mean_seconds": 0.9318648351664555,
+              "median_seconds": 0.8007613959989612,
+              "min_seconds": 0.6234339170005114,
+              "max_seconds": 1.646573542000624
+            },
+            "repeated_requests": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "logical_cache_misses": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          }
+        },
+        "paired_against_identical_rag_fresh": {
+          "rag_disk": {
+            "all": {
+              "n": 32,
+              "target_minus_fresh_seconds": {
+                "n": 32,
+                "sum_seconds": -3.9321042939973267,
+                "mean_seconds": -0.12287825918741646,
+                "median_seconds": -0.13439843800006201,
+                "min_seconds": -0.3727940419994411,
+                "max_seconds": 0.13652312399972288
+              },
+              "fresh_total_seconds": 22.85683016599978,
+              "target_total_seconds": 18.924725872002455,
+              "ratio_of_summed_fresh_to_target": 1.207776023842678,
+              "target_faster_pairs": 16
+            },
+            "initial": {
+              "n": 24,
+              "target_minus_fresh_seconds": {
+                "n": 24,
+                "sum_seconds": -1.1752272519988765,
+                "mean_seconds": -0.048967802166619855,
+                "median_seconds": 0.0750677079995512,
+                "min_seconds": -0.36543624899786664,
+                "max_seconds": 0.13652312399972288
+              },
+              "fresh_total_seconds": 17.101868165998894,
+              "target_total_seconds": 15.926640914000018,
+              "ratio_of_summed_fresh_to_target": 1.0737900263052842,
+              "target_faster_pairs": 8
+            },
+            "repeated": {
+              "n": 8,
+              "target_minus_fresh_seconds": {
+                "n": 8,
+                "sum_seconds": -2.7568770419984503,
+                "mean_seconds": -0.3446096302498063,
+                "median_seconds": -0.34548089599957166,
+                "min_seconds": -0.3727940419994411,
+                "max_seconds": -0.3158158340011141
+              },
+              "fresh_total_seconds": 5.754962000000887,
+              "target_total_seconds": 2.998084958002437,
+              "ratio_of_summed_fresh_to_target": 1.9195460037381,
+              "target_faster_pairs": 8
+            }
+          },
+          "rag_hot": {
+            "all": {
+              "n": 32,
+              "target_minus_fresh_seconds": {
+                "n": 32,
+                "sum_seconds": -3.796656164993692,
+                "mean_seconds": -0.11864550515605288,
+                "median_seconds": -0.001449249500183214,
+                "min_seconds": -0.4032065840001451,
+                "max_seconds": 0.003387958000530489
+              },
+              "fresh_total_seconds": 22.85683016599978,
+              "target_total_seconds": 19.06017400100609,
+              "ratio_of_summed_fresh_to_target": 1.1991931534724334,
+              "target_faster_pairs": 23
+            },
+            "initial": {
+              "n": 24,
+              "target_minus_fresh_seconds": {
+                "n": 24,
+                "sum_seconds": -0.7989764979956817,
+                "mean_seconds": -0.03329068741648674,
+                "median_seconds": -0.0007044160010991618,
+                "min_seconds": -0.39827341599993815,
+                "max_seconds": 0.003387958000530489
+              },
+              "fresh_total_seconds": 17.101868165998894,
+              "target_total_seconds": 16.302891668003213,
+              "ratio_of_summed_fresh_to_target": 1.0490082688559963,
+              "target_faster_pairs": 15
+            },
+            "repeated": {
+              "n": 8,
+              "target_minus_fresh_seconds": {
+                "n": 8,
+                "sum_seconds": -2.9976796669980104,
+                "mean_seconds": -0.3747099583747513,
+                "median_seconds": -0.3747534579988496,
+                "min_seconds": -0.4032065840001451,
+                "max_seconds": -0.34823174999837647
+              },
+              "fresh_total_seconds": 5.754962000000887,
+              "target_total_seconds": 2.757282333002877,
+              "ratio_of_summed_fresh_to_target": 2.087186332396118,
+              "target_faster_pairs": 8
+            }
+          }
+        },
+        "cached_fresh_token_parity": {
+          "n": 64,
+          "matched": 64,
+          "mismatches": []
+        },
+        "summed_measured_requests_seconds_including_repeats": 170.31957262299875,
+        "ingest_seconds": 0.011966500000198721,
+        "storage": {
+          "facts_only_file_bytes": 53248,
+          "facts_plus_cache_file_bytes": 757129216,
+          "allocated_growth_bytes": 757075968,
+          "note": "Allocated growth includes SQLite pages; live cache bytes exclude weights, active inference and temporary copies",
+          "binary_inspected": true,
+          "live_artifacts": 16,
+          "live_cache_payload_bytes": 756141223,
+          "live_cache_metadata_bytes": 185268
+        },
+        "limits": [
+          "Logical miss is not an OS-cold measurement; OS cache was not flushed",
+          "One fixed request stream with eight repeated questions; no independent statistical trials",
+          "Full/linked context differs from the identical-input cache comparison",
+          "Absent questions have no support-recall denominator; vacuous completeness is not retrieval success"
+        ]
+      },
+      "retrieval_origin": "primary fixed protocol",
+      "updates": {
+        "methods": {
+          "global": {
+            "requests": 12,
+            "disk_correct": 12,
+            "fresh_correct": 12,
+            "cache_sources": {
+              "compiled": 8,
+              "disk": 4
+            },
+            "disk_request_seconds": 4.221316084995124,
+            "fresh_request_seconds": 4.6643568340005,
+            "mutation_seconds": 0.03371229300137202,
+            "disk_sequence_seconds_with_mutations": 4.255028377996496,
+            "all_paired_requests_seconds_plus_mutations_once": 8.919385211996996,
+            "token_parity_matches": 12,
+            "operations": [
+              {
+                "operation": "initial",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.418740582999817,
+                "fresh_seconds": 0.3862611670010665,
+                "disk_minus_fresh_seconds": 0.03247941599875048,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.2389119169984042,
+                "fresh_seconds": 0.38816154199957964,
+                "disk_minus_fresh_seconds": -0.14924962500117545,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-1",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.004649667000194313,
+                "disk_seconds": 0.41212833399913507,
+                "fresh_seconds": 0.390084458000274,
+                "disk_minus_fresh_seconds": 0.02204387599886104,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-2",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.006332375000056345,
+                "disk_seconds": 0.4367057500003284,
+                "fresh_seconds": 0.41262708399881376,
+                "disk_minus_fresh_seconds": 0.024078666001514648,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-3",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.00471583400030795,
+                "disk_seconds": 0.43736229199930676,
+                "fresh_seconds": 0.41311045899965393,
+                "disk_minus_fresh_seconds": 0.024251832999652834,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-4",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.004626709000149276,
+                "disk_seconds": 0.42943320799895446,
+                "fresh_seconds": 0.40505216699966695,
+                "disk_minus_fresh_seconds": 0.024381040999287507,
+                "token_parity": true
+              },
+              {
+                "operation": "relevant-edit",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.0046725410011276836,
+                "disk_seconds": 0.39116070800082525,
+                "fresh_seconds": 0.37142737500107614,
+                "disk_minus_fresh_seconds": 0.01973333299974911,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat-edited",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.2089915420001489,
+                "fresh_seconds": 0.3730602079995151,
+                "disk_minus_fresh_seconds": -0.1640686659993662,
+                "token_parity": true
+              },
+              {
+                "operation": "delete",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.004814707999685197,
+                "disk_seconds": 0.37187620799886645,
+                "fresh_seconds": 0.35208879099991464,
+                "disk_minus_fresh_seconds": 0.019787416998951812,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat-deleted",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.20511233400065976,
+                "fresh_seconds": 0.3568470000009256,
+                "disk_minus_fresh_seconds": -0.15173466600026586,
+                "token_parity": true
+              },
+              {
+                "operation": "reinsert",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.003900458999851253,
+                "disk_seconds": 0.4261818750001112,
+                "fresh_seconds": 0.40549766599906434,
+                "disk_minus_fresh_seconds": 0.020684209001046838,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat-reinserted",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.24471133399856626,
+                "fresh_seconds": 0.41013891700094973,
+                "disk_minus_fresh_seconds": -0.16542758300238347,
+                "token_parity": true
+              }
+            ]
+          },
+          "dependency": {
+            "requests": 12,
+            "disk_correct": 12,
+            "fresh_correct": 12,
+            "cache_sources": {
+              "compiled": 4,
+              "disk": 8
+            },
+            "disk_request_seconds": 3.702194622997922,
+            "fresh_request_seconds": 5.306344582002566,
+            "mutation_seconds": 0.02713399899948854,
+            "disk_sequence_seconds_with_mutations": 3.7293286219974107,
+            "all_paired_requests_seconds_plus_mutations_once": 9.035673203999977,
+            "token_parity_matches": 12,
+            "operations": [
+              {
+                "operation": "initial",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.46260925000024145,
+                "fresh_seconds": 0.44092929100042966,
+                "disk_minus_fresh_seconds": 0.021679958999811788,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.2406133749991568,
+                "fresh_seconds": 0.44236412499958533,
+                "disk_minus_fresh_seconds": -0.20175075000042852,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-1",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0028482920006354107,
+                "disk_seconds": 0.23906670799988206,
+                "fresh_seconds": 0.4456058329997177,
+                "disk_minus_fresh_seconds": -0.20653912499983562,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-2",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0033403329998691333,
+                "disk_seconds": 0.24621866599954956,
+                "fresh_seconds": 0.46637241700045706,
+                "disk_minus_fresh_seconds": -0.2201537510009075,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-3",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0027802079985121964,
+                "disk_seconds": 0.24609466600122687,
+                "fresh_seconds": 0.4639002080002683,
+                "disk_minus_fresh_seconds": -0.21780554199904145,
+                "token_parity": true
+              },
+              {
+                "operation": "unrelated-4",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0027544999993551755,
+                "disk_seconds": 0.24682966699947428,
+                "fresh_seconds": 0.4746908750003058,
+                "disk_minus_fresh_seconds": -0.22786120800083154,
+                "token_parity": true
+              },
+              {
+                "operation": "relevant-edit",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.0057989160013676155,
+                "disk_seconds": 0.4596587919986632,
+                "fresh_seconds": 0.43565129099988553,
+                "disk_minus_fresh_seconds": 0.024007500998777687,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat-edited",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.20951208400038013,
+                "fresh_seconds": 0.4375717920011084,
+                "disk_minus_fresh_seconds": -0.22805970800072828,
+                "token_parity": true
+              },
+              {
+                "operation": "delete",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.005276791998767294,
+                "disk_seconds": 0.39653754100072547,
+                "fresh_seconds": 0.3725253749998956,
+                "disk_minus_fresh_seconds": 0.024012166000829893,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat-deleted",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.20600020799975027,
+                "fresh_seconds": 0.37457200000062585,
+                "disk_minus_fresh_seconds": -0.16857179200087558,
+                "token_parity": true
+              },
+              {
+                "operation": "reinsert",
+                "cache_source": "compiled",
+                "correct": true,
+                "mutation_seconds": 0.004334958000981715,
+                "disk_seconds": 0.5013575829998445,
+                "fresh_seconds": 0.47526120800102944,
+                "disk_minus_fresh_seconds": 0.02609637499881501,
+                "token_parity": true
+              },
+              {
+                "operation": "repeat-reinserted",
+                "cache_source": "disk",
+                "correct": true,
+                "mutation_seconds": 0.0,
+                "disk_seconds": 0.24769608299902757,
+                "fresh_seconds": 0.47690016699925764,
+                "disk_minus_fresh_seconds": -0.22920408400023007,
+                "token_parity": true
+              }
+            ]
+          }
+        },
+        "restart": {
+          "different_pid": true,
+          "cache_source": "disk",
+          "token_parity": true,
+          "expected": "violet",
+          "text": "violet",
+          "correct": true,
+          "startup_seconds": 3.5562872079990484,
+          "request_seconds": 0.2584587080000347
+        },
+        "limit": "Fresh calls share the already-mutated files; not separately replayed cache-free workflows"
+      }
+    },
+    "qwen3-14b": {
+      "architecture": "mlx_lm.models.qwen3.Model",
+      "model_identity": "b2e8f8a10cb456815ed24b577e42ee9e34055c5f98752b6b63bb31843bee5aad",
+      "startup_seconds": 18.564973124999597,
+      "decisions": {
+        "independent_worlds": 6,
+        "correlated_rows": 90,
+        "representations": {
+          "event_history": {
+            "n": 30,
+            "correct": 26,
+            "measured_request_seconds": 48.90611104000709,
+            "stages": {
+              "base": {
+                "n": 6,
+                "correct": 6
+              },
+              "hypothetical": {
+                "n": 6,
+                "correct": 6
+              },
+              "return_to_base": {
+                "n": 6,
+                "correct": 6
+              },
+              "correction": {
+                "n": 6,
+                "correct": 6
+              },
+              "deletion": {
+                "n": 6,
+                "correct": 2
+              }
+            }
+          },
+          "effective_with_old_advice": {
+            "n": 30,
+            "correct": 27,
+            "measured_request_seconds": 47.16386066599625,
+            "stages": {
+              "base": {
+                "n": 6,
+                "correct": 6
+              },
+              "hypothetical": {
+                "n": 6,
+                "correct": 6
+              },
+              "return_to_base": {
+                "n": 6,
+                "correct": 6
+              },
+              "correction": {
+                "n": 6,
+                "correct": 6
+              },
+              "deletion": {
+                "n": 6,
+                "correct": 3
+              }
+            }
+          },
+          "dependency_validated": {
+            "n": 30,
+            "correct": 30,
+            "measured_request_seconds": 41.476399789002244,
+            "stages": {
+              "base": {
+                "n": 6,
+                "correct": 6
+              },
+              "hypothetical": {
+                "n": 6,
+                "correct": 6
+              },
+              "return_to_base": {
+                "n": 6,
+                "correct": 6
+              },
+              "correction": {
+                "n": 6,
+                "correct": 6
+              },
+              "deletion": {
+                "n": 6,
+                "correct": 6
+              }
+            }
+          }
+        },
+        "plain_json_control": "Same effective payload verified independently; no extra model call or format advantage claimed"
+      },
+      "retrieval": {
+        "receipt_rows": 144,
+        "unique_questions": 24,
+        "methods": {
+          "full_fresh": {
+            "initial": {
+              "n": 24,
+              "correct": 12,
+              "citation_correct": 12,
+              "joint_correct": 10
+            },
+            "repeated": {
+              "n": 0,
+              "correct": 0,
+              "joint_correct": 0
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 6,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 12,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 12,
+              "extra_source_entries_among_parseable": 12,
+              "missing_source_rows_among_parseable": 0,
+              "missing_source_entries_among_parseable": 0,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 0,
+              "answerable_rows": 0,
+              "expected_answer_whole_phrase_mentions": 0,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 0,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 0,
+              "missing_source_entries_among_parseable": 0,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 2,
+                "joint_correct": 0,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 4,
+                "joint_correct": 4,
+                "support_complete": 6,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 2633,
+            "cache_sources_all_requests": {
+              "fresh": 24
+            },
+            "all_measured_requests": {
+              "n": 24,
+              "sum_seconds": 354.7515051220016,
+              "mean_seconds": 14.781312713416733,
+              "median_seconds": 14.967563520500335,
+              "min_seconds": 12.2304863749996,
+              "max_seconds": 16.51458158300011
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 354.7515051220016,
+              "mean_seconds": 14.781312713416733,
+              "median_seconds": 14.967563520500335,
+              "min_seconds": 12.2304863749996,
+              "max_seconds": 16.51458158300011
+            },
+            "repeated_requests": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "logical_cache_misses": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          },
+          "rag_fresh": {
+            "initial": {
+              "n": 24,
+              "correct": 18,
+              "citation_correct": 9,
+              "joint_correct": 9
+            },
+            "repeated": {
+              "n": 8,
+              "correct": 4,
+              "joint_correct": 0
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 12,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 8,
+              "extra_source_entries_among_parseable": 8,
+              "missing_source_rows_among_parseable": 6,
+              "missing_source_entries_among_parseable": 12,
+              "duplicate_citation_rows_among_parseable": 1,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 8,
+              "answerable_rows": 8,
+              "expected_answer_whole_phrase_mentions": 4,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 8,
+              "overcitation_rows_among_parseable": 4,
+              "extra_source_entries_among_parseable": 4,
+              "missing_source_rows_among_parseable": 4,
+              "missing_source_entries_among_parseable": 8,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 12,
+                "joint_correct": 3,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 0,
+                "required_support_records": 12,
+                "retrieved_support_records": 6,
+                "support_recall": 0.5
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 319.9583333333333,
+            "cache_sources_all_requests": {
+              "fresh": 32
+            },
+            "all_measured_requests": {
+              "n": 32,
+              "sum_seconds": 99.98196283499237,
+              "mean_seconds": 3.1244363385935117,
+              "median_seconds": 3.1060119374997157,
+              "min_seconds": 2.2896687499996915,
+              "max_seconds": 4.21744283299995
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 75.14435296099145,
+              "mean_seconds": 3.1310147067079774,
+              "median_seconds": 3.1060119374997157,
+              "min_seconds": 2.2896687499996915,
+              "max_seconds": 4.108152499999051
+            },
+            "repeated_requests": {
+              "n": 8,
+              "sum_seconds": 24.83760987400092,
+              "mean_seconds": 3.104701234250115,
+              "median_seconds": 3.0973613955002293,
+              "min_seconds": 2.333053750000545,
+              "max_seconds": 4.21744283299995
+            },
+            "logical_cache_misses": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          },
+          "rag_disk": {
+            "initial": {
+              "n": 24,
+              "correct": 18,
+              "citation_correct": 9,
+              "joint_correct": 9
+            },
+            "repeated": {
+              "n": 8,
+              "correct": 4,
+              "joint_correct": 0
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 12,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 8,
+              "extra_source_entries_among_parseable": 8,
+              "missing_source_rows_among_parseable": 6,
+              "missing_source_entries_among_parseable": 12,
+              "duplicate_citation_rows_among_parseable": 1,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 8,
+              "answerable_rows": 8,
+              "expected_answer_whole_phrase_mentions": 4,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 8,
+              "overcitation_rows_among_parseable": 4,
+              "extra_source_entries_among_parseable": 4,
+              "missing_source_rows_among_parseable": 4,
+              "missing_source_entries_among_parseable": 8,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 12,
+                "joint_correct": 3,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 0,
+                "required_support_records": 12,
+                "retrieved_support_records": 6,
+                "support_recall": 0.5
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 319.9583333333333,
+            "cache_sources_all_requests": {
+              "compiled": 16,
+              "disk": 16
+            },
+            "all_measured_requests": {
+              "n": 32,
+              "sum_seconds": 74.46571349701117,
+              "mean_seconds": 2.327053546781599,
+              "median_seconds": 2.3177035625003555,
+              "min_seconds": 0.9009404580010596,
+              "max_seconds": 4.119480125000337
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 62.64542108100795,
+              "mean_seconds": 2.6102258783753314,
+              "median_seconds": 3.068129499999486,
+              "min_seconds": 0.9034652080008527,
+              "max_seconds": 4.119480125000337
+            },
+            "repeated_requests": {
+              "n": 8,
+              "sum_seconds": 11.820292416003213,
+              "mean_seconds": 1.4775365520004016,
+              "median_seconds": 1.3947449785000572,
+              "min_seconds": 0.9009404580010596,
+              "max_seconds": 2.22310458299944
+            },
+            "logical_cache_misses": {
+              "n": 16,
+              "sum_seconds": 55.02726849600185,
+              "mean_seconds": 3.4392042810001158,
+              "median_seconds": 3.3536048534997462,
+              "min_seconds": 2.412302542001271,
+              "max_seconds": 4.119480125000337
+            },
+            "disk_hits": {
+              "n": 16,
+              "sum_seconds": 19.438445001009313,
+              "mean_seconds": 1.214902812563082,
+              "median_seconds": 0.9460373960009747,
+              "min_seconds": 0.9009404580010596,
+              "max_seconds": 2.22310458299944
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          },
+          "rag_hot": {
+            "initial": {
+              "n": 24,
+              "correct": 18,
+              "citation_correct": 9,
+              "joint_correct": 9
+            },
+            "repeated": {
+              "n": 8,
+              "correct": 4,
+              "joint_correct": 0
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 12,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 8,
+              "extra_source_entries_among_parseable": 8,
+              "missing_source_rows_among_parseable": 6,
+              "missing_source_entries_among_parseable": 12,
+              "duplicate_citation_rows_among_parseable": 1,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 8,
+              "answerable_rows": 8,
+              "expected_answer_whole_phrase_mentions": 4,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 8,
+              "overcitation_rows_among_parseable": 4,
+              "extra_source_entries_among_parseable": 4,
+              "missing_source_rows_among_parseable": 4,
+              "missing_source_entries_among_parseable": 8,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 12,
+                "joint_correct": 3,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 0,
+                "joint_correct": 0,
+                "support_complete": 0,
+                "required_support_records": 12,
+                "retrieved_support_records": 6,
+                "support_recall": 0.5
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 319.9583333333333,
+            "cache_sources_all_requests": {
+              "ram_compiled": 22,
+              "ram": 10
+            },
+            "all_measured_requests": {
+              "n": 32,
+              "sum_seconds": 85.56005741699846,
+              "mean_seconds": 2.673751794281202,
+              "median_seconds": 2.8757256459994096,
+              "min_seconds": 0.8621028750003461,
+              "max_seconds": 4.450129666998691
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 73.52085083499878,
+              "mean_seconds": 3.063368784791616,
+              "median_seconds": 3.0902706045008017,
+              "min_seconds": 0.8647408329998143,
+              "max_seconds": 4.450129666998691
+            },
+            "repeated_requests": {
+              "n": 8,
+              "sum_seconds": 12.039206581999679,
+              "mean_seconds": 1.5049008227499598,
+              "median_seconds": 1.3568665624998175,
+              "min_seconds": 0.8621028750003461,
+              "max_seconds": 2.6522567910014914
+            },
+            "logical_cache_misses": {
+              "n": 22,
+              "sum_seconds": 71.75226004400065,
+              "mean_seconds": 3.261466365636393,
+              "median_seconds": 3.120467792000454,
+              "min_seconds": 2.3279157079996367,
+              "max_seconds": 4.450129666998691
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 10,
+              "sum_seconds": 13.807797372997811,
+              "mean_seconds": 1.3807797372997812,
+              "median_seconds": 0.9175828954994358,
+              "min_seconds": 0.8621028750003461,
+              "max_seconds": 2.6522567910014914
+            }
+          },
+          "linked_fresh": {
+            "initial": {
+              "n": 24,
+              "correct": 24,
+              "citation_correct": 12,
+              "joint_correct": 12
+            },
+            "repeated": {
+              "n": 0,
+              "correct": 0,
+              "joint_correct": 0
+            },
+            "posthoc_output_diagnostics_initial": {
+              "post_hoc": true,
+              "rows": 24,
+              "answerable_rows": 18,
+              "expected_answer_whole_phrase_mentions": 18,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 24,
+              "overcitation_rows_among_parseable": 12,
+              "extra_source_entries_among_parseable": 12,
+              "missing_source_rows_among_parseable": 0,
+              "missing_source_entries_among_parseable": 0,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "posthoc_output_diagnostics_repeated": {
+              "post_hoc": true,
+              "rows": 0,
+              "answerable_rows": 0,
+              "expected_answer_whole_phrase_mentions": 0,
+              "mention_present_but_primary_answer_wrong_cases": [],
+              "literal_VALUE_answer_field_rows": 0,
+              "citation_field_unparseable_rows": 0,
+              "citation_parseable_rows": 0,
+              "overcitation_rows_among_parseable": 0,
+              "extra_source_entries_among_parseable": 0,
+              "missing_source_rows_among_parseable": 0,
+              "missing_source_entries_among_parseable": 0,
+              "duplicate_citation_rows_among_parseable": 0,
+              "limit": "Post-hoc text/format diagnostics, not alternative benchmark scores. Mentioning an answer can coexist with a wrong claim. Absent questions excluded from answer mentions; malformed citation fields excluded from source-set counts."
+            },
+            "by_kind": {
+              "direct": {
+                "n": 12,
+                "correct": 12,
+                "joint_correct": 0,
+                "support_complete": 12,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "bridge": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 12,
+                "retrieved_support_records": 12,
+                "support_recall": 1.0
+              },
+              "absent": {
+                "n": 6,
+                "correct": 6,
+                "joint_correct": 6,
+                "support_complete": 6,
+                "required_support_records": 0,
+                "retrieved_support_records": 0,
+                "support_recall": null
+              }
+            },
+            "mean_prefix_tokens_initial": 411.1666666666667,
+            "cache_sources_all_requests": {
+              "fresh": 24
+            },
+            "all_measured_requests": {
+              "n": 24,
+              "sum_seconds": 97.4979522939957,
+              "mean_seconds": 4.062414678916487,
+              "median_seconds": 4.051861229000679,
+              "min_seconds": 2.6539737089988193,
+              "max_seconds": 5.8240470420005295
+            },
+            "initial_requests": {
+              "n": 24,
+              "sum_seconds": 97.4979522939957,
+              "mean_seconds": 4.062414678916487,
+              "median_seconds": 4.051861229000679,
+              "min_seconds": 2.6539737089988193,
+              "max_seconds": 5.8240470420005295
+            },
+            "repeated_requests": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "logical_cache_misses": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "disk_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            },
+            "ram_hits": {
+              "n": 0,
+              "sum_seconds": 0,
+              "mean_seconds": null,
+              "median_seconds": null,
+              "min_seconds": null,
+              "max_seconds": null
+            }
+          }
+        },
+        "paired_against_identical_rag_fresh": {
+          "rag_disk": {
+            "all": {
+              "n": 32,
+              "target_minus_fresh_seconds": {
+                "n": 32,
+                "sum_seconds": -25.516249337981208,
+                "mean_seconds": -0.7973827918119127,
+                "median_seconds": -0.6677382919997399,
+                "min_seconds": -2.25543320900033,
+                "max_seconds": 0.30950266599938914
+              },
+              "fresh_total_seconds": 99.98196283499237,
+              "target_total_seconds": 74.46571349701117,
+              "ratio_of_summed_fresh_to_target": 1.3426576895554134,
+              "target_faster_pairs": 20
+            },
+            "initial": {
+              "n": 24,
+              "target_minus_fresh_seconds": {
+                "n": 24,
+                "sum_seconds": -12.498931879983502,
+                "mean_seconds": -0.520788828332646,
+                "median_seconds": -0.01154966699959914,
+                "min_seconds": -1.8773071669984347,
+                "max_seconds": 0.30950266599938914
+              },
+              "fresh_total_seconds": 75.14435296099145,
+              "target_total_seconds": 62.64542108100795,
+              "ratio_of_summed_fresh_to_target": 1.199518682519843,
+              "target_faster_pairs": 12
+            },
+            "repeated": {
+              "n": 8,
+              "target_minus_fresh_seconds": {
+                "n": 8,
+                "sum_seconds": -13.017317457997706,
+                "mean_seconds": -1.6271646822497132,
+                "median_seconds": -1.553276395499779,
+                "min_seconds": -2.25543320900033,
+                "max_seconds": -1.1497996250000142
+              },
+              "fresh_total_seconds": 24.83760987400092,
+              "target_total_seconds": 11.820292416003213,
+              "ratio_of_summed_fresh_to_target": 2.10126864885118,
+              "target_faster_pairs": 8
+            }
+          },
+          "rag_hot": {
+            "all": {
+              "n": 32,
+              "target_minus_fresh_seconds": {
+                "n": 32,
+                "sum_seconds": -14.421905417993912,
+                "mean_seconds": -0.45068454431230975,
+                "median_seconds": -0.09120489599990833,
+                "min_seconds": -2.2895182090014714,
+                "max_seconds": 0.5388877079985832
+              },
+              "fresh_total_seconds": 99.98196283499237,
+              "target_total_seconds": 85.56005741699846,
+              "ratio_of_summed_fresh_to_target": 1.1685588562394849,
+              "target_faster_pairs": 18
+            },
+            "initial": {
+              "n": 24,
+              "target_minus_fresh_seconds": {
+                "n": 24,
+                "sum_seconds": -1.6235021259926725,
+                "mean_seconds": -0.06764592191636136,
+                "median_seconds": 0.04251533299975563,
+                "min_seconds": -1.9056294590009202,
+                "max_seconds": 0.5388877079985832
+              },
+              "fresh_total_seconds": 75.14435296099145,
+              "target_total_seconds": 73.52085083499878,
+              "ratio_of_summed_fresh_to_target": 1.0220821999140932,
+              "target_faster_pairs": 10
+            },
+            "repeated": {
+              "n": 8,
+              "target_minus_fresh_seconds": {
+                "n": 8,
+                "sum_seconds": -12.79840329200124,
+                "mean_seconds": -1.599800411500155,
+                "median_seconds": -1.5576300414995785,
+                "min_seconds": -2.2895182090014714,
+                "max_seconds": -1.2022131659996376
+              },
+              "fresh_total_seconds": 24.83760987400092,
+              "target_total_seconds": 12.039206581999679,
+              "ratio_of_summed_fresh_to_target": 2.063060360733129,
+              "target_faster_pairs": 8
+            }
+          }
+        },
+        "cached_fresh_token_parity": {
+          "n": 64,
+          "matched": 64,
+          "mismatches": []
+        },
+        "summed_measured_requests_seconds_including_repeats": 712.2571911649993,
+        "ingest_seconds": 0.01127016699865635,
+        "storage": {
+          "facts_only_file_bytes": 53248,
+          "facts_plus_cache_file_bytes": 841256960,
+          "allocated_growth_bytes": 841203712,
+          "note": "Allocated growth includes SQLite pages; live cache bytes exclude weights, active inference and temporary copies",
+          "binary_inspected": true,
+          "live_artifacts": 16,
+          "live_cache_payload_bytes": 840160423,
+          "live_cache_metadata_bytes": 203252
+        },
+        "limits": [
+          "Logical miss is not an OS-cold measurement; OS cache was not flushed",
+          "One fixed request stream with eight repeated questions; no independent statistical trials",
+          "Full/linked context differs from the identical-input cache comparison",
+          "Absent questions have no support-recall denominator; vacuous completeness is not retrieval success"
+        ]
+      },
+      "retrieval_origin": "post-observation fixed-task model replication; not independent confirmation",
+      "retrieval_startup_seconds": 17.325487083000553
+    }
+  },
+  "followup_design": "post-observation fixed-task model replication",
+  "scope": "Descriptive synthetic exploration, not a held-out benchmark or statistical reliability estimate",
+  "handoff": {
+    "durable_arms": {
+      "nmem": {
+        "n": 24,
+        "protocol_oracles_met": 24,
+        "by_kind": {
+          "effect_window": {
+            "n": 6,
+            "protocol_oracles_met": 6
+          },
+          "false_conflict": {
+            "n": 2,
+            "protocol_oracles_met": 2
+          },
+          "handoff": {
+            "n": 4,
+            "protocol_oracles_met": 4
+          },
+          "isolation": {
+            "n": 2,
+            "protocol_oracles_met": 2
+          },
+          "resume": {
+            "n": 6,
+            "protocol_oracles_met": 6
+          },
+          "stale": {
+            "n": 4,
+            "protocol_oracles_met": 4
+          }
+        },
+        "duplicate_effect_cases": [
+          "crash-after-effect-before-checkpoint-ordinary"
+        ],
+        "false_conflicts_observed": 2,
+        "idempotent_window_effects": {
+          "crash-before-effect-idempotent": 1,
+          "crash-after-effect-before-checkpoint-idempotent": 1,
+          "crash-after-checkpoint-idempotent": 1
+        }
+      },
+      "transcript": {
+        "n": 24,
+        "protocol_oracles_met": 24,
+        "by_kind": {
+          "effect_window": {
+            "n": 6,
+            "protocol_oracles_met": 6
+          },
+          "false_conflict": {
+            "n": 2,
+            "protocol_oracles_met": 2
+          },
+          "handoff": {
+            "n": 4,
+            "protocol_oracles_met": 4
+          },
+          "isolation": {
+            "n": 2,
+            "protocol_oracles_met": 2
+          },
+          "resume": {
+            "n": 6,
+            "protocol_oracles_met": 6
+          },
+          "stale": {
+            "n": 4,
+            "protocol_oracles_met": 4
+          }
+        },
+        "duplicate_effect_cases": [
+          "crash-after-effect-before-checkpoint-ordinary"
+        ],
+        "false_conflicts_observed": 2,
+        "idempotent_window_effects": {
+          "crash-before-effect-idempotent": 1,
+          "crash-after-effect-before-checkpoint-idempotent": 1,
+          "crash-after-checkpoint-idempotent": 1
+        }
+      }
+    },
+    "volatile": {
+      "n": 4,
+      "restart_state_losses": 3
+    },
+    "limits": [
+      "Protocol oracles include expected negative outcomes; 24/24 is not a task-success or reliability rate",
+      "Duplicate external effects without downstream idempotency and unrelated-write conflicts remain failures of desired behavior",
+      "Source-copy byte equality is a recorded check only: temporary original files are unavailable for independent reinspection",
+      "CPU state-machine experiments; zero LLM calls; synchronized transcript uses the same workflow/CAS logic"
+    ]
+  },
+  "advice_lifecycle_integration": {
+    "status": "available",
+    "functional_integration_rows": 30,
+    "new_llm_quality_cases": 0,
+    "model_calls": 0,
+    "exact_prompt_string_matches": 30,
+    "exact_parsed_payload_matches": 30,
+    "stored_controls": [
+      {
+        "world": "routing-0",
+        "admitted": true,
+        "unrelated_write_preserved_advice": true,
+        "export_reopen_preserved_payload": true,
+        "rule_edit_invalidated_copy": true,
+        "original_rule_preserved": true
+      },
+      {
+        "world": "routing-1",
+        "admitted": true,
+        "unrelated_write_preserved_advice": true,
+        "export_reopen_preserved_payload": true,
+        "rule_edit_invalidated_copy": true,
+        "original_rule_preserved": true
+      },
+      {
+        "world": "budget-0",
+        "admitted": true,
+        "unrelated_write_preserved_advice": true,
+        "export_reopen_preserved_payload": true,
+        "rule_edit_invalidated_copy": true,
+        "original_rule_preserved": true
+      },
+      {
+        "world": "budget-1",
+        "admitted": true,
+        "unrelated_write_preserved_advice": true,
+        "export_reopen_preserved_payload": true,
+        "rule_edit_invalidated_copy": true,
+        "original_rule_preserved": true
+      },
+      {
+        "world": "access-0",
+        "admitted": true,
+        "unrelated_write_preserved_advice": true,
+        "export_reopen_preserved_payload": true,
+        "rule_edit_invalidated_copy": true,
+        "original_rule_preserved": true
+      },
+      {
+        "world": "access-1",
+        "admitted": true,
+        "unrelated_write_preserved_advice": true,
+        "export_reopen_preserved_payload": true,
+        "rule_edit_invalidated_copy": true,
+        "original_rule_preserved": true
+      }
+    ],
+    "reported_passed": true,
+    "limit": "Prompt equivalence independently checked; temporary-store lifecycle controls retained as reported receipts"
+  },
+  "environment_snapshot": {
+    "client_date": "2026-12-27",
+    "stage": "during Qwen3-14B retrieval follow-up after direct-3",
+    "hardware": "Apple M4 Pro",
+    "physical_memory_bytes": 51539607552,
+    "swap_observation": "total = 4096.00M  used = 2937.00M  free = 1159.00M  (encrypted)",
+    "measurement_limits": [
+      "Ordinary local desktop session with other applications active; not an isolated serving host.",
+      "No pre-run swap baseline was captured, so swap cannot be attributed to this experiment.",
+      "No OS cache flush, repeated full timing trials, temperature or power instrumentation.",
+      "Method order rotated across questions; immediate-repeat order was fresh, disk, hot.",
+      "Timing differences are descriptive of this workload and session, not general latency estimates."
+    ]
+  },
+  "verification": {
+    "checks": 7477,
+    "errors": [],
+    "current_source_hashes_checked": true,
+    "verifier_sha256": "d686c1496daf052ca4389dc4c090c4b4e1e3531ca5353e79c8da698ad81db1bc",
+    "input_json_sha256": {
+      "runs/2026-12-27-exploration/protocol.json": "f9c531f544e8fc5f7730a24a838946d1c0fde0e94f9c83c78595b97c8441d58a",
+      "runs/2026-12-27-exploration/status.jsonl": "1792fbf2a8ffa29bf0497454e524382d7a29b89b59adae1c8a81a1fea8f97e0b",
+      "runs/2026-12-27-qwen-retrieval/protocol.json": "4c7df8ff990a03e9d446fb9b21e7812b027b490101e0b16fbd4ffe390c7e0355",
+      "runs/2026-12-27-qwen-retrieval/status.jsonl": "a5449502cc51e619da2635e2e56c7e0adc890b91b328bbf73355f280e0574e17",
+      "runs/2026-12-27-exploration/tacit-4b/results.json": "82b6528020e4f3172c17f998a7e87961cd12c5680706a57512e287398b906fee",
+      "runs/2026-12-27-exploration/tacit-4b/decisions.jsonl": "f987ae8b08c58bc3483b8d8a55e1fc3b2199f9dab589c204f08f2ec91b1eb87a",
+      "runs/2026-12-27-exploration/tacit-4b/retrieval.jsonl": "ca829fa88ada2e01221b047e9d8eb6b8d7e2d27a08c0642ef9e5938155ec750d",
+      "runs/2026-12-27-exploration/tacit-4b/updates.jsonl": "bedddd8a6827a47e8063a6962777e07292d748a795349d3758c9c7407f477ab5",
+      "runs/2026-12-27-exploration/tacit-4b/restart.json": "5912630815aa0ce17b94c384a98211a6af73eb32654c80375e275a2a8f5a9f1c",
+      "runs/2026-12-27-exploration/qwen3-14b/results.json": "73add6088098fe188e244d7675fdc2ff9cccb227c56c1120fc6f082ebf31d213",
+      "runs/2026-12-27-exploration/qwen3-14b/decisions.jsonl": "9ea552595bce4a0ca6f7471ada7ca41780d147284d5d89b32f9c60482c4d91ba",
+      "runs/2026-12-27-qwen-retrieval/results.json": "1a82aebae99fdc24ca30e15507c8e3d1b4e424d7cad9de54d43081a2b77720e9",
+      "runs/2026-12-27-qwen-retrieval/retrieval.jsonl": "d4d72d9bff85bd546683b8375fac20ee82b216a655defb52c02a5647fa2d2fd9",
+      "runs/2026-12-27-handoff/protocol.json": "d0025305f2b8bf6eae077660bcb3f9a42769ac95d61b42f36d07db0aeccd8f5c",
+      "runs/2026-12-27-handoff/receipts.json": "65d9d30af678f243aef0219b16f1fbdf47b9b3db4fc9810252bf1cef894e8312",
+      "runs/2026-12-27-handoff/summary.json": "b3b4ca74f83529dc3da07df8c2492cfbc0dc71a60b004b329bdc08ac7b908050",
+      "runs/2026-12-27-advice-lifecycle/protocol.json": "f83f9bacac2bd4a16f1c31a71ba1337f6227dd827209817e1e0bc3012128fb5d",
+      "runs/2026-12-27-advice-lifecycle/results.json": "be8e36fe8456553ceaf98eb6b835c9be3de0c5e9a4bb06f00eca25753b622671",
+      "runs/2026-12-27-environment.json": "2c57e926c5958e9c0192f192dfafd31a97d78b5f9769671b28fe8fd1db5e23d8"
+    }
+  }
+}

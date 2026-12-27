@@ -1,0 +1,695 @@
+{
+  "schema": "handoff-study-v1",
+  "protocol_sha256": "d0025305f2b8bf6eae077660bcb3f9a42769ac95d61b42f36d07db0aeccd8f5c",
+  "source_hashes_unchanged": true,
+  "source_sha256_after": {
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10",
+    "src/attachable_memory/workflow.py": "2f16d916688b8ab2d55fa3bbff6cdbe306b810040e9871979c4b469b491601ed",
+    "experiments/run_handoff.py": "23ad14c6a4fba9ef111a9e2a0ef68ef691abbdb090ef3153e1d383bd9b26fbed"
+  },
+  "durable_arms": {
+    "nmem": {
+      "cases": 24,
+      "protocol_oracles_met": 24,
+      "by_kind": {
+        "effect_window": {
+          "cases": 6,
+          "protocol_oracles_met": 6
+        },
+        "false_conflict": {
+          "cases": 2,
+          "protocol_oracles_met": 2
+        },
+        "handoff": {
+          "cases": 4,
+          "protocol_oracles_met": 4
+        },
+        "isolation": {
+          "cases": 2,
+          "protocol_oracles_met": 2
+        },
+        "resume": {
+          "cases": 6,
+          "protocol_oracles_met": 6
+        },
+        "stale": {
+          "cases": 4,
+          "protocol_oracles_met": 4
+        }
+      },
+      "processes_launched": 80,
+      "duplicate_effect_cases": [
+        "crash-after-effect-before-checkpoint-ordinary"
+      ],
+      "unrelated_write_conflicts_observed": 2,
+      "idempotent_effect_window_cases": [
+        {
+          "case": "crash-before-effect-idempotent",
+          "applied_effects": 1
+        },
+        {
+          "case": "crash-after-effect-before-checkpoint-idempotent",
+          "applied_effects": 1
+        },
+        {
+          "case": "crash-after-checkpoint-idempotent",
+          "applied_effects": 1
+        }
+      ]
+    },
+    "transcript": {
+      "cases": 24,
+      "protocol_oracles_met": 24,
+      "by_kind": {
+        "effect_window": {
+          "cases": 6,
+          "protocol_oracles_met": 6
+        },
+        "false_conflict": {
+          "cases": 2,
+          "protocol_oracles_met": 2
+        },
+        "handoff": {
+          "cases": 4,
+          "protocol_oracles_met": 4
+        },
+        "isolation": {
+          "cases": 2,
+          "protocol_oracles_met": 2
+        },
+        "resume": {
+          "cases": 6,
+          "protocol_oracles_met": 6
+        },
+        "stale": {
+          "cases": 4,
+          "protocol_oracles_met": 4
+        }
+      },
+      "processes_launched": 80,
+      "duplicate_effect_cases": [
+        "crash-after-effect-before-checkpoint-ordinary"
+      ],
+      "unrelated_write_conflicts_observed": 2,
+      "idempotent_effect_window_cases": [
+        {
+          "case": "crash-before-effect-idempotent",
+          "applied_effects": 1
+        },
+        {
+          "case": "crash-after-effect-before-checkpoint-idempotent",
+          "applied_effects": 1
+        },
+        {
+          "case": "crash-after-checkpoint-idempotent",
+          "applied_effects": 1
+        }
+      ]
+    }
+  },
+  "volatile": {
+    "controls": 4,
+    "receipts": [
+      {
+        "case": "same-process-control",
+        "restart": false,
+        "all_protocol_checks_met": true,
+        "state_available_after_boundary": true,
+        "events": [
+          {
+            "op": "create",
+            "pid": 84975,
+            "receipt": null,
+            "view": {
+              "revision": 1,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 0,
+                "instance_id": "fixed-volatile:same-process-control",
+                "owner": null,
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "ready",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "op": "claim",
+            "pid": 84975,
+            "receipt": null,
+            "view": {
+              "revision": 2,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:same-process-control",
+                "owner": "worker-a",
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "running",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "op": "finish",
+            "pid": 84975,
+            "receipt": null,
+            "view": {
+              "revision": 4,
+              "scope": "team",
+              "state": {
+                "completed": [
+                  {
+                    "kind": "local",
+                    "name": "local-0",
+                    "receipt": {
+                      "step": "local-0"
+                    }
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1",
+                    "receipt": {
+                      "step": "local-1"
+                    }
+                  }
+                ],
+                "cursor": 2,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:same-process-control",
+                "owner": null,
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "done",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "final": true,
+            "pid": 84975,
+            "receipt": null,
+            "status": "ok",
+            "view": {
+              "revision": 4,
+              "scope": "team",
+              "state": {
+                "completed": [
+                  {
+                    "kind": "local",
+                    "name": "local-0",
+                    "receipt": {
+                      "step": "local-0"
+                    }
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1",
+                    "receipt": {
+                      "step": "local-1"
+                    }
+                  }
+                ],
+                "cursor": 2,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:same-process-control",
+                "owner": null,
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "done",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          }
+        ]
+      },
+      {
+        "case": "restart-after-claim",
+        "restart": true,
+        "all_protocol_checks_met": true,
+        "state_available_after_boundary": false,
+        "events": [
+          {
+            "op": "create",
+            "pid": 84976,
+            "receipt": null,
+            "view": {
+              "revision": 1,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 0,
+                "instance_id": "fixed-volatile:restart-after-claim",
+                "owner": null,
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "ready",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "op": "claim",
+            "pid": 84976,
+            "receipt": null,
+            "view": {
+              "revision": 2,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-claim",
+                "owner": "worker-a",
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "running",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "final": true,
+            "pid": 84976,
+            "receipt": null,
+            "status": "ok",
+            "view": {
+              "revision": 2,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-claim",
+                "owner": "worker-a",
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "running",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "error": "'task'",
+            "error_type": "TaskNotFoundError",
+            "final": true,
+            "pid": 84977,
+            "status": "error",
+            "view": null
+          }
+        ]
+      },
+      {
+        "case": "restart-after-local-checkpoint",
+        "restart": true,
+        "all_protocol_checks_met": true,
+        "state_available_after_boundary": false,
+        "events": [
+          {
+            "op": "create",
+            "pid": 84978,
+            "receipt": null,
+            "view": {
+              "revision": 1,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 0,
+                "instance_id": "fixed-volatile:restart-after-local-checkpoint",
+                "owner": null,
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "ready",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "op": "claim",
+            "pid": 84978,
+            "receipt": null,
+            "view": {
+              "revision": 2,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-local-checkpoint",
+                "owner": "worker-a",
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "running",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "op": "local",
+            "pid": 84978,
+            "receipt": null,
+            "view": {
+              "revision": 3,
+              "scope": "team",
+              "state": {
+                "completed": [
+                  {
+                    "kind": "local",
+                    "name": "local-0",
+                    "receipt": {
+                      "step": "local-0"
+                    }
+                  }
+                ],
+                "cursor": 1,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-local-checkpoint",
+                "owner": "worker-a",
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "running",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "final": true,
+            "pid": 84978,
+            "receipt": null,
+            "status": "ok",
+            "view": {
+              "revision": 3,
+              "scope": "team",
+              "state": {
+                "completed": [
+                  {
+                    "kind": "local",
+                    "name": "local-0",
+                    "receipt": {
+                      "step": "local-0"
+                    }
+                  }
+                ],
+                "cursor": 1,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-local-checkpoint",
+                "owner": "worker-a",
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "running",
+                "steps": [
+                  {
+                    "kind": "local",
+                    "name": "local-0"
+                  },
+                  {
+                    "kind": "local",
+                    "name": "local-1"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "error": "'task'",
+            "error_type": "TaskNotFoundError",
+            "final": true,
+            "pid": 84979,
+            "status": "error",
+            "view": null
+          }
+        ]
+      },
+      {
+        "case": "restart-after-effect-preparation",
+        "restart": true,
+        "all_protocol_checks_met": true,
+        "state_available_after_boundary": false,
+        "events": [
+          {
+            "op": "create",
+            "pid": 84980,
+            "receipt": null,
+            "view": {
+              "revision": 1,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 0,
+                "instance_id": "fixed-volatile:restart-after-effect-preparation",
+                "owner": null,
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "ready",
+                "steps": [
+                  {
+                    "kind": "external",
+                    "name": "publish"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "op": "claim",
+            "pid": 84980,
+            "receipt": null,
+            "view": {
+              "revision": 2,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-effect-preparation",
+                "owner": "worker-a",
+                "pending_effect": null,
+                "schema": "attachable-memory-workflow-v1",
+                "status": "running",
+                "steps": [
+                  {
+                    "kind": "external",
+                    "name": "publish"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "op": "prepare",
+            "pid": 84980,
+            "receipt": null,
+            "view": {
+              "revision": 3,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-effect-preparation",
+                "owner": "worker-a",
+                "pending_effect": {
+                  "idempotency_key": "20f910af1c2a6b96af92f2b40fd05d7f6b7670376d322881df8ae4927cde03b9",
+                  "payload": {
+                    "scope": "team",
+                    "step": "publish",
+                    "task": "task"
+                  },
+                  "step": "publish"
+                },
+                "schema": "attachable-memory-workflow-v1",
+                "status": "effect_pending",
+                "steps": [
+                  {
+                    "kind": "external",
+                    "name": "publish"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "final": true,
+            "pid": 84980,
+            "receipt": null,
+            "status": "ok",
+            "view": {
+              "revision": 3,
+              "scope": "team",
+              "state": {
+                "completed": [],
+                "cursor": 0,
+                "epoch": 1,
+                "instance_id": "fixed-volatile:restart-after-effect-preparation",
+                "owner": "worker-a",
+                "pending_effect": {
+                  "idempotency_key": "20f910af1c2a6b96af92f2b40fd05d7f6b7670376d322881df8ae4927cde03b9",
+                  "payload": {
+                    "scope": "team",
+                    "step": "publish",
+                    "task": "task"
+                  },
+                  "step": "publish"
+                },
+                "schema": "attachable-memory-workflow-v1",
+                "status": "effect_pending",
+                "steps": [
+                  {
+                    "kind": "external",
+                    "name": "publish"
+                  }
+                ],
+                "task_id": "task"
+              },
+              "task_id": "task"
+            }
+          },
+          {
+            "error": "'task'",
+            "error_type": "TaskNotFoundError",
+            "final": true,
+            "pid": 84981,
+            "status": "error",
+            "view": null
+          }
+        ]
+      }
+    ]
+  },
+  "interpretation": [
+    "Durable scoped JSON/CAS resumes simulated work across actual process exits and file export.",
+    "A correctly synchronized append-only transcript can provide the same correctness guarantees here.",
+    "The nmem format adds a common portable facts/artifacts container; this study does not show workflow novelty over ordinary SQLite.",
+    "External effect plus checkpoint is not atomic: retry duplicates the effect without downstream idempotency.",
+    "Global revisions safely reject stale writes but also reject unaffected tasks after unrelated writes.",
+    "Fixed failure injections are functional tests, not estimates of real-world reliability or LLM capability."
+  ],
+  "all_declared_checks_met": true
+}

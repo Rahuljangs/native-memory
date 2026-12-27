@@ -8,6 +8,13 @@ the saved memory.
 This is an isolated extension experiment for Native Memory. It does not change
 the audited upstream repositories or their published results.
 
+The December 24 baseline is documented in [RESULTS.md](RESULTS.md). The newer
+selected-view, retrieval and workflow experiments have separate
+[exploration results](EXPLORATION_RESULTS.md) and
+[research directions](RESEARCH_DIRECTIONS.md). Those experiments must be judged
+from their own recorded protocols; the baseline measurements do not establish
+benefits for the new mechanisms.
+
 ## What the file contains
 
 `.nmem` is a versioned **SQLite application file**, with four tables:
@@ -15,8 +22,11 @@ the audited upstream repositories or their published results.
 - `records`: active JSON facts, source labels, scopes, and record revisions.
 - `history`: previous writes and logical deletions.
 - `state`: the current global revision.
-- `artifacts`: optional model-specific **Safetensors** payloads stored as BLOBs,
-  with model/prompt/revision bindings and payload checksums.
+- `artifacts`: optional derived payloads stored as BLOBs. The native hosts use
+  model-specific **Safetensors**, with model/prompt bindings and payload checksums.
+  The advice-lifecycle check also stores derived decisions as JSON bytes. Legacy
+  artifacts bind the global revision; tagged view artifacts bind selected record
+  dependencies.
 
 The file extension is a convention, not a new tensor encoding. SQLite provides
 transactions and incremental writes; Safetensors encodes numerical arrays.
@@ -56,10 +66,15 @@ Transformers/PyTorch, vLLM, SGLang, llama.cpp, or remote-API native adapter has
 been implemented or tested here. A closed text API can receive portable facts
 through messages/tools, but this does not grant access to its internal tensors.
 
-Every active record in a scope enters the model prefix. There is **no retrieval
-index, learned memory layer, automatic conversation extraction, or unlimited
-context**. The file is persistent; its selected tensors still occupy working
-memory when used. Model weights remain unchanged and are not in the file.
+`NativeMemoryHost` includes every active record in one scope. The newer
+`ViewMemoryHost` can include explicit keys, and `BM25Retriever` supplies a small
+lexical selection baseline. There is no persistent retrieval index, learned
+memory layer, automatic conversation extraction or unlimited context. The file
+is persistent; its selected tensors still occupy working memory when used.
+Model weights remain unchanged and are not in the file.
+
+`TaskWorkflow` is a separate, CPU-only checkpoint state machine over the same
+records. It does not call a model or execute tools by itself.
 
 ## Install and run
 
@@ -103,7 +118,7 @@ python -m attachable_memory --file demo.nmem ask \
   "What is my launch word? Reply with only the word." --model /path/to/local/model
 ```
 
-Run the fixed real-model suite into a **new** output directory:
+Run the original fixed real-model suite into a **new** output directory:
 
 ```bash
 python -u experiments/run_poc.py \
@@ -119,7 +134,7 @@ MLX. Historical JSON receipts are under `runs/2026-12-24-v2/`; generated memory
 files and machine-local configuration are excluded from Git. See `RESULTS.md`
 and `runs/EXPORT.json` for the measurements and path-normalization record.
 
-## Host integration
+## Original host integration
 
 ```python
 from attachable_memory import MemoryFile
@@ -143,17 +158,197 @@ These writes are explicit host/user actions. A chat application could expose
 `put` and `delete` as model tools with its own authorization and fact-validation
 policy. This PoC does not automatically trust a model-generated memory update.
 
+The December 27 suite uses [exploration-models.example.json](exploration-models.example.json)
+for Tacit-4B and Qwen3-14B. Its [results and reproduction commands](EXPLORATION_RESULTS.md)
+include the fixed primary run, an explicitly post-observation Qwen retrieval
+replication, the CPU handoff study and an independent receipt verifier.
+
+## Selected views and dependency-bound caches
+
+`build_view` captures selected records, their source labels and record revisions
+in one database snapshot. Its prompt content excludes the global database
+revision, so unrelated writes need not change that prefix. `keys=None` selects
+the whole scope, `keys=[]` selects nothing, and named missing keys are represented
+explicitly. A whole-scope view also depends on changes to that scope's membership.
+
+This example needs only the standard library and the installed package:
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from attachable_memory import MemoryFile
+from attachable_memory.views import build_view
+
+with TemporaryDirectory() as directory:
+    with MemoryFile(Path(directory) / "views.nmem") as memory:
+        memory.put("launch_word", "cobalt", source="user")
+        memory.put("base_city", "Porto", source="profile")
+        first = build_view(memory, keys=["launch_word", "missing_key"])
+
+        memory.put("base_city", "Rome", source="profile correction")
+        second = build_view(memory, keys=["launch_word", "missing_key"])
+        assert first.digest == second.digest
+        assert second.revision > first.revision
+        assert second.missing_keys == ["missing_key"]
+
+        assumed = build_view(memory, keys=["launch_word"],
+                             overrides={"launch_word": "violet"})
+        assert assumed.ephemeral
+        assert "cobalt" not in assumed.text
+        print(assumed.text)
+```
+
+The original value remains in the view's audit dependencies, outside the active
+hypothetical prompt. Overrides cannot introduce keys outside an explicit
+selection. They never update stored facts and never admit a compiled artifact.
+This representation differs from the original host's retained baseline format.
+
+With the native dependencies installed and `models.local.json` configured, the
+same view can back fresh, disk or RAM inference:
+
+```python
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from attachable_memory import MemoryFile
+from attachable_memory.views import ViewMemoryHost
+from contextloft.mlx_backend import MLXBackend
+
+config = json.loads(Path("models.local.json").read_text())
+host = ViewMemoryHost(MLXBackend(config["models"][0]["path"]))
+with TemporaryDirectory() as directory:
+    with MemoryFile(Path(directory) / "native-views.nmem") as memory:
+        memory.put("launch_word", "cobalt", source="user")
+        memory.put("base_city", "Porto", source="profile")
+        question = "What is my launch word? Reply with only the word."
+        first = host.ask(memory, question, keys=["launch_word"], mode="disk")
+        memory.put("base_city", "Rome", source="profile correction")
+        second = host.ask(memory, question, keys=["launch_word"], mode="disk")
+        print(first.cache_source, second.cache_source, second.text)
+        print(second.to_dict()["citations"])
+```
+
+This demonstrates the API; model answer correctness still needs evaluation.
+`mode="fresh"` recomputes the selected prefix. `mode="disk"` restores or compiles
+it in the file. `mode="hot"` uses cloned process-local native states. All three
+use the same selected prefix and numerical operation boundaries.
+
+By default, view artifacts retain at most eight entries and 256 MiB of live
+payload plus metadata; hot retention allows four entries and 128 MiB of backend
+state. Constructor options `artifact_max_entries`, `artifact_max_bytes`,
+`hot_max_entries` and `hot_max_bytes` change those bounds. Disk admission evicts
+oldest inserted view artifacts; hot admission uses least recently used order.
+An oversized prefix can still run but returns `compiled_unstored` or
+`ram_unstored`, with `artifact_admitted=False`. These limits exclude active
+inference, weights, temporary copies, legacy artifacts and SQLite allocated/free
+pages. They are not total-memory or filesystem-size guarantees.
+
+## Lexical retrieval over records
+
+`BM25Retriever` ranks the current records in one scope using key, value and
+source text. It rebuilds lexical statistics on every query. Ties are resolved by
+key order; a query without positive term overlap returns an empty selection.
+There is no answer oracle, embedding model or hidden source routing.
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from attachable_memory import MemoryFile
+from attachable_memory.views import BM25Retriever, build_view
+
+with TemporaryDirectory() as directory:
+    with MemoryFile(Path(directory) / "retrieval.nmem") as memory:
+        memory.put("shipping_day", "Deliveries leave each Thursday.",
+                   source="operations handbook")
+        memory.put("build_tool", "The build uses Make.", source="developer guide")
+        retriever = BM25Retriever(memory)
+        ranked = retriever.rank("shipping deliveries", k=1)
+        keys = [hit["key"] for hit in ranked]
+        view = build_view(memory, keys=keys)
+        print(ranked)  # Key, source, scope, revisions and lexical score.
+        print(view.text)
+        # With a configured native host:
+        # answer = host.ask(memory, "When do deliveries leave?", keys=keys)
+```
+
+`select(query, k)` returns only the ranked keys. `rank(query, k)` also returns
+source metadata and the retrieval snapshot revision. Each host request captures
+a new selected-record snapshot; retrieval and generation are not one atomic
+operation across concurrent writes. The host's answer identifies the revision
+actually used. Applications needing a single retrieval/answer snapshot require
+additional orchestration. Citations identify supplied records, not verified
+support for every generated claim.
+
+## Durable workflow checkpoints and handoff
+
+`TaskWorkflow` stores a typed task record in a dedicated scope, with ordered
+steps, an owner label, a handoff epoch and completion receipts. This runnable
+example closes the first connection before another worker resumes. No model or
+external service is involved. See [HANDOFF.md](HANDOFF.md) for the separate
+restart/handoff experiment, durable-log baseline and effect-retry limits:
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from attachable_memory import MemoryFile
+from attachable_memory.workflow import TaskWorkflow
+
+with TemporaryDirectory() as directory:
+    path = Path(directory) / "workflow.nmem"
+    with MemoryFile(path) as memory:
+        workflow = TaskWorkflow(memory, scope="tasks")
+        task = workflow.create("report", [
+            {"name": "collect", "kind": "local"},
+            {"name": "summarize", "kind": "local"},
+        ])
+        task = workflow.claim(task, "worker-a")
+        task = workflow.complete_local(task, "worker-a", "collect",
+                                       {"records": ["example evidence"]})
+        task = workflow.handoff(task, "worker-a", "worker-b")
+
+    with MemoryFile(path) as memory:
+        workflow = TaskWorkflow(memory, scope="tasks")
+        task = workflow.read("report")
+        assert task.state["owner"] == "worker-b"
+        assert task.state["cursor"] == 1
+        task = workflow.complete_local(task, "worker-b", "summarize",
+                                       {"summary": "One example record."})
+        assert task.state["status"] == "done"
+```
+
+Every transition uses `MemoryFile.compare_and_put(..., expected_revision=...)`
+inside a write transaction. Stale transitions raise `StaleRevisionError`.
+The comparison uses the **global** revision, so an unrelated fact or scope
+update can also cause a safe false conflict. Re-read and validate the current
+task before retrying. Worker names and epochs prevent mistaken stale callers;
+they are not authentication or authorization credentials.
+
+For a step with `kind="external"`, `prepare_effect` records its payload and a
+stable idempotency key. The application then performs the effect and calls
+`acknowledge_effect` with a matching receipt. Those are separate transactions:
+a crash after the external action but before its checkpoint can cause a retry.
+Only a downstream service honoring that idempotency key can deduplicate the
+effect. The state machine does not provide exactly-once external execution,
+and local work can also repeat if a crash precedes its checkpoint.
+
 ## Updates and consistency
 
-- Every mutation advances the global revision and invalidates all stored
-  tensor artifacts. The next query recompiles. Selective invalidation is future
-  work; the current conservative behavior is deliberate.
-- Cache keys include backend identity, the exact prefix token sequence, scope,
-  and snapshot digest/revision. Cache state is saved before query generation.
+- Every mutation advances the global revision. `NativeMemoryHost` artifacts
+  still invalidate on every mutation, preserving the original behavior.
+  `ViewMemoryHost` artifacts survive only while their selected dependencies
+  match. A selected record's edit, deletion or reinsertion invalidates its view;
+  adding a requested missing key also invalidates it. Changes elsewhere can
+  preserve explicit-key artifacts. Whole-scope views depend on all changes in
+  that scope, including membership changes, but not on other scopes.
+- Cache keys include backend identity, the exact prefix token sequence and
+  either the original snapshot binding or the selected dependency binding.
+  Cache state is saved before query generation.
   RAM hits clone the prefix, so answers do not contaminate the shared state.
-- An answer reflects the revision returned with it. A concurrent change during
-  compilation raises `StaleRevisionError`; the caller can retry. This is snapshot
-  consistency, not a promise that facts cannot change during inference.
+- An answer reflects the snapshot revision returned with it. A concurrent
+  dependency change during view compilation raises `StaleRevisionError`;
+  unrelated writes can still permit admission. The original host checks the
+  global revision instead. This is snapshot consistency, not a promise that
+  facts cannot change during inference.
 - Temporary overrides retain provenance and never commit facts or tensors.
 - Scopes are namespaces, **not authorization boundaries**. The host controls file
   access. Prompt instructions are not a proven injection defense.
@@ -177,7 +372,10 @@ arbitrary frozen models understanding a new tensor file without training.
 
 The next research question is whether evolving memory can remain accurate and
 economical across model switches, corrections, deletions, and changed
-assumptions. Potential contributions include selective rebuilding or a measured
-translation capability beyond existing baselines. The current small PoC does
-not establish novelty, broad generalization, improved reasoning, or publication
-readiness.
+assumptions. Selected dependency binding, lexical retrieval and durable task
+checkpoints are now implemented as separate experimental paths; their value
+must be measured against strong caching, retrieval and durable-log baselines.
+Learned cache translation remains separate research. These small PoCs do not
+establish novelty, broad generalization, improved reasoning or publication
+readiness. See the separate [exploration results](EXPLORATION_RESULTS.md) and
+[research directions](RESEARCH_DIRECTIONS.md) for the evaluation and next steps.

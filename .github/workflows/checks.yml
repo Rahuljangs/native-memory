@@ -21,3 +21,6 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -S -m unittest discover -s tests -v
+      - name: Verify recorded exploration evidence
+        working-directory: attachable-memory-poc
+        run: python -S experiments/verify_exploration.py --output /tmp/nmem-recorded-analysis.json

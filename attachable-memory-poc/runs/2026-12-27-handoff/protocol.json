@@ -1,0 +1,380 @@
+{
+  "schema": "handoff-study-v1",
+  "declared_date": "2026-12-27",
+  "source_sha256": {
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10",
+    "src/attachable_memory/workflow.py": "2f16d916688b8ab2d55fa3bbff6cdbe306b810040e9871979c4b469b491601ed",
+    "experiments/run_handoff.py": "23ad14c6a4fba9ef111a9e2a0ef68ef691abbdb090ef3153e1d383bd9b26fbed"
+  },
+  "cpu_only": true,
+  "llm_calls": 0,
+  "durable_arms": [
+    "nmem",
+    "transcript"
+  ],
+  "scenario_count_per_durable_arm": 24,
+  "scenarios": [
+    {
+      "id": "resume-local-claim",
+      "kind": "resume",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        }
+      ],
+      "prefix": [],
+      "expected": "New process resumes remaining steps, or does no work if already complete"
+    },
+    {
+      "id": "resume-local-checkpoint",
+      "kind": "resume",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "local-1",
+          "kind": "local"
+        },
+        {
+          "name": "local-2",
+          "kind": "local"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "local"
+        }
+      ],
+      "expected": "New process resumes remaining steps, or does no work if already complete"
+    },
+    {
+      "id": "resume-prepared-effect",
+      "kind": "resume",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "publish",
+          "kind": "external"
+        },
+        {
+          "name": "finalize",
+          "kind": "local"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "local"
+        },
+        {
+          "op": "prepare"
+        }
+      ],
+      "expected": "New process resumes remaining steps, or does no work if already complete"
+    },
+    {
+      "id": "resume-acknowledged-effect",
+      "kind": "resume",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "publish",
+          "kind": "external"
+        },
+        {
+          "name": "finalize",
+          "kind": "local"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "local"
+        },
+        {
+          "op": "prepare"
+        },
+        {
+          "op": "effect"
+        },
+        {
+          "op": "ack"
+        }
+      ],
+      "expected": "New process resumes remaining steps, or does no work if already complete"
+    },
+    {
+      "id": "resume-between-two-effects",
+      "kind": "resume",
+      "steps": [
+        {
+          "name": "publish",
+          "kind": "external"
+        },
+        {
+          "name": "publish-second",
+          "kind": "external"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "prepare"
+        },
+        {
+          "op": "effect"
+        },
+        {
+          "op": "ack"
+        }
+      ],
+      "expected": "New process resumes remaining steps, or does no work if already complete"
+    },
+    {
+      "id": "resume-already-complete",
+      "kind": "resume",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "local-1",
+          "kind": "local"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "finish"
+        }
+      ],
+      "expected": "New process resumes remaining steps, or does no work if already complete"
+    },
+    {
+      "id": "handoff-before-local",
+      "kind": "handoff",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "local-1",
+          "kind": "local"
+        }
+      ],
+      "prefix": [],
+      "expected": "Exported copy resumes as worker-b; source task state is unchanged"
+    },
+    {
+      "id": "handoff-after-local",
+      "kind": "handoff",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "local-1",
+          "kind": "local"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "local"
+        }
+      ],
+      "expected": "Exported copy resumes as worker-b; source task state is unchanged"
+    },
+    {
+      "id": "handoff-pending-effect",
+      "kind": "handoff",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "publish",
+          "kind": "external"
+        },
+        {
+          "name": "finalize",
+          "kind": "local"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "local"
+        },
+        {
+          "op": "prepare"
+        }
+      ],
+      "expected": "Exported copy resumes as worker-b; source task state is unchanged"
+    },
+    {
+      "id": "handoff-after-effect",
+      "kind": "handoff",
+      "steps": [
+        {
+          "name": "local-0",
+          "kind": "local"
+        },
+        {
+          "name": "publish",
+          "kind": "external"
+        },
+        {
+          "name": "finalize",
+          "kind": "local"
+        }
+      ],
+      "prefix": [
+        {
+          "op": "local"
+        },
+        {
+          "op": "prepare"
+        },
+        {
+          "op": "effect"
+        },
+        {
+          "op": "ack"
+        }
+      ],
+      "expected": "Exported copy resumes as worker-b; source task state is unchanged"
+    },
+    {
+      "id": "stale-claim",
+      "kind": "stale",
+      "transition": "claim",
+      "expected": "A transition submitted with the superseded revision is rejected without lost state"
+    },
+    {
+      "id": "stale-local-checkpoint",
+      "kind": "stale",
+      "transition": "local-checkpoint",
+      "expected": "A transition submitted with the superseded revision is rejected without lost state"
+    },
+    {
+      "id": "stale-handoff",
+      "kind": "stale",
+      "transition": "handoff",
+      "expected": "A transition submitted with the superseded revision is rejected without lost state"
+    },
+    {
+      "id": "stale-effect-acknowledgement",
+      "kind": "stale",
+      "transition": "effect-acknowledgement",
+      "expected": "A transition submitted with the superseded revision is rejected without lost state"
+    },
+    {
+      "id": "crash-before-effect-ordinary",
+      "kind": "effect_window",
+      "window": "before-effect",
+      "idempotent": false,
+      "expected_effects": 1,
+      "expected": "Checkpointed task completes; external effects follow stated failure-window oracle"
+    },
+    {
+      "id": "crash-before-effect-idempotent",
+      "kind": "effect_window",
+      "window": "before-effect",
+      "idempotent": true,
+      "expected_effects": 1,
+      "expected": "Checkpointed task completes; external effects follow stated failure-window oracle"
+    },
+    {
+      "id": "crash-after-effect-before-checkpoint-ordinary",
+      "kind": "effect_window",
+      "window": "after-effect-before-checkpoint",
+      "idempotent": false,
+      "expected_effects": 2,
+      "expected": "Checkpointed task completes; external effects follow stated failure-window oracle"
+    },
+    {
+      "id": "crash-after-effect-before-checkpoint-idempotent",
+      "kind": "effect_window",
+      "window": "after-effect-before-checkpoint",
+      "idempotent": true,
+      "expected_effects": 1,
+      "expected": "Checkpointed task completes; external effects follow stated failure-window oracle"
+    },
+    {
+      "id": "crash-after-checkpoint-ordinary",
+      "kind": "effect_window",
+      "window": "after-checkpoint",
+      "idempotent": false,
+      "expected_effects": 1,
+      "expected": "Checkpointed task completes; external effects follow stated failure-window oracle"
+    },
+    {
+      "id": "crash-after-checkpoint-idempotent",
+      "kind": "effect_window",
+      "window": "after-checkpoint",
+      "idempotent": true,
+      "expected_effects": 1,
+      "expected": "Checkpointed task completes; external effects follow stated failure-window oracle"
+    },
+    {
+      "id": "false-conflict-unrelated-task",
+      "kind": "false_conflict",
+      "variation": "unrelated-task",
+      "expected": "Global CAS rejects unchanged task view after unrelated write; refreshing permits progress"
+    },
+    {
+      "id": "false-conflict-other-scope",
+      "kind": "false_conflict",
+      "variation": "other-scope",
+      "expected": "Global CAS rejects unchanged task view after unrelated write; refreshing permits progress"
+    },
+    {
+      "id": "isolation-same-id-other-scope",
+      "kind": "isolation",
+      "variation": "same-id-other-scope",
+      "expected": "Tasks retain distinct ownership/progress; completing one does not alter the other"
+    },
+    {
+      "id": "isolation-different-id-same-scope",
+      "kind": "isolation",
+      "variation": "different-id-same-scope",
+      "expected": "Tasks retain distinct ownership/progress; completing one does not alter the other"
+    }
+  ],
+  "volatile_controls": [
+    "same-process-control",
+    "restart-after-claim",
+    "restart-after-local-checkpoint",
+    "restart-after-effect-preparation"
+  ],
+  "baseline": "Append-only JSONL with whole-state replay, flock, fsync and the identical global CAS/state machine",
+  "failure_injection": "os._exit(73) after committed prepare, after committed local effect before checkpoint, or after committed checkpoint",
+  "external_service": "Separate fsynced local JSONL sink; idempotency on/off is downstream behavior, not a database guarantee",
+  "measures": [
+    "ordered completion",
+    "state continuity",
+    "stale rejection",
+    "unchanged export source",
+    "number of applied external effects",
+    "global false conflicts",
+    "scope isolation"
+  ],
+  "excluded": [
+    "LLM reasoning",
+    "production agents",
+    "distributed hosts",
+    "power failure",
+    "mid-transaction corruption",
+    "performance benchmarking",
+    "security authorization"
+  ],
+  "stopping_rule": "Run every declared case once for both durable arms and all volatile controls; keep negative outcomes"
+}
