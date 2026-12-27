@@ -24,3 +24,6 @@ jobs:
       - name: Verify recorded exploration evidence
         working-directory: attachable-memory-poc
         run: python -S experiments/verify_exploration.py --output /tmp/nmem-recorded-analysis.json
+      - name: Procedure transfer fixture checks
+        working-directory: attachable-memory-poc
+        run: python -S -m unittest discover -s transfer-study -p test_fixtures.py -v

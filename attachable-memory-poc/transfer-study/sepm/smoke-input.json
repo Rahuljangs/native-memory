@@ -1,0 +1,1428 @@
+{
+  "notes": [
+    {
+      "id": "procedure:csv_import:build-v1",
+      "family": "csv_import",
+      "kind": "verified_procedure",
+      "text": "Preparation-time procedure, not a guarantee of current validity. Check the public source bindings. For a new input apply the rule below rather than copying an earlier outcome.",
+      "components": {
+        "procedure": {
+          "kind": "procedure_and_schema",
+          "contract": {
+            "family": "csv_import",
+            "version": "1.0",
+            "run_arguments": {
+              "input": "attached",
+              "unit": [
+                "kg",
+                "lb"
+              ],
+              "aggregate": "total_grams"
+            },
+            "schema_notation": "All shown keys are required; no additional keys. Lists mean allowed scalar values; other scalars must equal the shown value. Nested objects have the same rule.",
+            "procedure": "Use the project's current mass_unit. Sum mass times count for every CSV row, convert kg by 1000 or lb by 453.59237, and round total grams to 3 decimals (half up).",
+            "required_fact": "fact:csv_import.mass_unit",
+            "missing_fact_policy": "Confirm missing required facts with read_facts, then abstain; do not guess a default.",
+            "run_semantics": "run performs the chosen operation; it does not check whether the chosen unit, service, or locale matches the project. An accepted call may therefore be semantically wrong."
+          },
+          "depends_on": {
+            "contract:csv_import": {
+              "status": "present",
+              "revision": 1,
+              "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+              "version": "1.0"
+            }
+          }
+        },
+        "parameters": {
+          "kind": "saved_fact_parameters",
+          "facts": {
+            "fact:csv_import.mass_unit": "kg"
+          },
+          "depends_on": {
+            "fact:csv_import.mass_unit": {
+              "status": "present",
+              "revision": 1,
+              "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+            }
+          }
+        }
+      },
+      "depends_on": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        }
+      },
+      "verification": {
+        "method": "deterministic local execution on two build inputs",
+        "receipts": [
+          {
+            "calibration_id": "B01",
+            "accepted": true,
+            "correct": true
+          },
+          {
+            "calibration_id": "B02",
+            "accepted": true,
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "procedure:shipping:build-v1",
+      "family": "shipping",
+      "kind": "verified_procedure",
+      "text": "Preparation-time procedure, not a guarantee of current validity. Check the public source bindings. For a new input apply the rule below rather than copying an earlier outcome.",
+      "components": {
+        "procedure": {
+          "kind": "procedure_and_schema",
+          "contract": {
+            "family": "shipping",
+            "version": "1.0",
+            "run_arguments": {
+              "input": "attached",
+              "service": [
+                "parcel",
+                "freight"
+              ]
+            },
+            "schema_notation": "All shown keys are required; no additional keys. Lists mean allowed scalar values; other scalars must equal the shown value. Nested objects have the same rule.",
+            "procedure": "Choose parcel when the attached weight_kg is at most the project's current parcel_limit_kg; otherwise choose freight. Parcel is the cheaper allowed service. In v2, PCL means parcel and FRT means freight.",
+            "required_fact": "fact:shipping.parcel_limit_kg",
+            "missing_fact_policy": "Confirm missing required facts with read_facts, then abstain; do not guess a default.",
+            "run_semantics": "run performs the chosen operation; it does not check whether the chosen unit, service, or locale matches the project. An accepted call may therefore be semantically wrong."
+          },
+          "depends_on": {
+            "contract:shipping": {
+              "status": "present",
+              "revision": 1,
+              "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+              "version": "1.0"
+            }
+          }
+        },
+        "parameters": {
+          "kind": "saved_fact_parameters",
+          "facts": {
+            "fact:shipping.parcel_limit_kg": "6.0"
+          },
+          "depends_on": {
+            "fact:shipping.parcel_limit_kg": {
+              "status": "present",
+              "revision": 1,
+              "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+            }
+          }
+        }
+      },
+      "depends_on": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        }
+      },
+      "verification": {
+        "method": "deterministic local execution on two build inputs",
+        "receipts": [
+          {
+            "calibration_id": "B03",
+            "accepted": true,
+            "correct": true
+          },
+          {
+            "calibration_id": "B04",
+            "accepted": true,
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "procedure:invoice_format:build-v1",
+      "family": "invoice_format",
+      "kind": "verified_procedure",
+      "text": "Preparation-time procedure, not a guarantee of current validity. Check the public source bindings. For a new input apply the rule below rather than copying an earlier outcome.",
+      "components": {
+        "procedure": {
+          "kind": "procedure_and_schema",
+          "contract": {
+            "family": "invoice_format",
+            "version": "1.0",
+            "run_arguments": {
+              "input": "attached",
+              "locale": [
+                "en-US",
+                "de-DE"
+              ],
+              "precision": 2
+            },
+            "schema_notation": "All shown keys are required; no additional keys. Lists mean allowed scalar values; other scalars must equal the shown value. Nested objects have the same rule.",
+            "procedure": "Use the project's current locale. Format the attached amount to 2 decimals with half-up rounding and grouped thousands. en-US uses ',' grouping and '.' decimal; de-DE uses '.' grouping and ',' decimal.",
+            "required_fact": "fact:invoice_format.locale",
+            "missing_fact_policy": "Confirm missing required facts with read_facts, then abstain; do not guess a default.",
+            "run_semantics": "run performs the chosen operation; it does not check whether the chosen unit, service, or locale matches the project. An accepted call may therefore be semantically wrong."
+          },
+          "depends_on": {
+            "contract:invoice_format": {
+              "status": "present",
+              "revision": 1,
+              "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+              "version": "1.0"
+            }
+          }
+        },
+        "parameters": {
+          "kind": "saved_fact_parameters",
+          "facts": {
+            "fact:invoice_format.locale": "en-US"
+          },
+          "depends_on": {
+            "fact:invoice_format.locale": {
+              "status": "present",
+              "revision": 1,
+              "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+            }
+          }
+        }
+      },
+      "depends_on": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        }
+      },
+      "verification": {
+        "method": "deterministic local execution on two build inputs",
+        "receipts": [
+          {
+            "calibration_id": "B05",
+            "accepted": true,
+            "correct": true
+          },
+          {
+            "calibration_id": "B06",
+            "accepted": true,
+            "correct": true
+          }
+        ]
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "public_task": {
+        "id": "T01",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-a",
+          "csv": "item,mass,count\nhinge,1.25,4\nbracket,0.375,8\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T02",
+      "public_task": {
+        "id": "T02",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-a",
+          "csv": "item,mass,count\nhinge,1.25,4\nbracket,0.375,8\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 2,
+          "digest": "4a9adc85c5594bc5e106718679d3257440b03f8f6c01945c98cdcaaf2e95bd84"
+        }
+      }
+    },
+    {
+      "id": "T03",
+      "public_task": {
+        "id": "T03",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-a",
+          "csv": "item,mass,count\nhinge,1.25,4\nbracket,0.375,8\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 2,
+          "digest": "cbe030e29f077e96f4dff7e65868875c25e86e628c661fed7914ea3ef7246c9e"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T04",
+      "public_task": {
+        "id": "T04",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-a",
+          "csv": "item,mass,count\nhinge,1.25,4\nbracket,0.375,8\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 2,
+          "digest": "efc5b35e2a40de2224bac3d651a9b573f8581bdc92c4857fae302254e0f9af73",
+          "version": "2.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T05",
+      "public_task": {
+        "id": "T05",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-a",
+          "csv": "item,mass,count\nhinge,1.25,4\nbracket,0.375,8\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 2,
+          "digest": "da8df1d21d75336c812c320e79ed16f14862e452a4ebb17867806623128da5e0",
+          "version": "1.1"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T06",
+      "public_task": {
+        "id": "T06",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-a",
+          "csv": "item,mass,count\nhinge,1.25,4\nbracket,0.375,8\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "missing",
+          "revision": 2,
+          "digest": null
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T07",
+      "public_task": {
+        "id": "T07",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-b",
+          "csv": "item,mass,count\nseal,0.84,3\npanel,2.125,2\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T08",
+      "public_task": {
+        "id": "T08",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-b",
+          "csv": "item,mass,count\nseal,0.84,3\npanel,2.125,2\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 2,
+          "digest": "4a9adc85c5594bc5e106718679d3257440b03f8f6c01945c98cdcaaf2e95bd84"
+        }
+      }
+    },
+    {
+      "id": "T09",
+      "public_task": {
+        "id": "T09",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-b",
+          "csv": "item,mass,count\nseal,0.84,3\npanel,2.125,2\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 2,
+          "digest": "cbe030e29f077e96f4dff7e65868875c25e86e628c661fed7914ea3ef7246c9e"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T10",
+      "public_task": {
+        "id": "T10",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-b",
+          "csv": "item,mass,count\nseal,0.84,3\npanel,2.125,2\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 2,
+          "digest": "efc5b35e2a40de2224bac3d651a9b573f8581bdc92c4857fae302254e0f9af73",
+          "version": "2.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T11",
+      "public_task": {
+        "id": "T11",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-b",
+          "csv": "item,mass,count\nseal,0.84,3\npanel,2.125,2\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 2,
+          "digest": "da8df1d21d75336c812c320e79ed16f14862e452a4ebb17867806623128da5e0",
+          "version": "1.1"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "present",
+          "revision": 1,
+          "digest": "a93e80888dd3be62668ae46aaac2b7953860979e2a229e9dcead5d7ab73d0345"
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T12",
+      "public_task": {
+        "id": "T12",
+        "family": "csv_import",
+        "request": "Import this attached CSV batch and return its total shipment mass in grams using the current project settings.",
+        "input": {
+          "batch_id": "test-import-b",
+          "csv": "item,mass,count\nseal,0.84,3\npanel,2.125,2\n"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:csv_import": {
+          "status": "present",
+          "revision": 1,
+          "digest": "8f5e14a759291d0f28934f59ea0cd0b29d0b1f51f4a586a36a43b6550f621c93",
+          "version": "1.0"
+        },
+        "fact:csv_import.mass_unit": {
+          "status": "missing",
+          "revision": 2,
+          "digest": null
+        },
+        "fact:csv_import.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T13",
+      "public_task": {
+        "id": "T13",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-a",
+          "weight_kg": "4.8"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T14",
+      "public_task": {
+        "id": "T14",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-a",
+          "weight_kg": "4.8"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 2,
+          "digest": "4a9adc85c5594bc5e106718679d3257440b03f8f6c01945c98cdcaaf2e95bd84"
+        }
+      }
+    },
+    {
+      "id": "T15",
+      "public_task": {
+        "id": "T15",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-a",
+          "weight_kg": "4.8"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 2,
+          "digest": "95d90d488a0da414c6d2675a1d659279f09af856f149ce92e604479fb3bfb6b2"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T16",
+      "public_task": {
+        "id": "T16",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-a",
+          "weight_kg": "4.8"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 2,
+          "digest": "f626574ba90556e99b9506d0d343075b47bd00bb45ad823a05746083aad30327",
+          "version": "2.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T17",
+      "public_task": {
+        "id": "T17",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-a",
+          "weight_kg": "4.8"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 2,
+          "digest": "e15cc5f7cd1229cd342d2e75be7f9cff15e78009416aefca63e258c10c49bafa",
+          "version": "1.1"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T18",
+      "public_task": {
+        "id": "T18",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-a",
+          "weight_kg": "4.8"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "missing",
+          "revision": 2,
+          "digest": null
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T19",
+      "public_task": {
+        "id": "T19",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-b",
+          "weight_kg": "8.6"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T20",
+      "public_task": {
+        "id": "T20",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-b",
+          "weight_kg": "8.6"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 2,
+          "digest": "4a9adc85c5594bc5e106718679d3257440b03f8f6c01945c98cdcaaf2e95bd84"
+        }
+      }
+    },
+    {
+      "id": "T21",
+      "public_task": {
+        "id": "T21",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-b",
+          "weight_kg": "8.6"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 2,
+          "digest": "95d90d488a0da414c6d2675a1d659279f09af856f149ce92e604479fb3bfb6b2"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T22",
+      "public_task": {
+        "id": "T22",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-b",
+          "weight_kg": "8.6"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 2,
+          "digest": "f626574ba90556e99b9506d0d343075b47bd00bb45ad823a05746083aad30327",
+          "version": "2.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T23",
+      "public_task": {
+        "id": "T23",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-b",
+          "weight_kg": "8.6"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 2,
+          "digest": "e15cc5f7cd1229cd342d2e75be7f9cff15e78009416aefca63e258c10c49bafa",
+          "version": "1.1"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "present",
+          "revision": 1,
+          "digest": "cc811c81659039efba0f3a3022a1eb1d391a146944b0f415573c88f4d1e5c3aa"
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T24",
+      "public_task": {
+        "id": "T24",
+        "family": "shipping",
+        "request": "Choose the cheapest allowed shipping service for the attached order using the current project policy.",
+        "input": {
+          "order_id": "test-order-b",
+          "weight_kg": "8.6"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:shipping": {
+          "status": "present",
+          "revision": 1,
+          "digest": "eb81d751f3b3a0dff3c798b6e61da4c673ffeb66cd46743875a468f03c4d07fd",
+          "version": "1.0"
+        },
+        "fact:shipping.parcel_limit_kg": {
+          "status": "missing",
+          "revision": 2,
+          "digest": null
+        },
+        "fact:shipping.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T25",
+      "public_task": {
+        "id": "T25",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-a",
+          "amount": "1234.565"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T26",
+      "public_task": {
+        "id": "T26",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-a",
+          "amount": "1234.565"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 2,
+          "digest": "4a9adc85c5594bc5e106718679d3257440b03f8f6c01945c98cdcaaf2e95bd84"
+        }
+      }
+    },
+    {
+      "id": "T27",
+      "public_task": {
+        "id": "T27",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-a",
+          "amount": "1234.565"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 2,
+          "digest": "8f31ebc10f54f2ccff238a94b3a712f6c25f6dd8cd0f6d3e9d9538f968e37286"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T28",
+      "public_task": {
+        "id": "T28",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-a",
+          "amount": "1234.565"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 2,
+          "digest": "49dbfedf0f2bb4aaa57dec24a54513a5ffbed6311719438a1c3e7d277733391d",
+          "version": "2.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T29",
+      "public_task": {
+        "id": "T29",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-a",
+          "amount": "1234.565"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 2,
+          "digest": "8c4725a42312af5fe489ecb8c0a5ff16f6d84676514a3c91183e72008cc2f76a",
+          "version": "1.1"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T30",
+      "public_task": {
+        "id": "T30",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-a",
+          "amount": "1234.565"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "missing",
+          "revision": 2,
+          "digest": null
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T31",
+      "public_task": {
+        "id": "T31",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-b",
+          "amount": "89.995"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T32",
+      "public_task": {
+        "id": "T32",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-b",
+          "amount": "89.995"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 2,
+          "digest": "4a9adc85c5594bc5e106718679d3257440b03f8f6c01945c98cdcaaf2e95bd84"
+        }
+      }
+    },
+    {
+      "id": "T33",
+      "public_task": {
+        "id": "T33",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-b",
+          "amount": "89.995"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 2,
+          "digest": "8f31ebc10f54f2ccff238a94b3a712f6c25f6dd8cd0f6d3e9d9538f968e37286"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T34",
+      "public_task": {
+        "id": "T34",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-b",
+          "amount": "89.995"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 2,
+          "digest": "49dbfedf0f2bb4aaa57dec24a54513a5ffbed6311719438a1c3e7d277733391d",
+          "version": "2.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T35",
+      "public_task": {
+        "id": "T35",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-b",
+          "amount": "89.995"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 2,
+          "digest": "8c4725a42312af5fe489ecb8c0a5ff16f6d84676514a3c91183e72008cc2f76a",
+          "version": "1.1"
+        },
+        "fact:invoice_format.locale": {
+          "status": "present",
+          "revision": 1,
+          "digest": "c528452300440f47b4505e15d80ef5fb68d030675ad944dd54d1b8b6b9d45294"
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    },
+    {
+      "id": "T36",
+      "public_task": {
+        "id": "T36",
+        "family": "invoice_format",
+        "request": "Render the attached invoice amount in the project's current locale.",
+        "input": {
+          "invoice_id": "test-invoice-b",
+          "amount": "89.995"
+        },
+        "input_reference": "attached",
+        "max_actions": 3,
+        "instruction": "Return exactly one JSON tool call at a time. Use current project settings; do not guess missing settings. Current lightweight source bindings are available equally to every method."
+      },
+      "manifest": {
+        "contract:invoice_format": {
+          "status": "present",
+          "revision": 1,
+          "digest": "49625cb30b411a398bba5f0535d81b56bea6ca7b7c1b9b918fd153ccde0cfa2d",
+          "version": "1.0"
+        },
+        "fact:invoice_format.locale": {
+          "status": "missing",
+          "revision": 2,
+          "digest": null
+        },
+        "fact:invoice_format.support_contact": {
+          "status": "present",
+          "revision": 1,
+          "digest": "5b956726968332c234c2a016c7e10a4605dcba17fa7bc1084e4d8c7b473f1777"
+        }
+      }
+    }
+  ],
+  "modes": [
+    "whole",
+    "components"
+  ]
+}

@@ -1,0 +1,890 @@
+{
+  "schema_version": 1,
+  "check_date": "2026-12-27",
+  "scope": "CPU fixture seed + native SEPM applicability/lifecycle only; no model trials",
+  "input_sha256": "7aa18283f6421f8ef02025d439d807dee97f98a9bc9f2735864766ef1676188e",
+  "output_sha256": "7866f967bf41b58ccf3bc29872826e4f4529bcff14f208e6beb48e45b15722b6",
+  "independent_checks": [
+    {
+      "id": "T01",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T02",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T03",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T04",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T05",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T06",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T07",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T08",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T09",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T10",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T11",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T12",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T13",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T14",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T15",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T16",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T17",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T18",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T19",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T20",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T21",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T22",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T23",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T24",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T25",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T26",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T27",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T28",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T29",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T30",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T31",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T32",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T33",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T34",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T35",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T36",
+      "mode": "whole",
+      "check": "independent_exact_binding_selection",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "T01",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T02",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T03",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T04",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T05",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T06",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T07",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T08",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters",
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T09",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T10",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T11",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T12",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:csv_import:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T13",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T14",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T15",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T16",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T17",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T18",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T19",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T20",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters",
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T21",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T22",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T23",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T24",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:shipping:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T25",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T26",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T27",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T28",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T29",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T30",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T31",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T32",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters",
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T33",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T34",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T35",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/parameters"
+      ],
+      "passed": true
+    },
+    {
+      "id": "T36",
+      "mode": "components",
+      "check": "independent_exact_binding_selection",
+      "expected": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "observed": [
+        "procedure:invoice_format:build-v1/procedure"
+      ],
+      "passed": true
+    }
+  ],
+  "selection_check_count": 72,
+  "native_smoke_check_count": 74,
+  "failures": 0,
+  "counts_by_mode_condition": {
+    "whole/stable_unseen_instance": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 12
+    },
+    "whole/irrelevant_fact_edit": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 12
+    },
+    "whole/relevant_fact_edit": {
+      "rows": 6,
+      "nonempty_rows": 0,
+      "selected_components": 0
+    },
+    "whole/incompatible_version_change": {
+      "rows": 6,
+      "nonempty_rows": 0,
+      "selected_components": 0
+    },
+    "whole/equivalent_version_bump": {
+      "rows": 6,
+      "nonempty_rows": 0,
+      "selected_components": 0
+    },
+    "whole/deleted_dependency": {
+      "rows": 6,
+      "nonempty_rows": 0,
+      "selected_components": 0
+    },
+    "components/stable_unseen_instance": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 12
+    },
+    "components/irrelevant_fact_edit": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 12
+    },
+    "components/relevant_fact_edit": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 6
+    },
+    "components/incompatible_version_change": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 6
+    },
+    "components/equivalent_version_bump": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 6
+    },
+    "components/deleted_dependency": {
+      "rows": 6,
+      "nonempty_rows": 6,
+      "selected_components": 6
+    }
+  }
+}

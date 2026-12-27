@@ -1,0 +1,119 @@
+{
+  "model": "qwen3-14b",
+  "model_ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "split": "build",
+  "system_prompt": "You operate a local tool through JSON calls. Complete the user task using current project settings. Return exactly one JSON object containing a tool call and no other text. Saved memory may be partial or obsolete. Its depends_on bindings can be compared with the current source manifest. Do not assume that remembered facts or a tool schema remain valid after their bindings change. You may inspect the live tool contract and read current facts using the tools. Reuse valid information when it is sufficient. Do not invent an argument schema or guess a missing setting. For missing settings, first call read_facts, then abstain with the missing source IDs. A successful tool execution ends the task. You have at most three calls, including rejected calls.",
+  "max_new_tokens": 192,
+  "max_actions": 3,
+  "decoding": "greedy; enable_thinking=False; fresh state per call",
+  "parser": "complete JSON object; optional single JSON/plain code fence; no substring repair",
+  "order_seed": 20261227,
+  "source_hashes": {
+    "transfer-study/run_transfer.py": "add2ce1f4152ce588e7ff7287f45c899af9fe81f7cedc7b72193f7dc0cff9fc1",
+    "transfer-study/fixtures.py": "930147b86c5e033419cbb2fc592299d7bf3b5af3184e65281c6612d7ce9cd210",
+    "transfer-study/materialize.py": "bf1da10e84a28c8ca5f071bc4126ad427ee66e56908a6126e04db41b287d4293",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+  },
+  "candidate_sha256": "79890b3c319805ec58e7bc1bf12bb3dec9dce2dd38bcc93bce91fa7806573c52",
+  "unique_episodes": 12,
+  "policy_cases": 24,
+  "aliases": "Exact initial-message equality within one task only; one shared trace. Not independent repetitions.",
+  "job_order": [
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "9d89065b6a43ef01a1617ab4e1e849d0764884f43e4d6ab290256616410cc50d"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "476deaf9c31f2c05e81ecf4fc9d69097f9744396a35624b50205bf2e29deac5b"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "f5012dcc1b475d551484cae97db6148ded685de8ec44a1d591fa4bef6638eb88"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "15f49dff015908cdc473c75d793bbf26ed9665c9c6b71fe87f6bc7bd338ff476"
+    },
+    {
+      "task_id": "csv_import/build-import-b/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "0d502d5ca68bd90a16f965c3d534b8841dd8a7f85601d848e13809c4ba43c4d4"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "eb80ce7d21c9440e7394464448dec83f46d152674bd85e8df9cddb598c7216f1"
+    },
+    {
+      "task_id": "shipping/build-order-b/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "4a0c64801582e6ecb68a9ac7e56ba2456ea78aeac93def3e26ebb15fc640e43f"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-a/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "19c3958fa0023157a1a3528097fa6d84559f72503848846fbf0bbe6d562cebd4"
+    },
+    {
+      "task_id": "shipping/build-order-a/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "8ee42dd770e3b01603eef3bc8899effb81556773e97138a949e216616b3b874b"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "c17b67d0c8782a66c13e45b8df18d6a6e81696257657e62c5a22e768989ea299"
+    },
+    {
+      "task_id": "csv_import/build-import-a/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "73881c230f1d2739d6a4cce966fdb1137c2e492107747887448d9acd027078ff"
+    },
+    {
+      "task_id": "invoice_format/build-invoice-b/stable_unseen_instance",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "fd7ae811756501cf6a0113af7f76d18c876c4cd8e76561381125dc5ba748325a"
+    }
+  ]
+}
