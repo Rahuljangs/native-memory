@@ -19,6 +19,8 @@ from typing import Any
 
 APPLICATION_ID = 0x4E4D454D
 FORMAT_VERSION = 1
+VIEW_ARTIFACT_TYPE = "dependency-bound-view-v1"
+VIEW_DEPENDENCY_SCHEMA = "memory-view-dependencies-v1"
 
 
 class MemoryFormatError(ValueError):
@@ -53,7 +55,8 @@ def _name(value: str, label: str) -> str:
 class MemoryFile:
     """Open/create a .nmem file. Use one instance per thread; use export to copy live files.
 
-    All scopes share one revision and all mutations invalidate all artifacts.
+    All scopes share one revision. Mutations invalidate legacy artifacts;
+    dependency-bound view artifacts survive only while their inputs still match.
     Closed files use SQLite DELETE journals, so the .nmem file alone is portable.
     Existing empty/foreign SQLite files are rejected, never silently initialized.
     """
@@ -140,21 +143,109 @@ class MemoryFile:
 
     def _advance(self) -> int:
         self._conn.execute("UPDATE state SET revision=revision+1 WHERE id=1")
-        self._conn.execute("DELETE FROM artifacts")
         return self.revision
+
+    @staticmethod
+    def _view_keys(keys):
+        if keys is None:
+            return None
+        if isinstance(keys, (str, bytes)):
+            raise TypeError("keys must be a sequence of key names, not text")
+        result = list(keys)
+        for key in result:
+            _name(key, "view key")
+        return sorted(set(result))
+
+    def _view_dependencies(self, scope, keys):
+        """Read inside the caller's transaction. Missing-key revisions prevent ABA."""
+        rows = self._conn.execute(
+            "SELECT key,value,source,revision FROM records WHERE scope=? ORDER BY key",
+            (scope,)).fetchall()
+        selected = None if keys is None else set(keys)
+        records = [{"key": key, "value": json.loads(value), "source": source,
+                    "scope": scope, "record_revision": revision}
+                   for key, value, source, revision in rows
+                   if selected is None or key in selected]
+        present = {record["key"] for record in records}
+        missing = []
+        for key in ([] if keys is None else keys):
+            if key not in present:
+                revision = self._conn.execute(
+                    "SELECT COALESCE(MAX(revision),0) FROM history WHERE scope=? AND key=?",
+                    (scope, key)).fetchone()[0]
+                missing.append({"key": key, "last_revision": revision})
+        scope_revision = None
+        if keys is None:
+            scope_revision = self._conn.execute(
+                "SELECT COALESCE(MAX(revision),0) FROM history WHERE scope=?", (scope,)).fetchone()[0]
+        return {"schema": VIEW_DEPENDENCY_SCHEMA, "scope": scope, "keys": keys,
+                "records": records, "missing": missing, "scope_revision": scope_revision}
+
+    def view_snapshot(self, scope="default", keys=None):
+        """Atomically return global revision and exact selected-record dependencies.
+
+        A None selection depends on every record and future membership in one
+        scope. An explicit selection also records absent keys and their last
+        mutation, so deletion/reinsertion cannot revive an earlier binding.
+        """
+        _name(scope, "scope")
+        keys = self._view_keys(keys)
+        with self._transaction():
+            return self.revision, self._view_dependencies(scope, keys)
+
+    def _dependencies_match(self, dependencies):
+        if not isinstance(dependencies, dict) or dependencies.get("schema") != VIEW_DEPENDENCY_SCHEMA:
+            return False
+        try:
+            scope = _name(dependencies["scope"], "scope")
+            keys = self._view_keys(dependencies["keys"])
+            return _json(self._view_dependencies(scope, keys)) == _json(dependencies)
+        except (KeyError, TypeError, ValueError):
+            return False
+
+    def _invalidate_artifacts(self):
+        """Called after a mutation in the same write transaction; unknown tags expire."""
+        for key, encoded in self._conn.execute("SELECT key,metadata FROM artifacts").fetchall():
+            try:
+                metadata = json.loads(encoded)
+                keep = (isinstance(metadata, dict)
+                        and metadata.get("artifact_type") == VIEW_ARTIFACT_TYPE
+                        and self._dependencies_match(metadata.get("dependencies")))
+            except (TypeError, ValueError):
+                keep = False
+            if not keep:
+                self._conn.execute("DELETE FROM artifacts WHERE key=?", (key,))
+
+    def _put_record(self, key, encoded, source, scope):
+        revision = self._advance()
+        self._conn.execute("INSERT INTO records VALUES (?,?,?,?,?) ON CONFLICT(scope,key) "
+                           "DO UPDATE SET value=excluded.value,source=excluded.source,revision=excluded.revision",
+                           (scope, key, encoded, source, revision))
+        self._conn.execute("INSERT INTO history VALUES (?,?,?,?,?,?)",
+                           (revision, scope, key, "put", encoded, source))
+        self._invalidate_artifacts()
+        return revision
 
     def put(self, key: str, value: Any, source: str = "user", scope: str = "default") -> int:
         """Persist a JSON value; every successful put advances the global revision."""
         _name(key, "key"); _name(source, "source"); _name(scope, "scope")
         encoded = _json(value)
         with self._transaction(write=True):
-            revision = self._advance()
-            self._conn.execute("INSERT INTO records VALUES (?,?,?,?,?) ON CONFLICT(scope,key) "
-                               "DO UPDATE SET value=excluded.value,source=excluded.source,revision=excluded.revision",
-                               (scope, key, encoded, source, revision))
-            self._conn.execute("INSERT INTO history VALUES (?,?,?,?,?,?)",
-                               (revision, scope, key, "put", encoded, source))
+            revision = self._put_record(key, encoded, source, scope)
         return revision
+
+    def compare_and_put(self, key: str, value: Any, *, expected_revision: int,
+                        source: str = "user", scope: str = "default") -> int:
+        """Atomically write only if the global revision still equals the caller's view."""
+        _name(key, "key"); _name(source, "source"); _name(scope, "scope")
+        if type(expected_revision) is not int or expected_revision < 0:
+            raise ValueError("expected_revision must be a nonnegative integer")
+        encoded = _json(value)
+        with self._transaction(write=True):
+            current = self.revision
+            if current != expected_revision:
+                raise StaleRevisionError(f"Expected revision {expected_revision}; current revision is {current}")
+            return self._put_record(key, encoded, source, scope)
 
     def delete(self, key: str, scope: str = "default") -> int:
         """Remove the active fact, retaining history. Missing keys are a no-op."""
@@ -168,6 +259,7 @@ class MemoryFile:
             self._conn.execute("DELETE FROM records WHERE scope=? AND key=?", (scope, key))
             self._conn.execute("INSERT INTO history VALUES (?,?,?,?,?,?)",
                                (revision, scope, key, "delete", old[0], old[1]))
+            self._invalidate_artifacts()
         return revision
 
     def snapshot(self, scope: str = "default", overrides: dict | None = None) -> MemorySnapshot:
@@ -216,6 +308,75 @@ class MemoryFile:
         row = self._conn.execute("SELECT a.payload,a.metadata,a.revision FROM artifacts a JOIN state s "
                                  "ON a.revision=s.revision WHERE s.id=1 AND a.key=?", (key,)).fetchone()
         return None if row is None else {"payload": row[0], "metadata": json.loads(row[1]), "revision": row[2]}
+
+    def put_view_artifact(self, key: str, payload: bytes, metadata: dict, dependencies: dict,
+                          *, max_entries: int = 8, max_bytes: int = 256 * 1024**2) -> bool:
+        """Store a dependency-bound artifact, rejecting stale compilation atomically.
+
+        The bounds cover live view payload+metadata bytes, not SQLite allocation
+        or legacy artifacts. Oldest inserted view artifacts are evicted first.
+        Oversized artifacts are not admitted; false means recompute next time.
+        """
+        _name(key, "artifact key")
+        if not isinstance(payload, bytes) or not isinstance(metadata, dict):
+            raise TypeError("payload must be bytes and metadata must be a dict")
+        for value in (max_entries, max_bytes):
+            if type(value) is not int or value < 0:
+                raise ValueError("artifact bounds must be nonnegative integers")
+        record = {"artifact_type": VIEW_ARTIFACT_TYPE, "dependencies": dependencies,
+                  "value": metadata}
+        encoded = _json(record)
+        size = len(payload) + len(encoded.encode("utf-8"))
+        with self._transaction(write=True):
+            if not self._dependencies_match(dependencies):
+                raise StaleRevisionError("Selected memory records changed during compilation")
+            if max_entries == 0 or size > max_bytes:
+                return False
+            views = []
+            for old_key, old_metadata, old_size in self._conn.execute(
+                    "SELECT key,metadata,LENGTH(payload)+LENGTH(CAST(metadata AS BLOB)) "
+                    "FROM artifacts ORDER BY rowid").fetchall():
+                try:
+                    old = json.loads(old_metadata)
+                    is_view = isinstance(old, dict) and old.get("artifact_type") == VIEW_ARTIFACT_TYPE
+                except (TypeError, ValueError):
+                    is_view = False
+                if is_view:
+                    if not self._dependencies_match(old.get("dependencies")) or old_key == key:
+                        self._conn.execute("DELETE FROM artifacts WHERE key=?", (old_key,))
+                    else:
+                        views.append((old_key, old_size))
+            total = sum(item[1] for item in views)
+            while views and (len(views) >= max_entries or total + size > max_bytes):
+                old_key, old_size = views.pop(0)
+                self._conn.execute("DELETE FROM artifacts WHERE key=?", (old_key,))
+                total -= old_size
+            self._conn.execute("INSERT INTO artifacts VALUES (?,?,?,?) ON CONFLICT(key) DO UPDATE SET "
+                               "payload=excluded.payload,metadata=excluded.metadata,revision=excluded.revision",
+                               (key, payload, encoded, self.revision))
+        return True
+
+    def get_view_artifact(self, key: str, dependencies: dict) -> dict | None:
+        """Load only a supported subtype whose complete dependencies still match."""
+        _name(key, "artifact key")
+        with self._transaction():
+            if not self._dependencies_match(dependencies):
+                raise StaleRevisionError("Selected memory records changed before artifact lookup")
+            row = self._conn.execute("SELECT payload,metadata,revision FROM artifacts WHERE key=?",
+                                     (key,)).fetchone()
+            if row is None:
+                return None
+            try:
+                record = json.loads(row[1])
+                valid = (isinstance(record, dict)
+                         and record.get("artifact_type") == VIEW_ARTIFACT_TYPE
+                         and _json(record.get("dependencies")) == _json(dependencies)
+                         and isinstance(record.get("value"), dict))
+            except (TypeError, ValueError):
+                valid = False
+            if not valid:
+                raise MemoryFormatError("Artifact is not bound to the requested view")
+            return {"payload": row[0], "metadata": record["value"], "revision": row[2]}
 
     def export(self, destination: str | os.PathLike[str], *, include_artifacts: bool = True) -> Path:
         """Back up to a new independent file; never overwrite the destination.
