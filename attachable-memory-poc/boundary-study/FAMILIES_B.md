@@ -1,0 +1,29 @@
+# Fixture provenance for Click, NetworkX and Babel
+
+These 30 wrappers use public API calls from older releases. Each has ten author-selected inputs, in the order recorded in [families_b.py](families_b.py). The first six are candidate references and the remaining four are downstream requests. The same inputs are used for two upgrade transitions. They are paired observations across releases, so 60 procedure-transition units here represent 30 distinct procedures.
+
+I read upstream test code, API documentation and release notes to choose the calls and input variations. I wrote new wrappers and inputs. There was no automated extraction of upstream tests, blind sampling or pre-freeze execution of the target APIs. Release notes reveal potential changes, making this a directed compatibility benchmark. A changed output can reflect an upstream correction or an intentional new locale convention. The measured objective is preserving the earlier output given the same request. Applications that want the updated behavior would require a different objective.
+
+## Click 8.1.8 → 8.2.1 → 8.3.1
+
+- [Option tests at 8.1.8](https://github.com/pallets/click/blob/8.1.8/tests/test_options.py) informed separate string flag and paired boolean switch tasks. The wrappers pass argument vectors directly to a command context. Each reads the typed parameter, including omitted, explicit and repeated switches.
+- [Type tests at 8.1.8](https://github.com/pallets/click/blob/8.1.8/tests/test_types.py) informed the clamped integer, boolean token, case-insensitive choice and date conversion cases. Inputs vary across strings, whole and fractional numbers, bounds, casing and valid date formats.
+- [Formatting tests at 8.1.8](https://github.com/pallets/click/blob/8.1.8/tests/test_formatting.py) and the [Click changelog](https://click.palletsprojects.com/en/stable/changes/) informed command naming, choice help, positional metavariables and summary text. The output of a help procedure is user-facing text, so changes in presentation count there. The 8.1-era no-argument metavar call deliberately tests retention of an old calling convention.
+
+No command-line subprocess, interactive prompt, filesystem fixture or live environment variable is requested. The selected evaluation platforms are macOS and Linux.
+
+## NetworkX 3.2.1 → 3.4.2 → 3.6.1
+
+- [Classic graph generator tests](https://github.com/networkx/networkx/blob/networkx-3.2.1/networkx/generators/tests/test_classic.py), [nonisomorphic tree tests](https://github.com/networkx/networkx/blob/networkx-3.2.1/networkx/generators/tests/test_nonisomorphic_trees.py) and [node-link tests](https://github.com/networkx/networkx/blob/networkx-3.2.1/networkx/readwrite/json_graph/tests/test_node_link.py) motivate graph sizes, names, tree counts and exports. The fixtures use explicit and omitted keyword arguments including the older link field name and tree representation. Some multipartite inputs intentionally include negative sizes because past releases differed on admissibility.
+- [Simple path tests](https://github.com/networkx/networkx/blob/networkx-3.2.1/networkx/algorithms/tests/test_simple_paths.py) and [traversal tests](https://github.com/networkx/networkx/blob/networkx-3.2.1/networkx/algorithms/traversal/tests/test_bfs.py) motivate self-target paths, traversal order and path comparisons. The weighted-distance task uses a three-node graph and tests equal, fractional and zero weights.
+- Old API documentation covers the [degree metric](https://networkx.org/documentation/networkx-3.2.1/reference/algorithms/generated/networkx.algorithms.smetric.s_metric.html), [ordered breadth-first traversal](https://networkx.org/documentation/networkx-3.2.1/reference/algorithms/generated/networkx.algorithms.traversal.breadth_first_search.generic_bfs_edges.html), [recursive components](https://networkx.org/documentation/networkx-3.2.1/reference/algorithms/generated/networkx.algorithms.components.strongly_connected_components_recursive.html) and [triplet enumeration](https://networkx.org/documentation/networkx-3.2.1/reference/algorithms/generated/networkx.algorithms.triads.all_triplets.html).
+
+The [3.3](https://networkx.org/documentation/stable/release/release_3.3.html), [3.4](https://networkx.org/documentation/stable/release/release_3.4.html), [3.5](https://networkx.org/documentation/stable/release/release_3.5.html) and [3.6](https://networkx.org/documentation/stable/release/release_3.6.html) release notes informed selection of legacy optional parameters and deprecated calls. Procedures build fresh in-memory graphs without random generators or optional numerical packages. Components and path collections are sorted when enumeration order is outside the task objective.
+
+## Babel 2.10.3 → 2.14.0 → 2.17.0
+
+All environments for this family pin pytz 2025.2. Clock inputs include an explicit calendar date. Each call specifies its locale. The packaged locale database changes alongside Babel, so this family measures behavior of the combined code and locale data.
+
+- [Date tests at 2.10.3](https://github.com/python-babel/babel/blob/v2.10.3/tests/test_dates.py) motivate the week-year boundaries, ordinary localized dates, clock strings and directed durations.
+- [Number tests](https://github.com/python-babel/babel/blob/v2.10.3/tests/test_numbers.py), [list tests](https://github.com/python-babel/babel/blob/v2.10.3/tests/test_lists.py), [unit formatting](https://babel.pocoo.org/en/latest/api/units.html) and [locale APIs](https://babel.pocoo.org/en/latest/api/core.html) motivate currency and number grouping, conjunctions, measurement text, territory labels and plural categories.
+- The [Babel changelog](https://babel.pocoo.org/en/latest/changelog.html) records CLDR upgrades and changes to week numbering and duration formatting. Fixtures vary both values and locale settings. Visible whitespace, punctuation and labels are part of the output.
