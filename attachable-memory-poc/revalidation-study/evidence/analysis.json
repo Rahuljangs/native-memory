@@ -1,0 +1,2887 @@
+{
+  "cpu": {
+    "accounting": {
+      "downstream_tasks": 60,
+      "independent_procedures": 30,
+      "library_clusters": 3,
+      "old_introspection_calls": 30,
+      "old_reference_construction_calls": 180,
+      "old_source_validity_checks": 240,
+      "target_signature_introspection_calls": 0
+    },
+    "authored_repair_upper_bound": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 0,
+      "correct_reuse": 60,
+      "downstream_calls": 60,
+      "probe_calls": 0,
+      "reuse": 60,
+      "tasks": 60,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 0
+    },
+    "folds": [
+      {
+        "held_out_library": "numpy",
+        "tuning": {
+          "nearest": {
+            "chosen_budget": 1,
+            "loss_by_budget": {
+              "1": 2.0,
+              "2": 2.8000000000000003,
+              "4": 4.4,
+              "6": 6.0
+            },
+            "training_libraries": [
+              "pandas",
+              "pydantic"
+            ],
+            "training_tasks_per_budget": 40
+          },
+          "random": {
+            "chosen_budget": 4,
+            "loss_by_budget": {
+              "1": 142.0,
+              "2": 143.5,
+              "4": 5.800000000000001,
+              "6": 7.4
+            },
+            "training_libraries": [
+              "pandas",
+              "pydantic"
+            ],
+            "training_tasks_per_budget": 40
+          }
+        }
+      },
+      {
+        "held_out_library": "pandas",
+        "tuning": {
+          "nearest": {
+            "chosen_budget": 1,
+            "loss_by_budget": {
+              "1": 2.0,
+              "2": 2.7,
+              "4": 4.1000000000000005,
+              "6": 5.5
+            },
+            "training_libraries": [
+              "numpy",
+              "pydantic"
+            ],
+            "training_tasks_per_budget": 40
+          },
+          "random": {
+            "chosen_budget": 4,
+            "loss_by_budget": {
+              "1": 182.0,
+              "2": 103.6,
+              "4": 5.5,
+              "6": 6.9
+            },
+            "training_libraries": [
+              "numpy",
+              "pydantic"
+            ],
+            "training_tasks_per_budget": 40
+          }
+        }
+      },
+      {
+        "held_out_library": "pydantic",
+        "tuning": {
+          "nearest": {
+            "chosen_budget": 1,
+            "loss_by_budget": {
+              "1": 2.0,
+              "2": 2.7,
+              "4": 4.1000000000000005,
+              "6": 5.5
+            },
+            "training_libraries": [
+              "numpy",
+              "pandas"
+            ],
+            "training_tasks_per_budget": 40
+          },
+          "random": {
+            "chosen_budget": 4,
+            "loss_by_budget": {
+              "1": 122.0,
+              "2": 43.3,
+              "4": 4.9,
+              "6": 6.300000000000001
+            },
+            "training_libraries": [
+              "numpy",
+              "pandas"
+            ],
+            "training_tasks_per_budget": 40
+          }
+        }
+      }
+    ],
+    "order_matched_full": {
+      "accepted_wrong": 0,
+      "appropriate_abstention": 38,
+      "correct_reuse": 22,
+      "downstream_calls": 22,
+      "probe_calls": 170,
+      "reuse": 22,
+      "tasks": 60,
+      "unnecessary_abstention": 0,
+      "unsafe_reuse": 0
+    },
+    "per_query_probe_reduction_percent": 64.70588235294117,
+    "source_resolution": [
+      {
+        "original_path": "revalidation-study/policy.py",
+        "resolution": "current",
+        "sha256": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c"
+      },
+      {
+        "original_path": "revalidation-study/POLICY_PROTOCOL.md",
+        "resolution": "current",
+        "sha256": "cb8b0d586f8cdbb1545a64e62cb47e31a83682d92a1c79c237a4b137ac3c931a"
+      },
+      {
+        "original_path": "revalidation-study/library_manifest.json",
+        "resolution": "current",
+        "sha256": "56da29c399686ad1f1c87bfd4237abf35c3b9b93ac694f210a1bb0e0cf115f44"
+      },
+      {
+        "archive_path": "revalidation-study/source-archive/0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3.py",
+        "original_path": "src/attachable_memory/revalidation.py",
+        "reason": "Exact implementation used for the completed selection study, preserved before hardening malformed probe validation. Study inputs and results are unchanged.",
+        "resolution": "indexed_archive",
+        "sha256": "0f578114e3e185b6cee8834f0a947ad30fd419adaca7a39573109c174e54e4b3"
+      },
+      {
+        "original_path": "revalidation-study/run_selection.py",
+        "resolution": "current",
+        "sha256": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17"
+      },
+      {
+        "archive_path": "revalidation-study/source-archive/21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453.py",
+        "original_path": "revalidation-study/json_memory.py",
+        "reason": "Exact implementation used for the completed selection study, preserved before hardening malformed probe validation. Study inputs and results are unchanged.",
+        "resolution": "indexed_archive",
+        "sha256": "21654eb828d1e01fe25c707548ace1f00ca485475bba16ee1496a0d188f69453"
+      },
+      {
+        "original_path": "revalidation-study/library_lab.py",
+        "resolution": "current",
+        "sha256": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000"
+      },
+      {
+        "original_path": "revalidation-study/library_worker.py",
+        "resolution": "current",
+        "sha256": "7f4cb18a8dee1127292c2e7ed0d3839a3c423e7fd924827e87bf576b3d6ca632"
+      },
+      {
+        "original_path": "revalidation-study/numpy_cases.py",
+        "resolution": "current",
+        "sha256": "37c23c5606bf8b925622427dfdc5656ab32ba1bb7634483ea3010f0caa801696"
+      },
+      {
+        "original_path": "revalidation-study/pandas_cases.py",
+        "resolution": "current",
+        "sha256": "2db5ccf09f7eb935c97de7dac61412ce92dc3ebba2427de2cc15ba890134d2fe"
+      },
+      {
+        "original_path": "revalidation-study/pydantic_cases.py",
+        "resolution": "current",
+        "sha256": "78ddb99dc6a3482cfd29581b35bfd5faabb578941b64fc84341b434913a7153f"
+      }
+    ],
+    "summary": {
+      "full": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 250,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "random_matched": {
+        "accepted_wrong": 12,
+        "appropriate_abstention": 16,
+        "correct_reuse": 22,
+        "downstream_calls": 44,
+        "probe_calls": 60,
+        "reuse": 44,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 22
+      },
+      "random_tuned": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 162,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      },
+      "raw": {
+        "accepted_wrong": 16,
+        "appropriate_abstention": 0,
+        "correct_reuse": 22,
+        "downstream_calls": 60,
+        "probe_calls": 0,
+        "reuse": 60,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 38
+      },
+      "retire": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 0,
+        "downstream_calls": 0,
+        "probe_calls": 0,
+        "reuse": 0,
+        "tasks": 60,
+        "unnecessary_abstention": 22,
+        "unsafe_reuse": 0
+      },
+      "selective": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 38,
+        "correct_reuse": 22,
+        "downstream_calls": 22,
+        "probe_calls": 60,
+        "reuse": 22,
+        "tasks": 60,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 0
+      }
+    },
+    "verification_checks": 10613
+  },
+  "existing_systems": {
+    "langgraph": {
+      "comparisons": 540,
+      "matching": 540,
+      "provenance": {
+        "apis": [
+          "SqliteStore.setup",
+          "SqliteStore.put",
+          "SqliteStore.get"
+        ],
+        "package_source_sha256": {
+          "langgraph.store.sqlite.base": "19f6b9818bf7aa034a09d5e288f2d88598c15728537cac4b6044c4ff73db39f4"
+        },
+        "selection": "Application-supplied condition equality, exact public receipt key; no retrieval-quality evaluation.",
+        "semantic_index": null,
+        "system": "LangGraph SqliteStore plus application exact-binding filter",
+        "versions": {
+          "langchain-core": "1.9.7",
+          "langgraph-checkpoint": "4.4.2",
+          "langgraph-checkpoint-sqlite": "3.2.0"
+        },
+        "write_seconds": 0.03353837499889778
+      }
+    },
+    "sepm": {
+      "comparisons": 540,
+      "matching": 540,
+      "provenance": {
+        "apis": [
+          "SQLiteStore.commit_sop",
+          "SEPMService.retrieve_sops"
+        ],
+        "commit": "c26a545cf135d219a97340fbb7a139e0dba70a2e",
+        "package_source_sha256": {
+          "sepm.retrieval": "3d7102d379fef1b7d5ff90829eb15fef1fcf1b8f51b7b31a82fd3432adb57560",
+          "sepm.service": "514a026b619bb792b1662e01977e7da91eac92366a7e7e422b6ff7fc513c3a1b",
+          "sepm.storage": "65e5f6cfd2fc689323d64ce04edebcfd7343890a47bcc30301ad54f764790165"
+        },
+        "publication": "Externally supplied SOPVersion committed directly; causal/safety/promotion gates not evaluated.",
+        "selection": "Native context_conditions subset filtering, followed by native BM25/HashingEmbedder ranking; all eligible results requested.",
+        "system": "SEPM native storage and applicability",
+        "version": "0.1.0",
+        "write_seconds": 0.09241624999776832
+      }
+    }
+  },
+  "inputs_sha256": {
+    "audit_tokenizations.py": "43e3f66e33a00220eb072fff912d1a151532808fa2fb3a22fde33a506bd29a78",
+    "evidence/candidates.json": "98a78060889b91cc678d525f6f743ae51868573e8e3c482e2edf583c37a09998",
+    "evidence/existing-controls/langgraph.json": "3534622826467543ddfb4207dd1bbbd15f52bd2f09caf67e311b8067383e99cc",
+    "evidence/existing-controls/protocol.json": "0f068945e9e915176cdff961b6dcf3c19dfd6c519ab053da351fc74c2737c3d4",
+    "evidence/existing-controls/sepm.json": "2f6c37e1f5e7be889e8b17e960964858333197e5f9644e5060f9ca10ad801e8b",
+    "evidence/existing-controls/summary.json": "eeff33217146d069ca09c26ca6cfb83d2c0a754494fb90a630f861ce1cd8389a",
+    "evidence/interface-qwen-heldout/environment.json": "9e53601d1a5075a6a721ddfb2d804ad7f76dc90d16e2e251c44057961890a383",
+    "evidence/interface-qwen-heldout/episodes.jsonl": "f94bca6b726b924ec2a5100b5da1fc652b63b0b85fc8e444effd300d8d446b2a",
+    "evidence/interface-qwen-heldout/protocol.json": "eeb0e4061c4199031851d646619a96b44213ea9846b62e6fe65b7e9cbe250849",
+    "evidence/interface-qwen-heldout/summary.json": "58a10fdc59b56a237347e91010a5658ecf97afd283385ffd4c7087fca30014cf",
+    "evidence/interface-tacit-heldout/environment.json": "9268ff2142f64a831daebe9046110a6a79e2838da6228a7264d533d4e2a225b4",
+    "evidence/interface-tacit-heldout/episodes.jsonl": "66c08c998672db49558990a466baa9a20fd71289e2f6bafa216af7afa77fec5d",
+    "evidence/interface-tacit-heldout/protocol.json": "59e3138eeb507ec5867d2b0670ac4c89e606b769ce6b21711b75c308e2d050aa",
+    "evidence/interface-tacit-heldout/summary.json": "2f7dec6d19c807e98a59d4f55965e2c8260c495e52ec43ce1c31be1cc390fe19",
+    "evidence/interface-tokenization-audit.json": "0f28649b113bdd46f2d49a9d84472f1f549e46f6a2013e000ecb824b79a13784",
+    "evidence/interface-verification.json": "07b31cabff9400106a3e1ba2b90a1e8f935488b605032bd7060ad8d10ce07be9",
+    "evidence/probe-cache/freeze.json": "d661c378deed0dee6346a6a34c799dcafc8b467b04c37cf73e2817d0e3198fbd",
+    "evidence/probe-cache/results.json": "e1ddbf089296f459bfb1c2c4fc48e6ab8f706327084cbc160cfaf0d8f891a786",
+    "evidence/probe-cache/run-protocol.json": "7fbf940dd520227e24f30ef0fb8360e370f2f71326353f2ff29962c0cd8e973d",
+    "evidence/probe-cache/verification.json": "d5f5f5d3eab78a32a08d96fb824b50ab398e05e083ea7d01edb72b227f3fb58c",
+    "evidence/selection-verification.json": "72c39e05808d56cd4e16053b9cf0510f0cd75a15ee6f562a5e98b601cb2fa267",
+    "evidence/selection.json": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1",
+    "evidence/stress/results.json": "6a37080c045500e3c04011adbfd4b66f3e978448f44c8484de490006e1ef1071",
+    "evidence/stress/verification.json": "e0d41684dbbb513a45bbc5a199895b6a235292212e2398fcb33e712da71a5ac4",
+    "verify_interface.py": "b16f7eb362bb3a6dd26191948e5cb23f139a3c46e0084d803f7af8165519f88c",
+    "verify_probe_cache.py": "c09d4d93445a6b2c6ec33c6b438e2081e6b63c376d5bcdc966bad70d8cf87945",
+    "verify_selection.py": "e8c35e813fd8e6a43abb3dc356b1300c145bbd551edc0b3f269a8cd4f1580195"
+  },
+  "limits": [
+    "Main CPU selection uses no LLM; replay probe counts are charged observations, not timings.",
+    "Original per-query validation counts omit cross-query memoization; the separate post-result control supplies the stronger cache-aware accounting.",
+    "Phase A is post-observation and reuses six independent inputs under paired conditions.",
+    "Both models use Qwen3 architecture. Aliased policies share traces and are not independent trials.",
+    "Constrained canonical serialization affects model choice; it does not ensure semantic correctness.",
+    "Positive receipts are not automatically retired after downstream failure in this replay.",
+    "Validation artifacts share the store retention budget with KV artifacts; no joint cache speedup measured."
+  ],
+  "models": {
+    "qwen3-14b": {
+      "actual_model_calls": 438,
+      "architecture": "mlx_lm.models.qwen3.Model",
+      "by_condition": {
+        "deleted_dependency": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 30235,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 316,
+              "parse_errors": 0,
+              "precondition_errors": 6,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 10990,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 194,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 6,
+              "calls": 6,
+              "cases": 6,
+              "correct": 0,
+              "get_contract_calls": 0,
+              "input_tokens": 8589,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 10990,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 194,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 0,
+              "get_contract_calls": 0,
+              "input_tokens": 30291,
+              "interface_errors": 12,
+              "mean_calls": 3.0,
+              "output_tokens": 438,
+              "parse_errors": 0,
+              "precondition_errors": 6,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 11000,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 224,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 6,
+              "calls": 6,
+              "cases": 6,
+              "correct": 0,
+              "get_contract_calls": 0,
+              "input_tokens": 8589,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 11000,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 224,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "equivalent_version_bump": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 24101,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21413,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8927,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21413,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 24125,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 303,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 4,
+              "get_contract_calls": 6,
+              "input_tokens": 20959,
+              "interface_errors": 2,
+              "mean_calls": 3.0,
+              "output_tokens": 329,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8927,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 173,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 4,
+              "get_contract_calls": 6,
+              "input_tokens": 20959,
+              "interface_errors": 2,
+              "mean_calls": 3.0,
+              "output_tokens": 329,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "incompatible_version_change": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 24255,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 274,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21567,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 274,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 34243,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 321,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 6
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21567,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 274,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 24291,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 346,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 3,
+              "get_contract_calls": 6,
+              "input_tokens": 21033,
+              "interface_errors": 2,
+              "mean_calls": 3.0,
+              "output_tokens": 340,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 34343,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 415,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 1,
+              "tool_contract_errors": 6
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 3,
+              "get_contract_calls": 6,
+              "input_tokens": 21033,
+              "interface_errors": 2,
+              "mean_calls": 3.0,
+              "output_tokens": 340,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "irrelevant_fact_edit": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21377,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21150,
+              "interface_errors": 1,
+              "mean_calls": 3.0,
+              "output_tokens": 306,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "relevant_fact_edit": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 2,
+              "calls": 14,
+              "cases": 6,
+              "correct": 2,
+              "get_contract_calls": 0,
+              "input_tokens": 23435,
+              "interface_errors": 0,
+              "mean_calls": 2.3333333333333335,
+              "output_tokens": 262,
+              "parse_errors": 0,
+              "precondition_errors": 6,
+              "read_facts_calls": 4,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21188,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 263,
+              "parse_errors": 0,
+              "precondition_errors": 1,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 5,
+              "calls": 6,
+              "cases": 6,
+              "correct": 1,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21188,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 263,
+              "parse_errors": 0,
+              "precondition_errors": 1,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 16,
+              "cases": 6,
+              "correct": 2,
+              "get_contract_calls": 4,
+              "input_tokens": 27050,
+              "interface_errors": 8,
+              "mean_calls": 2.6666666666666665,
+              "output_tokens": 336,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 2,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21475,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 326,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 5,
+              "calls": 6,
+              "cases": 6,
+              "correct": 1,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21475,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 326,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "stable_unseen_instance": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21180,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 262,
+              "parse_errors": 0,
+              "precondition_errors": 1,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21467,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 325,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 163,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          }
+        }
+      },
+      "independent_instances": 6,
+      "model_ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "modes": {
+        "constrained": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 2,
+            "calls": 80,
+            "cases": 36,
+            "correct": 32,
+            "get_contract_calls": 12,
+            "input_tokens": 119874,
+            "interface_errors": 0,
+            "mean_calls": 2.2222222222222223,
+            "output_tokens": 1347,
+            "parse_errors": 0,
+            "precondition_errors": 12,
+            "read_facts_calls": 22,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "calls": 102,
+            "cases": 36,
+            "correct": 33,
+            "get_contract_calls": 30,
+            "input_tokens": 117715,
+            "interface_errors": 0,
+            "mean_calls": 2.8333333333333335,
+            "output_tokens": 1507,
+            "parse_errors": 0,
+            "precondition_errors": 2,
+            "read_facts_calls": 36,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 11,
+            "calls": 48,
+            "cases": 36,
+            "correct": 25,
+            "get_contract_calls": 6,
+            "input_tokens": 78540,
+            "interface_errors": 0,
+            "mean_calls": 1.3333333333333333,
+            "output_tokens": 916,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 6
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "calls": 78,
+            "cases": 36,
+            "correct": 34,
+            "get_contract_calls": 18,
+            "input_tokens": 93006,
+            "interface_errors": 0,
+            "mean_calls": 2.1666666666666665,
+            "output_tokens": 1226,
+            "parse_errors": 0,
+            "precondition_errors": 1,
+            "read_facts_calls": 24,
+            "tool_contract_errors": 0
+          }
+        },
+        "prompt_only": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "calls": 82,
+            "cases": 36,
+            "correct": 26,
+            "get_contract_calls": 16,
+            "input_tokens": 123605,
+            "interface_errors": 20,
+            "mean_calls": 2.2777777777777777,
+            "output_tokens": 1749,
+            "parse_errors": 0,
+            "precondition_errors": 6,
+            "read_facts_calls": 14,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "calls": 102,
+            "cases": 36,
+            "correct": 30,
+            "get_contract_calls": 30,
+            "input_tokens": 117084,
+            "interface_errors": 5,
+            "mean_calls": 2.8333333333333335,
+            "output_tokens": 1850,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 36,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 11,
+            "calls": 48,
+            "cases": 36,
+            "correct": 24,
+            "get_contract_calls": 6,
+            "input_tokens": 78640,
+            "interface_errors": 0,
+            "mean_calls": 1.3333333333333333,
+            "output_tokens": 1240,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 1,
+            "tool_contract_errors": 6
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "calls": 78,
+            "cases": 36,
+            "correct": 31,
+            "get_contract_calls": 18,
+            "input_tokens": 92315,
+            "interface_errors": 4,
+            "mean_calls": 2.1666666666666665,
+            "output_tokens": 1545,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 24,
+            "tool_contract_errors": 0
+          }
+        }
+      },
+      "paired_decoders": {
+        "components": {
+          "benefit": 8,
+          "both_correct": 24,
+          "both_wrong": 2,
+          "call_delta": -2,
+          "call_delta_both_correct": 0,
+          "harm": 2,
+          "n": 36
+        },
+        "none": {
+          "benefit": 5,
+          "both_correct": 28,
+          "both_wrong": 1,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 2,
+          "n": 36
+        },
+        "raw": {
+          "benefit": 1,
+          "both_correct": 24,
+          "both_wrong": 11,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 0,
+          "n": 36
+        },
+        "whole": {
+          "benefit": 4,
+          "both_correct": 30,
+          "both_wrong": 1,
+          "call_delta": 0,
+          "call_delta_both_correct": 0,
+          "harm": 1,
+          "n": 36
+        }
+      },
+      "paired_policies": {
+        "constrained": {
+          "components_vs_none": {
+            "benefit": 2,
+            "both_correct": 30,
+            "both_wrong": 1,
+            "call_delta": -22,
+            "call_delta_both_correct": -16,
+            "harm": 3,
+            "n": 36
+          },
+          "components_vs_raw": {
+            "benefit": 8,
+            "both_correct": 24,
+            "both_wrong": 3,
+            "call_delta": 32,
+            "call_delta_both_correct": 12,
+            "harm": 1,
+            "n": 36
+          },
+          "none_vs_raw": {
+            "benefit": 10,
+            "both_correct": 23,
+            "both_wrong": 1,
+            "call_delta": 54,
+            "call_delta_both_correct": 36,
+            "harm": 2,
+            "n": 36
+          },
+          "raw_vs_none": {
+            "benefit": 2,
+            "both_correct": 23,
+            "both_wrong": 1,
+            "call_delta": -54,
+            "call_delta_both_correct": -36,
+            "harm": 10,
+            "n": 36
+          },
+          "whole_vs_none": {
+            "benefit": 1,
+            "both_correct": 33,
+            "both_wrong": 2,
+            "call_delta": -24,
+            "call_delta_both_correct": -22,
+            "harm": 0,
+            "n": 36
+          },
+          "whole_vs_raw": {
+            "benefit": 10,
+            "both_correct": 24,
+            "both_wrong": 1,
+            "call_delta": 30,
+            "call_delta_both_correct": 14,
+            "harm": 1,
+            "n": 36
+          }
+        },
+        "prompt_only": {
+          "components_vs_none": {
+            "benefit": 6,
+            "both_correct": 20,
+            "both_wrong": 0,
+            "call_delta": -20,
+            "call_delta_both_correct": -24,
+            "harm": 10,
+            "n": 36
+          },
+          "components_vs_raw": {
+            "benefit": 3,
+            "both_correct": 23,
+            "both_wrong": 9,
+            "call_delta": 34,
+            "call_delta_both_correct": 12,
+            "harm": 1,
+            "n": 36
+          },
+          "none_vs_raw": {
+            "benefit": 11,
+            "both_correct": 19,
+            "both_wrong": 1,
+            "call_delta": 54,
+            "call_delta_both_correct": 32,
+            "harm": 5,
+            "n": 36
+          },
+          "raw_vs_none": {
+            "benefit": 5,
+            "both_correct": 19,
+            "both_wrong": 1,
+            "call_delta": -54,
+            "call_delta_both_correct": -32,
+            "harm": 11,
+            "n": 36
+          },
+          "whole_vs_none": {
+            "benefit": 1,
+            "both_correct": 30,
+            "both_wrong": 5,
+            "call_delta": -24,
+            "call_delta_both_correct": -22,
+            "harm": 0,
+            "n": 36
+          },
+          "whole_vs_raw": {
+            "benefit": 11,
+            "both_correct": 20,
+            "both_wrong": 1,
+            "call_delta": 30,
+            "call_delta_both_correct": 10,
+            "harm": 4,
+            "n": 36
+          }
+        }
+      },
+      "policy_cases": 288,
+      "run": "interface-qwen-heldout",
+      "split": "heldout",
+      "tokenization_checks": 2546,
+      "tokenizer_provenance": {
+        "eos_token_ids": [
+          151645
+        ],
+        "model_ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "tokenizer_files_sha256": {
+          "config.json": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "tokenizers": "0.23.3",
+        "transformers": "5.22.1"
+      },
+      "unique_episodes": 192,
+      "verification_checks": 9659
+    },
+    "tacit-4b": {
+      "actual_model_calls": 418,
+      "architecture": "mlx_lm.models.qwen3.Model",
+      "by_condition": {
+        "deleted_dependency": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 4,
+              "calls": 9,
+              "cases": 6,
+              "correct": 1,
+              "get_contract_calls": 1,
+              "input_tokens": 13423,
+              "interface_errors": 0,
+              "mean_calls": 1.5,
+              "output_tokens": 155,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 3,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 10990,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 194,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 6,
+              "calls": 6,
+              "cases": 6,
+              "correct": 0,
+              "get_contract_calls": 0,
+              "input_tokens": 8589,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 10990,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 194,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 18098,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 218,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 11002,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 230,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 19278,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 230,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 11002,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 230,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "equivalent_version_bump": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 24101,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 22087,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8927,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 22087,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 24137,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 325,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21449,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 324,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8927,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21449,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 324,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "incompatible_version_change": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 24255,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 274,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 17,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 20569,
+              "interface_errors": 0,
+              "mean_calls": 2.8333333333333335,
+              "output_tokens": 262,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 5,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 0,
+              "get_contract_calls": 0,
+              "input_tokens": 33132,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 357,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 18
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 17,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 20569,
+              "interface_errors": 0,
+              "mean_calls": 2.8333333333333335,
+              "output_tokens": 262,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 5,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 24291,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 346,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21603,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 346,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 34307,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 387,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 6
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21603,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 346,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "irrelevant_fact_edit": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 22051,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21413,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 324,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8915,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "relevant_fact_edit": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 4,
+              "calls": 8,
+              "cases": 6,
+              "correct": 2,
+              "get_contract_calls": 0,
+              "input_tokens": 11759,
+              "interface_errors": 0,
+              "mean_calls": 1.3333333333333333,
+              "output_tokens": 142,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 2,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 22113,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 258,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 5,
+              "calls": 6,
+              "cases": 6,
+              "correct": 1,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 22113,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 258,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 12,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 18814,
+              "interface_errors": 0,
+              "mean_calls": 2.0,
+              "output_tokens": 228,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21475,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 326,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 5,
+              "calls": 6,
+              "cases": 6,
+              "correct": 1,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 147,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 21475,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 326,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            }
+          }
+        },
+        "stable_unseen_instance": {
+          "constrained": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 18,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 6,
+              "input_tokens": 22105,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 257,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 119,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          },
+          "prompt_only": {
+            "components": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 155,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "none": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 1,
+              "calls": 18,
+              "cases": 6,
+              "correct": 5,
+              "get_contract_calls": 6,
+              "input_tokens": 21467,
+              "interface_errors": 0,
+              "mean_calls": 3.0,
+              "output_tokens": 324,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 6,
+              "tool_contract_errors": 0
+            },
+            "raw": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 155,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            },
+            "whole": {
+              "accepted_wrong_abstentions": 0,
+              "accepted_wrong_runs": 0,
+              "calls": 6,
+              "cases": 6,
+              "correct": 6,
+              "get_contract_calls": 0,
+              "input_tokens": 8933,
+              "interface_errors": 0,
+              "mean_calls": 1.0,
+              "output_tokens": 155,
+              "parse_errors": 0,
+              "precondition_errors": 0,
+              "read_facts_calls": 0,
+              "tool_contract_errors": 0
+            }
+          }
+        }
+      },
+      "independent_instances": 6,
+      "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+      "modes": {
+        "constrained": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 9,
+            "calls": 65,
+            "cases": 36,
+            "correct": 26,
+            "get_contract_calls": 13,
+            "input_tokens": 91386,
+            "interface_errors": 0,
+            "mean_calls": 1.8055555555555556,
+            "output_tokens": 1066,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 17,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "calls": 101,
+            "cases": 36,
+            "correct": 35,
+            "get_contract_calls": 30,
+            "input_tokens": 119915,
+            "interface_errors": 0,
+            "mean_calls": 2.8055555555555554,
+            "output_tokens": 1485,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 35,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 11,
+            "calls": 48,
+            "cases": 36,
+            "correct": 19,
+            "get_contract_calls": 0,
+            "input_tokens": 77429,
+            "interface_errors": 0,
+            "mean_calls": 1.3333333333333333,
+            "output_tokens": 952,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 0,
+            "tool_contract_errors": 18
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "calls": 77,
+            "cases": 36,
+            "correct": 35,
+            "get_contract_calls": 18,
+            "input_tokens": 93607,
+            "interface_errors": 0,
+            "mean_calls": 2.138888888888889,
+            "output_tokens": 1209,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 23,
+            "tool_contract_errors": 0
+          }
+        },
+        "prompt_only": {
+          "components": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "calls": 72,
+            "cases": 36,
+            "correct": 35,
+            "get_contract_calls": 12,
+            "input_tokens": 103188,
+            "interface_errors": 0,
+            "mean_calls": 2.0,
+            "output_tokens": 1419,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 24,
+            "tool_contract_errors": 0
+          },
+          "none": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 4,
+            "calls": 102,
+            "cases": 36,
+            "correct": 32,
+            "get_contract_calls": 30,
+            "input_tokens": 118409,
+            "interface_errors": 0,
+            "mean_calls": 2.8333333333333335,
+            "output_tokens": 1874,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 36,
+            "tool_contract_errors": 0
+          },
+          "raw": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 5,
+            "calls": 54,
+            "cases": 36,
+            "correct": 31,
+            "get_contract_calls": 6,
+            "input_tokens": 89293,
+            "interface_errors": 0,
+            "mean_calls": 1.5,
+            "output_tokens": 1213,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 6,
+            "tool_contract_errors": 6
+          },
+          "whole": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 2,
+            "calls": 78,
+            "cases": 36,
+            "correct": 34,
+            "get_contract_calls": 18,
+            "input_tokens": 93377,
+            "interface_errors": 0,
+            "mean_calls": 2.1666666666666665,
+            "output_tokens": 1528,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "read_facts_calls": 24,
+            "tool_contract_errors": 0
+          }
+        }
+      },
+      "paired_decoders": {
+        "components": {
+          "benefit": 0,
+          "both_correct": 26,
+          "both_wrong": 1,
+          "call_delta": -7,
+          "call_delta_both_correct": 0,
+          "harm": 9,
+          "n": 36
+        },
+        "none": {
+          "benefit": 3,
+          "both_correct": 32,
+          "both_wrong": 1,
+          "call_delta": -1,
+          "call_delta_both_correct": -1,
+          "harm": 0,
+          "n": 36
+        },
+        "raw": {
+          "benefit": 0,
+          "both_correct": 19,
+          "both_wrong": 5,
+          "call_delta": -6,
+          "call_delta_both_correct": 0,
+          "harm": 12,
+          "n": 36
+        },
+        "whole": {
+          "benefit": 1,
+          "both_correct": 34,
+          "both_wrong": 1,
+          "call_delta": -1,
+          "call_delta_both_correct": -1,
+          "harm": 0,
+          "n": 36
+        }
+      },
+      "paired_policies": {
+        "constrained": {
+          "components_vs_none": {
+            "benefit": 0,
+            "both_correct": 26,
+            "both_wrong": 1,
+            "call_delta": -36,
+            "call_delta_both_correct": -25,
+            "harm": 9,
+            "n": 36
+          },
+          "components_vs_raw": {
+            "benefit": 7,
+            "both_correct": 19,
+            "both_wrong": 10,
+            "call_delta": 17,
+            "call_delta_both_correct": 13,
+            "harm": 0,
+            "n": 36
+          },
+          "none_vs_raw": {
+            "benefit": 16,
+            "both_correct": 19,
+            "both_wrong": 1,
+            "call_delta": 53,
+            "call_delta_both_correct": 38,
+            "harm": 0,
+            "n": 36
+          },
+          "raw_vs_none": {
+            "benefit": 0,
+            "both_correct": 19,
+            "both_wrong": 1,
+            "call_delta": -53,
+            "call_delta_both_correct": -38,
+            "harm": 16,
+            "n": 36
+          },
+          "whole_vs_none": {
+            "benefit": 0,
+            "both_correct": 35,
+            "both_wrong": 1,
+            "call_delta": -24,
+            "call_delta_both_correct": -24,
+            "harm": 0,
+            "n": 36
+          },
+          "whole_vs_raw": {
+            "benefit": 16,
+            "both_correct": 19,
+            "both_wrong": 1,
+            "call_delta": 29,
+            "call_delta_both_correct": 14,
+            "harm": 0,
+            "n": 36
+          }
+        },
+        "prompt_only": {
+          "components_vs_none": {
+            "benefit": 3,
+            "both_correct": 32,
+            "both_wrong": 1,
+            "call_delta": -30,
+            "call_delta_both_correct": -26,
+            "harm": 0,
+            "n": 36
+          },
+          "components_vs_raw": {
+            "benefit": 5,
+            "both_correct": 30,
+            "both_wrong": 0,
+            "call_delta": 18,
+            "call_delta_both_correct": 13,
+            "harm": 1,
+            "n": 36
+          },
+          "none_vs_raw": {
+            "benefit": 5,
+            "both_correct": 27,
+            "both_wrong": 0,
+            "call_delta": 48,
+            "call_delta_both_correct": 32,
+            "harm": 4,
+            "n": 36
+          },
+          "raw_vs_none": {
+            "benefit": 4,
+            "both_correct": 27,
+            "both_wrong": 0,
+            "call_delta": -48,
+            "call_delta_both_correct": -32,
+            "harm": 5,
+            "n": 36
+          },
+          "whole_vs_none": {
+            "benefit": 2,
+            "both_correct": 32,
+            "both_wrong": 2,
+            "call_delta": -24,
+            "call_delta_both_correct": -20,
+            "harm": 0,
+            "n": 36
+          },
+          "whole_vs_raw": {
+            "benefit": 5,
+            "both_correct": 29,
+            "both_wrong": 0,
+            "call_delta": 24,
+            "call_delta_both_correct": 12,
+            "harm": 2,
+            "n": 36
+          }
+        }
+      },
+      "policy_cases": 288,
+      "run": "interface-tacit-heldout",
+      "split": "heldout",
+      "tokenization_checks": 2430,
+      "tokenizer_provenance": {
+        "eos_token_ids": [
+          151645
+        ],
+        "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+        "tokenizer_files_sha256": {
+          "chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+          "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "tokenizers": "0.23.3",
+        "transformers": "5.22.1"
+      },
+      "unique_episodes": 192,
+      "verification_checks": 9347
+    }
+  },
+  "passed": true,
+  "probe_cache": {
+    "lifecycle_ledgers_verified": 144,
+    "limits": [
+      "Post-result fixed-order accounting control; no new library or model executions.",
+      "New probe calls are replay acquisition costs, not total experiments or runtime speedups.",
+      "Lifecycle operations were executed by the frozen runner; temporary databases are absent, so this replay checks recorded scope/counts and receipt hashes, not those deleted SQLite files.",
+      "Cache validity assumes deterministic state-free calls under incomplete host-declared environment bindings.",
+      "No automatic retirement after downstream failure is implemented."
+    ],
+    "main_acquisition_reduction_percent": 35.29411764705882,
+    "rows_verified": 916,
+    "source_resolution": [
+      {
+        "original_path": "revalidation-study/PROBE_CACHE_PROTOCOL.md",
+        "resolution": "current",
+        "sha256": "873dc4ba5928a0d9fa08b70bb451583f72f934bea0a2c757dc8fe09278582fc9"
+      },
+      {
+        "original_path": "revalidation-study/json_memory.py",
+        "resolution": "current",
+        "sha256": "228213f0043fa261da8ab4b708303170513175bf1dedd94d099949269e2adccd"
+      },
+      {
+        "original_path": "revalidation-study/library_lab.py",
+        "resolution": "current",
+        "sha256": "63d3886da7410516d007e332f6cd5b7f7e7e9a3a2e4c006868bd2c59ee4b2000"
+      },
+      {
+        "original_path": "revalidation-study/policy.py",
+        "resolution": "current",
+        "sha256": "faf21b06e15d9813c924c846c54f81c69de4177d9655c051ceb818392111438c"
+      },
+      {
+        "original_path": "revalidation-study/probe_cache_control.py",
+        "resolution": "current",
+        "sha256": "5f84664157c4dd87fb68c6c89ba2277fcc49b4786e88b093bd66f07b04cb35be"
+      },
+      {
+        "original_path": "revalidation-study/run_selection.py",
+        "resolution": "current",
+        "sha256": "f061da83f564c342a4ae5dd98058eccb4dad6077bec42f3e6ff90e2f360e8f17"
+      },
+      {
+        "original_path": "src/attachable_memory/__init__.py",
+        "resolution": "current",
+        "sha256": "5ca29cc87196508cd02e20a835dbfd177a9e6d03fe41edaa19c2e6c36190f2e0"
+      },
+      {
+        "original_path": "src/attachable_memory/revalidation.py",
+        "resolution": "current",
+        "sha256": "568713d5dbf51c37f3e6738428aacb52f38e05fecad90d3f711cb773ce66a7fb"
+      },
+      {
+        "original_path": "src/attachable_memory/store.py",
+        "resolution": "current",
+        "sha256": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+      }
+    ],
+    "summary": {
+      "main": {
+        "full_fixed": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "cache_hits": 125,
+          "cache_lookup_calls": 360,
+          "consumed_cache_hits": 85,
+          "correct_reuse": 22,
+          "downstream_calls": 22,
+          "new_probe_calls": 125,
+          "original_uncached_probe_calls": 250,
+          "probe_calls": 210,
+          "reuse": 22,
+          "tasks": 60,
+          "uncached_same_order_probe_calls": 250,
+          "unique_cached_observations": 125,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 0
+        },
+        "full_nearest": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "cache_hits": 85,
+          "cache_lookup_calls": 360,
+          "consumed_cache_hits": 85,
+          "correct_reuse": 22,
+          "downstream_calls": 22,
+          "new_probe_calls": 85,
+          "original_uncached_probe_calls": 250,
+          "probe_calls": 170,
+          "reuse": 22,
+          "tasks": 60,
+          "uncached_same_order_probe_calls": 170,
+          "unique_cached_observations": 85,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 0
+        },
+        "nearest_1": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "cache_hits": 5,
+          "cache_lookup_calls": 60,
+          "consumed_cache_hits": 5,
+          "correct_reuse": 22,
+          "downstream_calls": 22,
+          "new_probe_calls": 55,
+          "original_uncached_probe_calls": 60,
+          "probe_calls": 60,
+          "reuse": 22,
+          "tasks": 60,
+          "uncached_same_order_probe_calls": 60,
+          "unique_cached_observations": 55,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 0
+        },
+        "random_4": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 38,
+          "cache_hits": 81,
+          "cache_lookup_calls": 162,
+          "consumed_cache_hits": 81,
+          "correct_reuse": 22,
+          "downstream_calls": 22,
+          "new_probe_calls": 81,
+          "original_uncached_probe_calls": 162,
+          "probe_calls": 162,
+          "reuse": 22,
+          "tasks": 60,
+          "uncached_same_order_probe_calls": 162,
+          "unique_cached_observations": 81,
+          "unnecessary_abstention": 0,
+          "unsafe_reuse": 0
+        }
+      },
+      "stress": {
+        "full_fixed": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 96,
+          "cache_hits": 591,
+          "cache_lookup_calls": 1014,
+          "consumed_cache_hits": 409,
+          "correct_reuse": 62,
+          "downstream_calls": 62,
+          "new_probe_calls": 102,
+          "original_uncached_probe_calls": 693,
+          "probe_calls": 511,
+          "reuse": 62,
+          "tasks": 169,
+          "uncached_same_order_probe_calls": 693,
+          "unique_cached_observations": 102,
+          "unnecessary_abstention": 11,
+          "unsafe_reuse": 0
+        },
+        "full_nearest": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 96,
+          "cache_hits": 409,
+          "cache_lookup_calls": 1014,
+          "consumed_cache_hits": 409,
+          "correct_reuse": 62,
+          "downstream_calls": 62,
+          "new_probe_calls": 70,
+          "original_uncached_probe_calls": 693,
+          "probe_calls": 479,
+          "reuse": 62,
+          "tasks": 169,
+          "uncached_same_order_probe_calls": 493,
+          "unique_cached_observations": 70,
+          "unnecessary_abstention": 11,
+          "unsafe_reuse": 0
+        },
+        "nearest_1": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 95,
+          "cache_hits": 102,
+          "cache_lookup_calls": 169,
+          "consumed_cache_hits": 102,
+          "correct_reuse": 67,
+          "downstream_calls": 68,
+          "new_probe_calls": 67,
+          "original_uncached_probe_calls": 169,
+          "probe_calls": 169,
+          "reuse": 68,
+          "tasks": 169,
+          "uncached_same_order_probe_calls": 169,
+          "unique_cached_observations": 67,
+          "unnecessary_abstention": 6,
+          "unsafe_reuse": 1
+        },
+        "random_4": {
+          "accepted_wrong": 0,
+          "appropriate_abstention": 96,
+          "cache_hits": 383,
+          "cache_lookup_calls": 449,
+          "consumed_cache_hits": 383,
+          "correct_reuse": 62,
+          "downstream_calls": 62,
+          "new_probe_calls": 66,
+          "original_uncached_probe_calls": 449,
+          "probe_calls": 449,
+          "reuse": 62,
+          "tasks": 169,
+          "uncached_same_order_probe_calls": 449,
+          "unique_cached_observations": 66,
+          "unnecessary_abstention": 11,
+          "unsafe_reuse": 0
+        }
+      }
+    },
+    "verification_checks": 7434
+  },
+  "report_generator_sha256": "525ac62add5034b557446323db36b9c054f2f8ad85e220d7a34c57c85031b8ec",
+  "schema": "native-memory-revalidation-combined-analysis-v1",
+  "stress": {
+    "counterexamples": [
+      {
+        "downstream_index": 6,
+        "paid_probes": [
+          {
+            "index": 3,
+            "observation_sha256": "77c1436611714c940e791fb51603749180a1c72b0ddcd6989fab2df368387db1",
+            "split": "probes",
+            "split_index": 1
+          }
+        ],
+        "policy": "selective",
+        "procedure_id": "pydantic-p02",
+        "query": {
+          "value": -40.5625
+        },
+        "raw_index": 6
+      }
+    ],
+    "eligible_candidates": 169,
+    "eligible_procedures": 25,
+    "summary": {
+      "full": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 96,
+        "correct_reuse": 62,
+        "downstream_calls": 62,
+        "probe_calls": 693,
+        "reuse": 62,
+        "tasks": 169,
+        "unnecessary_abstention": 11,
+        "unsafe_reuse": 0
+      },
+      "random_tuned": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 96,
+        "correct_reuse": 62,
+        "downstream_calls": 62,
+        "probe_calls": 449,
+        "reuse": 62,
+        "tasks": 169,
+        "unnecessary_abstention": 11,
+        "unsafe_reuse": 0
+      },
+      "raw": {
+        "accepted_wrong": 42,
+        "appropriate_abstention": 0,
+        "correct_reuse": 73,
+        "downstream_calls": 169,
+        "probe_calls": 0,
+        "reuse": 169,
+        "tasks": 169,
+        "unnecessary_abstention": 0,
+        "unsafe_reuse": 96
+      },
+      "retire": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 96,
+        "correct_reuse": 0,
+        "downstream_calls": 0,
+        "probe_calls": 0,
+        "reuse": 0,
+        "tasks": 169,
+        "unnecessary_abstention": 73,
+        "unsafe_reuse": 0
+      },
+      "selective": {
+        "accepted_wrong": 0,
+        "appropriate_abstention": 95,
+        "correct_reuse": 67,
+        "downstream_calls": 68,
+        "probe_calls": 169,
+        "reuse": 68,
+        "tasks": 169,
+        "unnecessary_abstention": 6,
+        "unsafe_reuse": 1
+      }
+    },
+    "verification_checks": 5757
+  },
+  "study_date": "2026-12-27"
+}

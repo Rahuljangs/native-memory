@@ -1,6 +1,6 @@
 # Research assessment: scoped procedure revalidation
 
-**2026-12-27 — CPU evidence only.** Ongoing language-model experiments are excluded.
+**2026-12-27 — CPU evidence only.** This assessment covers procedure selection and storage controls. The separate language-model interface experiment is included in the [combined results](RESULTS.md).
 
 The justified result is a reproducible pilot of the **reuse-risk versus validation-cost tradeoff**, supported by a portable receipt implementation. The current evidence does not establish a novel memory architecture, a unique file-format advantage, semantic compatibility certification or a general zero-risk reuse method.
 

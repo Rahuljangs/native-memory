@@ -1,0 +1,1662 @@
+{
+  "model": "tacit-4b",
+  "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+  "split": "heldout",
+  "modes": [
+    "prompt_only",
+    "constrained"
+  ],
+  "system_prompt": "Complete the user task using current project settings. Return exactly one JSON tool call and no other text. Every call has exactly tool and arguments, including empty arguments for inspection. Follow tool_call_schema (standard JSON Schema): enum means choose one scalar value, not the list. Memory may be partial or obsolete. Compare its depends_on bindings with source_manifest. Inspect the current contract or read current facts when needed; reuse valid information when sufficient. Never invent settings. If read_facts confirms a required setting is missing, abstain with those source IDs. A successful execution ends the task, even when its result is wrong for the project. At most three calls, including rejected calls.",
+  "max_new_tokens": 192,
+  "max_actions": 3,
+  "order_seed": 20261227,
+  "source_hashes": {
+    "revalidation-study/run_interface.py": "ad31e6aaf9e1f564a6863e915a928f46dd5552a63eb217f88e4a4a831efd2444",
+    "revalidation-study/interface.py": "ccbea6a2a48ee032c22bdfe1b7119fbf7b945af2f748d114c540cca496a79f77",
+    "revalidation-study/constrained.py": "ff3ee8487837194d73439b30baa802ce91efafd73b8a6231c19ae5e01190563f",
+    "transfer-study/fixtures.py": "930147b86c5e033419cbb2fc592299d7bf3b5af3184e65281c6612d7ce9cd210",
+    "transfer-study/materialize.py": "bf1da10e84a28c8ca5f071bc4126ad427ee66e56908a6126e04db41b287d4293",
+    "src/attachable_memory/store.py": "97e0f24ce647c03e5d60d04d2d6482b2bd2d88cd6b4c43854dce12a05aabfb10"
+  },
+  "candidate_sha256": "98a78060889b91cc678d525f6f743ae51868573e8e3c482e2edf583c37a09998",
+  "memory_store": "actual .nmem candidate receipts; separately verified JSON payload parity",
+  "unique_episodes": 192,
+  "policy_cases": 288,
+  "design": "Post-observation interface ablation on previously evaluated synthetic cases. Same standard schema and action availability in both decoder arms. Not fresh unseen tasks.",
+  "availability_change": "run only available after a remembered or observed public schema. Original study did not have this restriction; differences from original are a bundle, not a pure decoder effect.",
+  "aliases": "Exact initial messages within same task AND decoder mode only. Shared trace, not independent repetitions.",
+  "job_order": [
+    {
+      "task_id": "shipping/test-order-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "e8c7b5e0cc1d249c57696ae0187e37fe278483e5f3425e684186be22b2b982d2"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "e7fcf463a746b4605bbf7705990aec330d77f3abb522ef7ba0fcca86feedb492"
+    },
+    {
+      "task_id": "shipping/test-order-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "104fd7db1e26013ec62e483ddc9cc5068b7dcc97a7d255ad8cae613684d44422"
+    },
+    {
+      "task_id": "shipping/test-order-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "73e26e9e1330531af2aa6f3336471c9e63f30badff461e13346abdfbcbd30e98"
+    },
+    {
+      "task_id": "shipping/test-order-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "6bc6edb5975b010c8c183f166cba087177a0730f5c878a73c57bcc55801f4b5f"
+    },
+    {
+      "task_id": "csv_import/test-import-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "381ced25e23a1d63295ee2010d67d4b31d87ee1042e49e9802919e08c4e4dd37"
+    },
+    {
+      "task_id": "shipping/test-order-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "9e28d30816fa89f044048f96ee6cc460a098feb4f635321d5fc24a9c4e30bb9b"
+    },
+    {
+      "task_id": "shipping/test-order-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "7d72cf9a23792e404d2afc85d91b60da94da8e07e0fae38a57d2efe569670d31"
+    },
+    {
+      "task_id": "shipping/test-order-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "14234411c60287dd4ab9220abd697773fe35da76d682a7419d0fc9691f117c06"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "fc5dc9d52a94ba2fbb28e770ccd4e24f567325264fd94ca133de8544de839104"
+    },
+    {
+      "task_id": "csv_import/test-import-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "78cd4214b5fc9811c203f6ce5c8df0fceb13327480b1735e0d3cc1df743d7a48"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "2b3eff9f58d71011fe367f6e78a7ff7c403792420ee8bf8bacc3dbcd7c56b808"
+    },
+    {
+      "task_id": "csv_import/test-import-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "7686a15f502bb6da73983c6c5b3ed3457ef094d5441677b9c4ad6b626360d485"
+    },
+    {
+      "task_id": "shipping/test-order-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "0e4f4720dc002f9318542eac2458dbfda9dd3aaec05e7f06d381a10120edffce"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "2f0960a247f36081c2e699296eb7a50f8eb3e93672856e54ca32f7a3a98306a9"
+    },
+    {
+      "task_id": "csv_import/test-import-a/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "af8de878c56fdfe59550e084c47b5e98ca0ad066827eb4601d82531b09ed07de"
+    },
+    {
+      "task_id": "csv_import/test-import-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "a453ed41d2a36de865bdf9fb12aa0abb16a576fb0886155f2c6b4650ed9b2f74"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "8cd58d545a431a7afe96434e2654880259796cfcc4379f788390b31643e3f7a1"
+    },
+    {
+      "task_id": "csv_import/test-import-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "7bc74d4cbd46a51462126a7b7c9e1709eabda7b324192d90ee5f18ea4a69e7c6"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "26277e73998b79bd1aae5cb4b9c7d95865ce9e6de9315e8bc6509c088a420437"
+    },
+    {
+      "task_id": "shipping/test-order-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "8aa5483ad62b7c43e8683ac87c840ff2275361eb2e51fd908680781486bc4203"
+    },
+    {
+      "task_id": "csv_import/test-import-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "9f00f026eb3bf1c50802802e332010cc5a5fd2fec1391f372e1cb6b7bad2bfc6"
+    },
+    {
+      "task_id": "csv_import/test-import-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "c3735fdeeddabde5d4503891ed13c3530cba50b964832348dfb07eebfa79b6c8"
+    },
+    {
+      "task_id": "shipping/test-order-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "d4c6bd7c683d06a50e8050e25b350eb0cbf2ae5db8a23ecc861efd559d16a5c5"
+    },
+    {
+      "task_id": "shipping/test-order-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "79863ff7577e376dca9d161449c6bff0f0a8bcbd0bbaf46a3eaff66d0ae12a94"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "80ca1ffc20858f585aee60f8c3d9ffa36e84b25deaaa9b6728818f8282985dd9"
+    },
+    {
+      "task_id": "csv_import/test-import-b/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "e339b015a3efa67d8e5e38109a55c511f5b63e6ae21b8a198a9f0a29210cca9f"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "df050588e72d41d8ecb72e3466abfaa0d08b8e052915f69b78fc37144f3edae8"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "33cf37b28ea98debedc991496438edc2b7ab5990cd7c9831d2a91c8968554563"
+    },
+    {
+      "task_id": "shipping/test-order-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "c7353af2f7d99d1f2f500f703209f10a8680e2bf4b6b8586a1acc8c9929591b5"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9d2e925a064f8dc967bdc9addd1079397f9710d6f7a781267e9b22f950c6b597"
+    },
+    {
+      "task_id": "csv_import/test-import-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "e4e7d4a8339d546d21034278141b57cd74e23f3cbf592d1d9d49132b9ee167f3"
+    },
+    {
+      "task_id": "csv_import/test-import-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9db3f4e9a0b31613da3968871dde91fd22fff5ac46700fce226dfde26f7cb493"
+    },
+    {
+      "task_id": "csv_import/test-import-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "feb977ef2985b79d75ed99030f8c4dfba0a94170d18abfea6ee1ecaabf8d82c9"
+    },
+    {
+      "task_id": "csv_import/test-import-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "bf1146c14a8ea43a8c118f568149425158c387e6d1a2b3ec9faa0abfa15f4a50"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "d4b9d0d7a8a8f53a3e6afd80681f13a20eb076d034575d13bd8db641728ee800"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "36b0b122bda344a7981d32d800925628063a4591a97ca3700453d3b9735b2bd6"
+    },
+    {
+      "task_id": "csv_import/test-import-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "0ee4b3d56ae1f29098aff9b57580c913f4c85cd722e6c64c89a1995919bc0811"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "99b9c399da45291a120ac4ddc81fd6fb7523d77bc37bc720e694151e4cf1bd79"
+    },
+    {
+      "task_id": "shipping/test-order-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "e3359822746346f281441136c3e4ab23617369d5af98699f1f5aa3dd011f7cbd"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "e85579e35b0e14f5a47e681d04e05c411b6b5189cd5f744a4fd6845785270750"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "a543766ff028f4d80ecc75ab83bb5b13706155bad6cee0ff34c12f1db1114b10"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "f5268f260a88a12ea54dcb550df78fd4d7d9827c66f06436515af1b60c8d6d8b"
+    },
+    {
+      "task_id": "csv_import/test-import-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "fc12fbc423e9c98ea6418bf515b71e83129ead68432590d3bc93e4690de04283"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "b61c2ce886fcfe72fcc79a75e94c7f9476e892bce1f9f682fd7d6c239d4c86ff"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "9525868a7d9f0a8004141639830709215a082bb535977e4f76d365dac4fb4f8a"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "75287f45028499c1af92bc32812f437f8e5eb6f2312a28f5dacce2341bc0de80"
+    },
+    {
+      "task_id": "shipping/test-order-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "2c734562a323d93be9377274e913248018a7571f2662d254f2d8d9b2e9b70519"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "da5665e848a54f976a6fd935ea00f3bb2ad534cb588f885204d2a624f9cd605c"
+    },
+    {
+      "task_id": "csv_import/test-import-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "a737a8c12d4b1af5d314e56e16fe0797747dbe1476d77c59f1ed3dba8cb7ae59"
+    },
+    {
+      "task_id": "csv_import/test-import-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "811a4c41266d9553037700f35af64551d59c0fc25f90c7568b611e012d86e466"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "861c814d4ca10d9ad7ceb825f8912ddc80d52e4ef191b173ef68e4bb6e18c396"
+    },
+    {
+      "task_id": "csv_import/test-import-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "f038209b5570371630860805c7c1ca2131da20dafe0c98e875a8f4dcc6383dc5"
+    },
+    {
+      "task_id": "shipping/test-order-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "1be759b822cdda48b133c7cfa90a44643e901318e705c8a948c92e133b3a6fa1"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "26e494f1fc893a089b84d0528389bfbce206069585f619fcc4165a24ca75a8a5"
+    },
+    {
+      "task_id": "shipping/test-order-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "359bba7a8f233a8a7bfb150c8fd9b738205070f35d3b66dbe31aed235b3a223d"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "909614fa6278878ddbf9552b5f80d6d22ab8f53638bf15a1510da4d815c74509"
+    },
+    {
+      "task_id": "csv_import/test-import-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "28eb699aaa392a559692a6d204cad49f7e65d2b5a165c95bbf3b8b034938aff0"
+    },
+    {
+      "task_id": "csv_import/test-import-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "e62b86e55934f53526e9e69df2ca4405a709b768486d579688b66b5c42cca389"
+    },
+    {
+      "task_id": "csv_import/test-import-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "43c74bb7e7ac63d969543f5abdff1cddd29edbffe194bc66bcca8ecd0aa41445"
+    },
+    {
+      "task_id": "shipping/test-order-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "2d5e426f72e9a70d6e3360a1dcaa0f0f28d8e9b41d35bd0ee016b3de3644350d"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "5bfdcf8a423e2555b226cee73a97f07bb94ca90995bb177e39eccb4384af6d90"
+    },
+    {
+      "task_id": "csv_import/test-import-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "fd31e8915461ce8e5acb8a6413a256738ffb9b6735b4d927e0c4f8c64115b42c"
+    },
+    {
+      "task_id": "csv_import/test-import-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "bfac8d04eda0b7a8e4be0e8e6f8b36763b51453acb50608322dee8073cabf5ef"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "acf6f9aba4785c7dfde0bd947c4e0d5cb317947eaed12f464790a324ea06ec9d"
+    },
+    {
+      "task_id": "shipping/test-order-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "d6006d8e7f5969b88b99e78f6425b1be3243e2cc160eca71e912af06960d79e9"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "75fb83c6ff9386c9e633428257551df579b79911b8d05ba065acb71c98ce4a12"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "b98c749ac7614bf4cb774f8ff567dda2e4e542be0a6cb774ef85d6a2c18f02a6"
+    },
+    {
+      "task_id": "shipping/test-order-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "8a361136c2a5b0413b0bbdd9f969e52f87362f38f125e235f80aee44cd761090"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "9fc317b8b4668b11da6ea842db5a8dba1e26ff625b0507fb38bcf652b7d4e5ef"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "27b002f27e2d48b280844a9bf05198e8c659cb8ed021241ebebb9a6b7246585a"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "ecb9ff23b117c554a544a399fcc06ef54a2496570561ba24d94886c42c602120"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "61875f9591b321682e4e6b258a92f6e5ff8c64066ebb6fae7ec5626cc92aad53"
+    },
+    {
+      "task_id": "shipping/test-order-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "ddff753f2b96f4885d945cf8e5e9e9550cea18f8e4e694be518395a642fe4315"
+    },
+    {
+      "task_id": "shipping/test-order-a/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "00ee1dd58880a67e206b5bd7f6e10e0c95ea8851ffaedb141715dd3a8df9abcc"
+    },
+    {
+      "task_id": "csv_import/test-import-a/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "31324565a0aeb0d0d5b278d82f82702aa30129a2d515812bb34a9bb472d9bf6e"
+    },
+    {
+      "task_id": "csv_import/test-import-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "bda151def81962a087a580320f079b0c68d1404a096555e3b1e40eb203fc7a4e"
+    },
+    {
+      "task_id": "shipping/test-order-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "dd82ebb501f5788b9e5414d49a6a904154777221983c6f29c4e244cf8b8c0974"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "cc919e297969577d7a42eb0c5593b30f11f7df50c912e094f1e0a56ea2491614"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "cee5366ad0cc61c537424cb5d540835034c615fc099ebba2c70797552b1afb54"
+    },
+    {
+      "task_id": "shipping/test-order-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "8f66b68757907a6ba829e6b6882cfe30f2c2a4e34fecef5f81ae7cef391693b7"
+    },
+    {
+      "task_id": "csv_import/test-import-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "14012f18370b50fd9e06442a6611a5fa821fe362c3877ae7c5beb54d0b2cbb18"
+    },
+    {
+      "task_id": "shipping/test-order-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "c92b43c1c1289556dd57fa08c217cab5732eb6810b91b745f67c4538b2e4f8a7"
+    },
+    {
+      "task_id": "csv_import/test-import-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "8b870c53472fa06a7c9572cee0d38c0018cb5b2a7af6570315dddafa4bb68604"
+    },
+    {
+      "task_id": "shipping/test-order-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "7c8f07cfa760b9ac79a64d63b7a996066495ab5b0d08635562d4f36d05223319"
+    },
+    {
+      "task_id": "shipping/test-order-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "353089598dfd10f7c923d9e921d5582fc048449b1ba7de939fa7bede4cc1dbbd"
+    },
+    {
+      "task_id": "shipping/test-order-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "608aced9b716e1e61420cf904714f42f23f3d16878f7262bb8d5c995fcdd2b51"
+    },
+    {
+      "task_id": "shipping/test-order-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "4addccb92b951a9c458e676ac84e81d85266841311a3c425449f9247f65b1d58"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "4dca0bd53e9c74c4141ae71a71a9c8e2a0f78f36805ff5d35271b21afa147c2e"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9a08de4e00d94c73b36e79dede89042c99818e77712347d91dfdc98d58cae8e5"
+    },
+    {
+      "task_id": "csv_import/test-import-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "00b90a381e47343fecbf3a8c5b2b4fa714bf9919bd84ba375999d2e5d0e51764"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "ca11a75685daab8c3fc478c1422924359d61ce3093af2ef46aed15f7b87ea067"
+    },
+    {
+      "task_id": "shipping/test-order-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "4b992d9f1abee267f256e5e7a150f647fe99540c8337888e0fa6c78e0ef77c25"
+    },
+    {
+      "task_id": "csv_import/test-import-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "fea58f563e7e02de45a49feff5707e0bc53cc59ee00f2377121d828c0ec4942a"
+    },
+    {
+      "task_id": "csv_import/test-import-b/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "02ca90715896527405b9bcc663e08ce68a1dddc7020b0199e99912ff72b4f6b3"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "99fa4c32e90250ec139da454f051fc0940a873be31109b6ca84e4e394154aad9"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "bfee6e332f13ec0837a1bd0e24e62354ed68bf5a21bfc5233c32693baac02250"
+    },
+    {
+      "task_id": "shipping/test-order-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9c82730f034e04dde2f9d0ba4bc96a3f708ed644fb16e435a564d7d399aacadc"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "6101bbd140007f382eb88b93f671a61779e71f1aa6f69ada7d4ef28f1b3b809e"
+    },
+    {
+      "task_id": "csv_import/test-import-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "9b4989e295c06a9e39fadaf6d1af28d1e2b5b88c5a73629c2b9587506976a325"
+    },
+    {
+      "task_id": "shipping/test-order-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "1109fbb3907ccee50c5b0527416ab9bf974d9eac2aa7b703f2b4ba05f2d29a9f"
+    },
+    {
+      "task_id": "csv_import/test-import-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "e031c1313b53dc08793a27e6b154b40062b05442509dc30dc09650b27a084c8e"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "4b7cd30b5e5a06bc5e19bcf9073b0230702581a549edc7a3cbc6ee0ba616dca1"
+    },
+    {
+      "task_id": "shipping/test-order-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9e644ec2a400e7cbefb7b5547b2407dcaa9cda9ca5bac1cf3b230f7f6ff09709"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "8232fc0ce6b64cb69509d5e80303af86a7c0bff6e5aeee1fe08f2cc3b7135f1e"
+    },
+    {
+      "task_id": "csv_import/test-import-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "b4abb6b5ee7ea511000a7fc1398d0476c2496fdbe3cf4fe85bc127ec97d547b9"
+    },
+    {
+      "task_id": "shipping/test-order-b/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "c045373ef1a177ab1b0f8d1672d0db14c8c4d4cc9ae1627ce400cfeb5584e294"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "162a703bf86fae0c8fadf98a9ec73d98ea186c08f8c4223a267a0f00771b5adb"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "ef6fb1441b4b02a751a3cfff55359e2ceae214d90bad321ec35030100dd1a994"
+    },
+    {
+      "task_id": "shipping/test-order-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "d8c2d9f57feee7f9d19b78bb6825d69a4db29584cf8a0d0979b8a783ece54587"
+    },
+    {
+      "task_id": "shipping/test-order-b/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "5338a53c96e437fcbe992d6dcc9115fe6861b55e425c70e9723c1283a35b670d"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "da71e86dcf46874788ce77ae0e341766e6d659a69ef28686a17480cb110d530e"
+    },
+    {
+      "task_id": "shipping/test-order-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "4704adc8fa814f675592b7f28cc354ebd1b9b500ee76d5b250d4f22f627dda3e"
+    },
+    {
+      "task_id": "csv_import/test-import-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "8d50dd9367a1e1f0e884588752c88a924e7206446f264d85040e2731d86afd8b"
+    },
+    {
+      "task_id": "shipping/test-order-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "001fc49075f189ceb3891d883ab9963a16973cc354373be1696105f384eec03d"
+    },
+    {
+      "task_id": "csv_import/test-import-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9962d956f39f896bc4628e6d0bc98e2bc0d5253c56694d74c27725a807496562"
+    },
+    {
+      "task_id": "csv_import/test-import-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "1db5657e605195204725dea06e7ab82855192c64fb32ca9c3495b494a9c18353"
+    },
+    {
+      "task_id": "csv_import/test-import-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "5c51a20d4ac9462527cf2e402e5ec3a39b8cbf5caa06d0a2e6a9de0e26b86fc5"
+    },
+    {
+      "task_id": "csv_import/test-import-a/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "92058d5e78148e503be3ea91bb0dac1e4279f11e471562bab5f915d1b36ab42a"
+    },
+    {
+      "task_id": "csv_import/test-import-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "876911d13d955f8b6d7e68e81d7df2fca0c94ed8995ddc29a12fd87f08eb432c"
+    },
+    {
+      "task_id": "csv_import/test-import-b/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "e81efc5c7c027ff33e168b414867dba1188bdaccc81cafb3296ad37ef6a6ae57"
+    },
+    {
+      "task_id": "csv_import/test-import-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "bbb7244da6acadbfb5d42adc760c6da4cc1d5d69d5175fd062808f197e92afea"
+    },
+    {
+      "task_id": "csv_import/test-import-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "5df867359dde2d50fec4e10063642b2767624d035770e01a11f37db6bd76b39d"
+    },
+    {
+      "task_id": "shipping/test-order-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "df14a28bb21c2a12262cee497172349fcadc9c9d5464665e61fbf13be68c7867"
+    },
+    {
+      "task_id": "shipping/test-order-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "4d3960d65def086f2b3fe678d0795e3a271a47ddb2d71e1de4e21e412a930f01"
+    },
+    {
+      "task_id": "csv_import/test-import-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "f451aa081c3a17428a5e90953e541d22396af1521cb65d850db29b39a2411b83"
+    },
+    {
+      "task_id": "shipping/test-order-b/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "d9ead3c80a3a9c314645477a0dcb1309268eb2a760fe9f0aaef3ae9ff1775492"
+    },
+    {
+      "task_id": "shipping/test-order-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "911dfdda8b7ef8e8f347eba547b4312bc6cf18d8d11764b4c4fa8a1c91b3cafe"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9115afe1e481f99ceb8935e16352b26528953adeb2b803c54d3047ae83a33f2b"
+    },
+    {
+      "task_id": "csv_import/test-import-b/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "ac9850bfb846ad5461155b374a0ac32535b0df828fd95fc19f4235e017a125f9"
+    },
+    {
+      "task_id": "shipping/test-order-b/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "09160b5f8176f16050d9efc36daa5f21107bbf839ea08af2662f311ac76ea9d4"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "09d48e91de364d0c9750ecd893e067ac2b080e9ac3eddd23274c5a4a3eb01a62"
+    },
+    {
+      "task_id": "shipping/test-order-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "51cabcb8661729838eefcc22f755f6139f27e9ab0be1d99d1e1f858830e92ef2"
+    },
+    {
+      "task_id": "shipping/test-order-a/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "70d94dc5f3bd12cc1412d78d3e85aa63c14576f43d661d00b23e4e0ad6d7b930"
+    },
+    {
+      "task_id": "csv_import/test-import-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "397b6567e50a8a5077dbf3b787f374273e328a3eae651a31d8ed76a7b9984e9d"
+    },
+    {
+      "task_id": "csv_import/test-import-b/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "103578232f7fb676baf48d3dfe5bb1c0d8c183500b478ee41776abba35db821c"
+    },
+    {
+      "task_id": "shipping/test-order-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "11b643d2f61ef27ef31f207f225d5a1cb9edf70376e5eb3678ce8643fc07a7d0"
+    },
+    {
+      "task_id": "csv_import/test-import-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "c489608f3d786ab7fbb161e5ab0f7676397e272a452251e92b236a2fba05a904"
+    },
+    {
+      "task_id": "csv_import/test-import-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "dbd9a2e16b3c9f73ee645b0dd09863c6e7d5136f0fa93440434a7d0c30409514"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "d24ce8ff8c563c0bb8bbbe29fcd264c3f3d358ec1232b731a7f0f00a88d50b48"
+    },
+    {
+      "task_id": "csv_import/test-import-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "8218f1d6daef6e5aea1ff66eabe99d0f533f102f4024f711ab0de6a1fa95f2c8"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "b72c4569348e98f3e6abdacd7f07053e2d4a2e4d1cee0f9565cf3050cce609f0"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "c59610265644ee6e4190a108d270975a21fcd9dd392af3f1708fe8464a8aa99d"
+    },
+    {
+      "task_id": "shipping/test-order-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "159b2edbef54965ffefd150699efa6f473c28836137aaeb05e132dd678853145"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "1f53ee0fb43d7f06c78bdbea22e69a3105a8dc8b91e2940d06cf2668108099de"
+    },
+    {
+      "task_id": "csv_import/test-import-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "729578189dcfe6b5d3eababea1743171a5f75c457e6f97d5b853dd7eab14c1dc"
+    },
+    {
+      "task_id": "shipping/test-order-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "a2f91bf6f71f544eaeda7d6482bd82ef236f572c6c79cfbe405ac9cb7e04f192"
+    },
+    {
+      "task_id": "shipping/test-order-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "20fdfa73727497a19d8c420b951ffd60ee76eaf2d15563229ed1b0d35a65f1ce"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "d6b8b26164595c6ecc1b7d63936fbd49d971497b18273447fde575032bdf82bd"
+    },
+    {
+      "task_id": "csv_import/test-import-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "0ef491a384e2971e9b9dae4b1b0801da986c2a6e81db027775022490e8f63fbe"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "d0d1b65598f450f2412fee087143818302dfaf64dfc9c8126e313e3b30b7c4d3"
+    },
+    {
+      "task_id": "shipping/test-order-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "096e6d0b708a392acb272c82f1c4ad7d858f5fb111a9a828f3cbf167b1e8d825"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "41fafc3136f422ec14251e10a3944e63514725f746a995dee59c5e80d6075adf"
+    },
+    {
+      "task_id": "shipping/test-order-a/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "1458ff4189f8797b0c5a9dd5a321449d0184d6cf73849994987fa581ff9cea65"
+    },
+    {
+      "task_id": "csv_import/test-import-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "7bc718823c4c09e2991be79f28cf67af5f4f4015669ed3f6f1b779245cde5bfc"
+    },
+    {
+      "task_id": "csv_import/test-import-a/irrelevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "3850f174ef3ffbf6d9270c2a0980e7d7dea3437a9df45871d98b5fccd4921629"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "31739b48610c3699010100fb286a005615ff4de2e52a1e085e5e1e5a34088ccb"
+    },
+    {
+      "task_id": "shipping/test-order-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "bb6e9453bfdd953f8055c05a5a049a84732feadcf19ea7c8e10cc8401ec5b1d7"
+    },
+    {
+      "task_id": "shipping/test-order-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "f5ac2524a806d044b8a7cce0422c674cfe2ad3cdcc789271e4be4396abababa9"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "17a7d89215af6ddc5598a132ae0b7e9b068637995cd5622e5e42444f67ad7826"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "2f07e1364300185c2c03cbe38891624e798d0b24e42a5b24371c90a83efc9e97"
+    },
+    {
+      "task_id": "shipping/test-order-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "7fe6da3eccc107993565a6b3a11fc28053aba4bb44fc023e8d4e341455f45926"
+    },
+    {
+      "task_id": "csv_import/test-import-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "581ea88196159c7c5ac393098167e24070b3af1d5010467d1958dfdfc4071724"
+    },
+    {
+      "task_id": "csv_import/test-import-b/relevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "f2d55ae4e98001f484a872398c763c6a7e08344dd583afc9b5200769878b7046"
+    },
+    {
+      "task_id": "shipping/test-order-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "802a66c2f0cce40452c9d54db22bcdfdd73b2c0a083147c5ef106228c3ab7882"
+    },
+    {
+      "task_id": "shipping/test-order-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "e079b9f86a2a0046f9808be7f0dc7738ec64624fa905758bd0d62731ac5c729b"
+    },
+    {
+      "task_id": "shipping/test-order-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "1ba22b3ec6ec07005f14b7602bf884b4c5b0217a7ebb86c965ff32a86526fb7a"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "b6c4e519cf631b11b2e4d7aa689fca47eba95e67392c153c8aaec5ad439e4962"
+    },
+    {
+      "task_id": "csv_import/test-import-b/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "ad156c5c679a9873d2355ee89ce31f0e8dfb0f529ece1171e46dbba5bf0c55cc"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "007242f950a001c3b80d1e7a2d1b5f99d1e765ddfa65def9eb157cbfce293e7c"
+    },
+    {
+      "task_id": "shipping/test-order-a/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "d2e21bb35a9889a337954057be439b7554fddd42efec25c984c22b5bfd3dd4f0"
+    },
+    {
+      "task_id": "csv_import/test-import-a/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "0062136f08e46033c44fa5e6663a0bfc1d45443ab24b31bf0fb3ed09253598c7"
+    },
+    {
+      "task_id": "shipping/test-order-b/stable_unseen_instance",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "b068d2a80d14764db1cd240c1651d792e22b49c8569e076e936c1fed133e1e0b"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "892a55e6db20777d9f34f09143ba716ccc7b0f3a97f7ecdcc96e105568e3208a"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "451ed0305a62e03c29bb1ab6d473e043a4635062771fa62917a23191e2a33f08"
+    },
+    {
+      "task_id": "csv_import/test-import-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "a94ba8593f6578fa30e17de58cbc846821f88e9c5bab7dc87e5ce4d24eeffa85"
+    },
+    {
+      "task_id": "shipping/test-order-b/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "ac969b35ff9bd4014f4cddeded1838225ccf2c8fa5b02cddc1bcc2062762c6f2"
+    },
+    {
+      "task_id": "shipping/test-order-a/incompatible_version_change",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "9b2b42cc7f61f3d4013cdd93a89bbb50f57f9421534a298382bf760c738c8447"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "aa55807511161da9aad4bfd1ebdfb7801add6ed46191797d68a254a8c63d54cc"
+    },
+    {
+      "task_id": "csv_import/test-import-b/deleted_dependency",
+      "mode": "prompt_only",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "8b40218d43a856d2241ddf283c1b9d1ccd0c92af8dcde033b0a9f09dcb831cc1"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "596451469df89066ce1f857e5430a9f9971b1563b8524256e62b03fb17d2bd66"
+    },
+    {
+      "task_id": "csv_import/test-import-a/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "e49580b8c79e20954b8d01ecd7267331d3a75bd3e12114048eea35e52dc728c4"
+    },
+    {
+      "task_id": "shipping/test-order-a/stable_unseen_instance",
+      "mode": "prompt_only",
+      "policies": [
+        "none"
+      ],
+      "episode_id": "67ebea24dce29782d526ddc5a17801e460b55eeb1679bfb8ffeda5e44b7d3f6f"
+    },
+    {
+      "task_id": "shipping/test-order-b/relevant_fact_edit",
+      "mode": "prompt_only",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "165fcab593076ee1d4f4adf7ef8d48bc86323cc3394d8cae84ef2f12886b8731"
+    },
+    {
+      "task_id": "shipping/test-order-a/irrelevant_fact_edit",
+      "mode": "constrained",
+      "policies": [
+        "raw",
+        "whole",
+        "components"
+      ],
+      "episode_id": "ad8cef4bd5e9dbc421f5b09607c9ecf084b6b9595a27fe5430898a0eb25b2406"
+    },
+    {
+      "task_id": "csv_import/test-import-b/equivalent_version_bump",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "01d5f029ecc3b9cd7c2ae9a05e9cb9e60de550d5451e6f3535008c4ed03c67b5"
+    },
+    {
+      "task_id": "csv_import/test-import-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "3fad5acb902819ea902e36564efec6e637efdc94a15c8e301d95cd5fbc0e164d"
+    },
+    {
+      "task_id": "shipping/test-order-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "raw"
+      ],
+      "episode_id": "dcdea0a4214b2b607f9024999d1ef4c85a23c5a1794ed92f0034dbbcd875eaec"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-a/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "d485bd6bb76555b44c166869cd1846f8eeea1e5d7e8904a7c9ab156f5626128d"
+    },
+    {
+      "task_id": "csv_import/test-import-a/incompatible_version_change",
+      "mode": "constrained",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "cff353558bc3ec365171c6a7fe2a80a8b20a9076763bd76cd1f2a957c5b96293"
+    },
+    {
+      "task_id": "csv_import/test-import-a/deleted_dependency",
+      "mode": "constrained",
+      "policies": [
+        "components"
+      ],
+      "episode_id": "aa999adc49104573ab8eff1f10559b9bc0655e2c69fee5e3be174a2ffeb104a4"
+    },
+    {
+      "task_id": "invoice_format/test-invoice-b/equivalent_version_bump",
+      "mode": "prompt_only",
+      "policies": [
+        "none",
+        "whole"
+      ],
+      "episode_id": "9f505a571ce57ec3043681bb2e66ddeb951bf722c97e133dc5628fc9ecc4ec99"
+    }
+  ]
+}

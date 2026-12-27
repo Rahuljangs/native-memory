@@ -1,0 +1,312 @@
+{
+  "analysis_schema": "native-memory-revalidation-combined-analysis-v1",
+  "analysis_sha256": "a4b7d4073e4dcf3c1ae452e965e311d08e57f5f92ecc0debce9f15454c7bf3f1",
+  "bound_inputs_sha256": {
+    "audit_tokenizations.py": "43e3f66e33a00220eb072fff912d1a151532808fa2fb3a22fde33a506bd29a78",
+    "evidence/candidates.json": "98a78060889b91cc678d525f6f743ae51868573e8e3c482e2edf583c37a09998",
+    "evidence/existing-controls/langgraph.json": "3534622826467543ddfb4207dd1bbbd15f52bd2f09caf67e311b8067383e99cc",
+    "evidence/existing-controls/protocol.json": "0f068945e9e915176cdff961b6dcf3c19dfd6c519ab053da351fc74c2737c3d4",
+    "evidence/existing-controls/sepm.json": "2f6c37e1f5e7be889e8b17e960964858333197e5f9644e5060f9ca10ad801e8b",
+    "evidence/existing-controls/summary.json": "eeff33217146d069ca09c26ca6cfb83d2c0a754494fb90a630f861ce1cd8389a",
+    "evidence/interface-qwen-heldout/environment.json": "9e53601d1a5075a6a721ddfb2d804ad7f76dc90d16e2e251c44057961890a383",
+    "evidence/interface-qwen-heldout/episodes.jsonl": "f94bca6b726b924ec2a5100b5da1fc652b63b0b85fc8e444effd300d8d446b2a",
+    "evidence/interface-qwen-heldout/protocol.json": "eeb0e4061c4199031851d646619a96b44213ea9846b62e6fe65b7e9cbe250849",
+    "evidence/interface-qwen-heldout/summary.json": "58a10fdc59b56a237347e91010a5658ecf97afd283385ffd4c7087fca30014cf",
+    "evidence/interface-tacit-heldout/environment.json": "9268ff2142f64a831daebe9046110a6a79e2838da6228a7264d533d4e2a225b4",
+    "evidence/interface-tacit-heldout/episodes.jsonl": "66c08c998672db49558990a466baa9a20fd71289e2f6bafa216af7afa77fec5d",
+    "evidence/interface-tacit-heldout/protocol.json": "59e3138eeb507ec5867d2b0670ac4c89e606b769ce6b21711b75c308e2d050aa",
+    "evidence/interface-tacit-heldout/summary.json": "2f7dec6d19c807e98a59d4f55965e2c8260c495e52ec43ce1c31be1cc390fe19",
+    "evidence/interface-tokenization-audit.json": "0f28649b113bdd46f2d49a9d84472f1f549e46f6a2013e000ecb824b79a13784",
+    "evidence/interface-verification.json": "07b31cabff9400106a3e1ba2b90a1e8f935488b605032bd7060ad8d10ce07be9",
+    "evidence/probe-cache/freeze.json": "d661c378deed0dee6346a6a34c799dcafc8b467b04c37cf73e2817d0e3198fbd",
+    "evidence/probe-cache/results.json": "e1ddbf089296f459bfb1c2c4fc48e6ab8f706327084cbc160cfaf0d8f891a786",
+    "evidence/probe-cache/run-protocol.json": "7fbf940dd520227e24f30ef0fb8360e370f2f71326353f2ff29962c0cd8e973d",
+    "evidence/probe-cache/verification.json": "d5f5f5d3eab78a32a08d96fb824b50ab398e05e083ea7d01edb72b227f3fb58c",
+    "evidence/selection-verification.json": "72c39e05808d56cd4e16053b9cf0510f0cd75a15ee6f562a5e98b601cb2fa267",
+    "evidence/selection.json": "98789a045292f058b1a8cecfc10e13c201842a8ce32f19d9040fa47ca355a1a1",
+    "evidence/stress/results.json": "6a37080c045500e3c04011adbfd4b66f3e978448f44c8484de490006e1ef1071",
+    "evidence/stress/verification.json": "e0d41684dbbb513a45bbc5a199895b6a235292212e2398fcb33e712da71a5ac4",
+    "verify_interface.py": "b16f7eb362bb3a6dd26191948e5cb23f139a3c46e0084d803f7af8165519f88c",
+    "verify_probe_cache.py": "c09d4d93445a6b2c6ec33c6b438e2081e6b63c376d5bcdc966bad70d8cf87945",
+    "verify_selection.py": "e8c35e813fd8e6a43abb3dc356b1300c145bbd551edc0b3f269a8cd4f1580195"
+  },
+  "data": {
+    "qwen3-14b": {
+      "constrained": {
+        "components": {
+          "calls": 80,
+          "cases": 36,
+          "correct": 32,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 2,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 12,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.2222222222222223
+        },
+        "none": {
+          "calls": 102,
+          "cases": 36,
+          "correct": 33,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 2,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.8333333333333335
+        },
+        "raw": {
+          "calls": 48,
+          "cases": 36,
+          "correct": 25,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 11,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 6
+          },
+          "mean_calls": 1.3333333333333333
+        },
+        "whole": {
+          "calls": 78,
+          "cases": 36,
+          "correct": 34,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 1,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.1666666666666665
+        }
+      },
+      "prompt_only": {
+        "components": {
+          "calls": 82,
+          "cases": 36,
+          "correct": 26,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 0,
+            "interface_errors": 20,
+            "parse_errors": 0,
+            "precondition_errors": 6,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.2777777777777777
+        },
+        "none": {
+          "calls": 102,
+          "cases": 36,
+          "correct": 30,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "interface_errors": 5,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.8333333333333335
+        },
+        "raw": {
+          "calls": 48,
+          "cases": 36,
+          "correct": 24,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 11,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 6
+          },
+          "mean_calls": 1.3333333333333333
+        },
+        "whole": {
+          "calls": 78,
+          "cases": 36,
+          "correct": 31,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "interface_errors": 4,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.1666666666666665
+        }
+      }
+    },
+    "tacit-4b": {
+      "constrained": {
+        "components": {
+          "calls": 65,
+          "cases": 36,
+          "correct": 26,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 9,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 1.8055555555555556
+        },
+        "none": {
+          "calls": 101,
+          "cases": 36,
+          "correct": 35,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.8055555555555554
+        },
+        "raw": {
+          "calls": 48,
+          "cases": 36,
+          "correct": 19,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 11,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 18
+          },
+          "mean_calls": 1.3333333333333333
+        },
+        "whole": {
+          "calls": 77,
+          "cases": 36,
+          "correct": 35,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.138888888888889
+        }
+      },
+      "prompt_only": {
+        "components": {
+          "calls": 72,
+          "cases": 36,
+          "correct": 35,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 1,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.0
+        },
+        "none": {
+          "calls": 102,
+          "cases": 36,
+          "correct": 32,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 4,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.8333333333333335
+        },
+        "raw": {
+          "calls": 54,
+          "cases": 36,
+          "correct": 31,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 5,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 6
+          },
+          "mean_calls": 1.5
+        },
+        "whole": {
+          "calls": 78,
+          "cases": 36,
+          "correct": 34,
+          "error_counts": {
+            "accepted_wrong_abstentions": 0,
+            "accepted_wrong_runs": 2,
+            "interface_errors": 0,
+            "parse_errors": 0,
+            "precondition_errors": 0,
+            "tool_contract_errors": 0
+          },
+          "mean_calls": 2.1666666666666665
+        }
+      }
+    }
+  },
+  "error_definitions": {
+    "accepted_wrong_abstentions": "Accepted abstention whose missing-source result failed the private task evaluator.",
+    "accepted_wrong_runs": "Accepted run whose result failed the private task evaluator.",
+    "interface_errors": "Rejected by the exposed standardized schema, including missing/extra fields.",
+    "parse_errors": "Generated text is not a complete JSON object; also counted among interface rejections.",
+    "precondition_errors": "Abstention attempted before the required fact-read confirmation.",
+    "tool_contract_errors": "Passed the exposed schema but rejected by the current underlying tool contract."
+  },
+  "generator": {
+    "backend": "Agg",
+    "matplotlib": "3.11.2",
+    "path": "revalidation-study/plot_interface.py",
+    "python": "3.12.15",
+    "sha256": "0a0dbdbbe63b7ea4c7b5121a0b69f1cd09545589055de3b6b5c8ecf435813a47"
+  },
+  "limits": [
+    "Final combined analysis only; no partial or build outcomes can populate the plot.",
+    "Six reused independent inputs per model, paired across 36 conditions; no significance or independence claim.",
+    "Both checkpoints use Qwen3; this is not replication across unrelated architectures.",
+    "Aliased memory policies and equivalent backend payloads share model traces.",
+    "Constrained canonical serialization can affect choice; no semantic-correctness or latency guarantee."
+  ],
+  "mode_order": [
+    "prompt_only",
+    "constrained"
+  ],
+  "outputs_sha256": {
+    "interface-outcomes.pdf": "b2e20aac1e574579fb252974c56da36cc98bbc2728a66350b2eb37f3b8549bf6",
+    "interface-outcomes.png": "fe285f99cc156ef6bd4408367957bbb60d5203622b2e5c7451d343cc636aadc3",
+    "interface-outcomes.svg": "f28f05b246208afbb1a43b30dc6dca7bfc7be0e27aedaafd478065f158c3f7ca"
+  },
+  "policy_order": [
+    "none",
+    "raw",
+    "whole",
+    "components"
+  ],
+  "report_generator_sha256": "525ac62add5034b557446323db36b9c054f2f8ad85e220d7a34c57c85031b8ec",
+  "report_path": "RESULTS.md",
+  "report_sha256": "89edb863acd22d0b5e0997d33adb0b7fddb03e856f85eb9821edeb63b7365fd8",
+  "schema": "native-memory-interface-figures-v1"
+}

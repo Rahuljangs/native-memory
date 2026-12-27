@@ -4,6 +4,8 @@ This extension keeps `.nmem` as the durable unit: the file holds saved procedure
 
 Two separate experiments test the integration. [Standard tool calling](INTERFACE.md) replaces the earlier finite tool notation with JSON Schema and a uniform `tool`/`arguments` envelope, then compares ordinary and genuinely constrained local decoding. [Real-library revalidation](LIBRARY_LAB.md) executes saved Python procedures against actual NumPy, pandas and Pydantic upgrades. The latter uses a deterministic selector; it does not claim an LLM autonomously generated probes or repairs.
 
+The [combined results](RESULTS.md) report both local models, the real-library study, the shared-probe-cache control and the negative findings. [Machine-readable analysis](evidence/analysis.json) binds every consumed evidence file by hash. The interface experiment reuses previously evaluated synthetic tasks after observing their failures; it is an interface ablation, not a fresh confirmatory test.
+
 ## What the runtime adds
 
 `attachable_memory.revalidation.ProcedureMemory` wraps the existing `MemoryFile` API. Its lifecycle is `set_environment → install → capture → lookup/record`. The host supplies current fingerprints, trusted procedure documents and paid probe observations. The library does not execute stored code or automatically discover every dependency.
@@ -32,6 +34,12 @@ with MemoryFile("project.nmem") as file:
 
 This is a host integration sketch; the named host values must be supplied. A successful receipt means the recorded checks matched in that scope, **not** that all possible inputs are compatible. The measured numerical-neighbor policy misses an integral-versus-fractional distinction in the separate stress test.
 
+## Standardized tool-call findings
+
+The same JSON Schema interface was tested with ordinary greedy generation and finite constrained decoding. In the component-filtered memory policy, constraints improve Qwen3-14B from **26/36 to 32/36**, but reduce Tacit-4B from **35/36 to 26/36**. Tacit's unchecked-memory policy also falls from 31/36 to 19/36. Constraints eliminate exposed-schema violations by construction; they can still alter choices and increase semantic errors. Both models use Qwen3 architecture, and the cases were previously observed. These results do not support a universal accuracy improvement.
+
+![Verified tool-interface outcomes](interface-figures/interface-outcomes.svg)
+
 ## Verified CPU findings
 
 On 60 directed downstream inputs (30 procedures; three library families), raw reuse is correct on 22 and fails on 38. Selective replay preserves the 22 correct reuses and refuses the other 38, using **60 validation probes versus 170 for full replay in the same nearest-input order**. This is a 64.7% reduction under **per-query accounting without shared probe caching**, not the strongest amortized cost comparison. Full replay in original bank order costs 250; independently tuned random costs 162 with the same decisions. Refused tasks are not completed tasks.
@@ -42,7 +50,7 @@ The stronger [cross-query probe-cache control](PROBE_CACHE_RESULTS.md), added an
 
 Matched JSON yields identical receipt bytes and decisions. Actual [SEPM and LangGraph controls](EXISTING_CONTROLS.md) each match `.nmem` on 540 lifecycle comparisons. These are storage/applicability controls with identical host-provided evidence, not independent full-system learning evaluations. The file representation does not create the observed selection advantage.
 
-See the [policy protocol](POLICY_PROTOCOL.md), [independent review](POLICY_REVIEW.md), [primary sources and novelty boundaries](SOURCES.md), and [paper assessment](RESEARCH_ASSESSMENT.md). The complete interface and combined result report is maintained separately with its recorded model receipts.
+See the [policy protocol](POLICY_PROTOCOL.md), [independent review](POLICY_REVIEW.md), [primary sources and novelty boundaries](SOURCES.md), and [paper assessment](RESEARCH_ASSESSMENT.md). The [combined result report](RESULTS.md) includes the complete interface results and recorded model receipts.
 
 ![Verified shared probe cache control](probe-cache-figures/probe-cache-control.svg)
 
@@ -63,6 +71,9 @@ python3.12 -S revalidation-study/verify_selection.py --check-current-sources --o
 python3.12 -S revalidation-study/verify_stress.py --check-current-sources --output /tmp/nmem-stress-audit.json
 python3.12 -S revalidation-study/verify_probe_cache.py --check-current-sources --output /tmp/nmem-probe-cache-audit.json
 python3.12 -S revalidation-study/replay_frozen_selection.py --output /tmp/nmem-frozen-replay.json
+python3.12 -S revalidation-study/verify_interface.py --run revalidation-study/evidence/interface-qwen-heldout --run revalidation-study/evidence/interface-tacit-heldout --output /tmp/nmem-interface-heldout-audit.json
+python3.12 -S revalidation-study/build_results_report.py --check
+python3.12 -S revalidation-study/plot_interface.py --check
 ```
 
 These commands verify retained evidence and replay selector/storage decisions; they do not rerun scientific libraries or models. [Library setup/reproduction](LIBRARY_LAB.md) uses six separate pinned environments. MLX runs use the existing local model configuration and shared GPU lock, refuse output replacement, and write their source/protocol hashes before inference. Both decoder modes receive the same public schema, action availability and three-call budget. Rejected calls consume budget.

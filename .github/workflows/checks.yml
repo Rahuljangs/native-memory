@@ -65,3 +65,16 @@ jobs:
           --run revalidation-study/evidence/interface-tacit-build
           --run revalidation-study/evidence/interface-qwen-build
           --output /tmp/nmem-interface-build-audit.json
+      - name: Verify standardized interface heldout receipts
+        working-directory: attachable-memory-poc
+        run: >-
+          python -S revalidation-study/verify_interface.py
+          --run revalidation-study/evidence/interface-qwen-heldout
+          --run revalidation-study/evidence/interface-tacit-heldout
+          --output /tmp/nmem-interface-heldout-audit.json
+      - name: Verify final report against bound evidence
+        working-directory: attachable-memory-poc
+        run: python -S revalidation-study/build_results_report.py --check
+      - name: Verify final figure evidence and exports
+        working-directory: attachable-memory-poc
+        run: python -S revalidation-study/plot_interface.py --check

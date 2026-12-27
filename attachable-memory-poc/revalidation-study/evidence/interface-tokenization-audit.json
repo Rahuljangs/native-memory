@@ -1,0 +1,369 @@
+{
+  "candidate_audit_passed": true,
+  "limits": [
+    "Loads tokenizer files only; no model inference or GPU validation.",
+    "Tokenizer hashes identify local files at audit time; run references and package versions are cross-checked.",
+    "Use verify_interface.py for independent schema/simulator/message-hash replay."
+  ],
+  "model_frameworks_imported": [],
+  "network_attempt_count": 0,
+  "passed": true,
+  "runs": [
+    {
+      "audit_source_sha256": "43e3f66e33a00220eb072fff912d1a151532808fa2fb3a22fde33a506bd29a78",
+      "catalog_receipts": [
+        {
+          "count": 6,
+          "legal_calls_sha256": "39d794049b9d559faa816f7c9912ba5e9eb16baa15bcd461b1ee5563963aeebc",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "8160d4a8bee33873cec0789d842e42030545c426e6fbbb163291cc90a19017f6"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "41ab0106127a74299fb3aaa2433dffd1c2fc31434398015a6a004af6f9d67a10",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "b0f0474abacdce7f87aeb898982ebd8957b87301506b8b512c4624d384f866fa"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "9bdd7d911f9d2014baae11b64faeef6c0dd5259d3f8870f66369bbdf44deeebc",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "a681b04c5628508ad12be43ee16d09c8f2e37657494e4cd2f0ca1137dd8a837b"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "d344f5e377da0afa1e82007ecf3eedcc15eebd8784fa7e5703a7b6aa73ec6c83",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "d15e13b38738e154ee295dd790d1ae6e5be4a5b447ad9e70e4c52dedc236a2dd"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "edd33e02fbf9820b8e3ddc68a6bf9913d2f8e11b53b680376b6407afe2c1675b",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "3da29c89fd4a9a2a83d5c0d6a80e9d58ef37c00d99841686d5b37d69fc78bf86"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "fb038bfba99a8d63e6507163ae0f347f8247c63895727d9af22056eb51aa09ec",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "514c27ad6706e42492c06fdfdbe525fa2413b0a8816016407663dfb8fe065f71"
+        }
+      ],
+      "checks": 354,
+      "complete": true,
+      "episodes": 24,
+      "errors": [],
+      "input_sha256": {
+        "environment.json": "0b93bee49f7fe438e9b179bd21f2175b9f8ca55de9bf9194c91b75b42a6c1345",
+        "episodes.jsonl": "73900cb163e306eb3832e560a8e9a793156c14f5c78b200f45e61b0c1fdf69a8",
+        "protocol.json": "a4d487bc3c571b96e4711745ed7a31f069eed535e781599af78861a57bc01935"
+      },
+      "model": "qwen3-14b",
+      "passed": true,
+      "run": "interface-qwen-build",
+      "tokenizer_provenance": {
+        "eos_token_ids": [
+          151645
+        ],
+        "model_ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "tokenizer_files_sha256": {
+          "config.json": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "tokenizers": "0.23.3",
+        "transformers": "5.22.1"
+      },
+      "tokenizer_provenance_sha256": "877c03e7a220ffa8831c19704325259d125a14bf90aaff9ac8f3dc9c49d3674c",
+      "turns": 48,
+      "warnings": []
+    },
+    {
+      "audit_source_sha256": "43e3f66e33a00220eb072fff912d1a151532808fa2fb3a22fde33a506bd29a78",
+      "catalog_receipts": [
+        {
+          "count": 6,
+          "legal_calls_sha256": "39d794049b9d559faa816f7c9912ba5e9eb16baa15bcd461b1ee5563963aeebc",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "8160d4a8bee33873cec0789d842e42030545c426e6fbbb163291cc90a19017f6"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "41ab0106127a74299fb3aaa2433dffd1c2fc31434398015a6a004af6f9d67a10",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "b0f0474abacdce7f87aeb898982ebd8957b87301506b8b512c4624d384f866fa"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "9bdd7d911f9d2014baae11b64faeef6c0dd5259d3f8870f66369bbdf44deeebc",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "a681b04c5628508ad12be43ee16d09c8f2e37657494e4cd2f0ca1137dd8a837b"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "d344f5e377da0afa1e82007ecf3eedcc15eebd8784fa7e5703a7b6aa73ec6c83",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "d15e13b38738e154ee295dd790d1ae6e5be4a5b447ad9e70e4c52dedc236a2dd"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "edd33e02fbf9820b8e3ddc68a6bf9913d2f8e11b53b680376b6407afe2c1675b",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "3da29c89fd4a9a2a83d5c0d6a80e9d58ef37c00d99841686d5b37d69fc78bf86"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "fb038bfba99a8d63e6507163ae0f347f8247c63895727d9af22056eb51aa09ec",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "514c27ad6706e42492c06fdfdbe525fa2413b0a8816016407663dfb8fe065f71"
+        }
+      ],
+      "checks": 354,
+      "complete": true,
+      "episodes": 24,
+      "errors": [],
+      "input_sha256": {
+        "environment.json": "308bce3002733396358ee29d5499d7e2c62c9e1d6b9a9b44cbb9176275f040e9",
+        "episodes.jsonl": "28b8eee21f9587b89624c7b9ab29b6744d5d18f8ad5d4f4d83c9231cdb23ee12",
+        "protocol.json": "61c9a8105124ea07462cd11ff06580ed82b334f9e28aaeb6ff59f628f737daed"
+      },
+      "model": "tacit-4b",
+      "passed": true,
+      "run": "interface-tacit-build",
+      "tokenizer_provenance": {
+        "eos_token_ids": [
+          151645
+        ],
+        "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+        "tokenizer_files_sha256": {
+          "chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+          "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "tokenizers": "0.23.3",
+        "transformers": "5.22.1"
+      },
+      "tokenizer_provenance_sha256": "79634828ecfd0d8b12350df79aa9fb78bd048eb178db182407d4e425b471ba47",
+      "turns": 48,
+      "warnings": []
+    },
+    {
+      "audit_source_sha256": "43e3f66e33a00220eb072fff912d1a151532808fa2fb3a22fde33a506bd29a78",
+      "catalog_receipts": [
+        {
+          "count": 8,
+          "legal_calls_sha256": "0f137059eaea8236fac96074fb77b28d51e6aacff26b0455ceb25d2e0bbdb677",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "48f627383809d8cd8f7d7cb5fb37abcc73e2cc463daaaee38f8b399a84a17678"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "39d794049b9d559faa816f7c9912ba5e9eb16baa15bcd461b1ee5563963aeebc",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "8160d4a8bee33873cec0789d842e42030545c426e6fbbb163291cc90a19017f6"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "41ab0106127a74299fb3aaa2433dffd1c2fc31434398015a6a004af6f9d67a10",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "b0f0474abacdce7f87aeb898982ebd8957b87301506b8b512c4624d384f866fa"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "9bdd7d911f9d2014baae11b64faeef6c0dd5259d3f8870f66369bbdf44deeebc",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "a681b04c5628508ad12be43ee16d09c8f2e37657494e4cd2f0ca1137dd8a837b"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "d344f5e377da0afa1e82007ecf3eedcc15eebd8784fa7e5703a7b6aa73ec6c83",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "d15e13b38738e154ee295dd790d1ae6e5be4a5b447ad9e70e4c52dedc236a2dd"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "edd33e02fbf9820b8e3ddc68a6bf9913d2f8e11b53b680376b6407afe2c1675b",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "3da29c89fd4a9a2a83d5c0d6a80e9d58ef37c00d99841686d5b37d69fc78bf86"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "f2100d98f9c7f5492c2ef29ea85f6639415eede4cc71998440fbdad847d57f91",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "9ac6dae1fc11bd64435099b12375543662f74ea420e1b3af3e2c6c4288109eb5"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "f32d481b2b65d3b03bbcda47eb88cdc17ab1245a97dc9e8cc1ef774564b5a551",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "2eb19d966c549803b67516eb1eb0eec830a1fc97a94dddfa1a64150385c763cb"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "fb038bfba99a8d63e6507163ae0f347f8247c63895727d9af22056eb51aa09ec",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "514c27ad6706e42492c06fdfdbe525fa2413b0a8816016407663dfb8fe065f71"
+        }
+      ],
+      "checks": 2546,
+      "complete": true,
+      "episodes": 192,
+      "errors": [],
+      "input_sha256": {
+        "environment.json": "9e53601d1a5075a6a721ddfb2d804ad7f76dc90d16e2e251c44057961890a383",
+        "episodes.jsonl": "f94bca6b726b924ec2a5100b5da1fc652b63b0b85fc8e444effd300d8d446b2a",
+        "protocol.json": "eeb0e4061c4199031851d646619a96b44213ea9846b62e6fe65b7e9cbe250849"
+      },
+      "model": "qwen3-14b",
+      "passed": true,
+      "run": "interface-qwen-heldout",
+      "tokenizer_provenance": {
+        "eos_token_ids": [
+          151645
+        ],
+        "model_ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "tokenizer_files_sha256": {
+          "config.json": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "tokenizers": "0.23.3",
+        "transformers": "5.22.1"
+      },
+      "tokenizer_provenance_sha256": "877c03e7a220ffa8831c19704325259d125a14bf90aaff9ac8f3dc9c49d3674c",
+      "turns": 438,
+      "warnings": []
+    },
+    {
+      "audit_source_sha256": "43e3f66e33a00220eb072fff912d1a151532808fa2fb3a22fde33a506bd29a78",
+      "catalog_receipts": [
+        {
+          "count": 8,
+          "legal_calls_sha256": "0f137059eaea8236fac96074fb77b28d51e6aacff26b0455ceb25d2e0bbdb677",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "48f627383809d8cd8f7d7cb5fb37abcc73e2cc463daaaee38f8b399a84a17678"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "39d794049b9d559faa816f7c9912ba5e9eb16baa15bcd461b1ee5563963aeebc",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "8160d4a8bee33873cec0789d842e42030545c426e6fbbb163291cc90a19017f6"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "41ab0106127a74299fb3aaa2433dffd1c2fc31434398015a6a004af6f9d67a10",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "b0f0474abacdce7f87aeb898982ebd8957b87301506b8b512c4624d384f866fa"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "9bdd7d911f9d2014baae11b64faeef6c0dd5259d3f8870f66369bbdf44deeebc",
+          "max_tokens_with_eos": 28,
+          "tokenizations_sha256": "a681b04c5628508ad12be43ee16d09c8f2e37657494e4cd2f0ca1137dd8a837b"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "d344f5e377da0afa1e82007ecf3eedcc15eebd8784fa7e5703a7b6aa73ec6c83",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "d15e13b38738e154ee295dd790d1ae6e5be4a5b447ad9e70e4c52dedc236a2dd"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "edd33e02fbf9820b8e3ddc68a6bf9913d2f8e11b53b680376b6407afe2c1675b",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "3da29c89fd4a9a2a83d5c0d6a80e9d58ef37c00d99841686d5b37d69fc78bf86"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "f2100d98f9c7f5492c2ef29ea85f6639415eede4cc71998440fbdad847d57f91",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "9ac6dae1fc11bd64435099b12375543662f74ea420e1b3af3e2c6c4288109eb5"
+        },
+        {
+          "count": 8,
+          "legal_calls_sha256": "f32d481b2b65d3b03bbcda47eb88cdc17ab1245a97dc9e8cc1ef774564b5a551",
+          "max_tokens_with_eos": 26,
+          "tokenizations_sha256": "2eb19d966c549803b67516eb1eb0eec830a1fc97a94dddfa1a64150385c763cb"
+        },
+        {
+          "count": 6,
+          "legal_calls_sha256": "fb038bfba99a8d63e6507163ae0f347f8247c63895727d9af22056eb51aa09ec",
+          "max_tokens_with_eos": 27,
+          "tokenizations_sha256": "514c27ad6706e42492c06fdfdbe525fa2413b0a8816016407663dfb8fe065f71"
+        }
+      ],
+      "checks": 2430,
+      "complete": true,
+      "episodes": 192,
+      "errors": [],
+      "input_sha256": {
+        "environment.json": "9268ff2142f64a831daebe9046110a6a79e2838da6228a7264d533d4e2a225b4",
+        "episodes.jsonl": "66c08c998672db49558990a466baa9a20fd71289e2f6bafa216af7afa77fec5d",
+        "protocol.json": "59e3138eeb507ec5867d2b0670ac4c89e606b769ce6b21711b75c308e2d050aa"
+      },
+      "model": "tacit-4b",
+      "passed": true,
+      "run": "interface-tacit-heldout",
+      "tokenizer_provenance": {
+        "eos_token_ids": [
+          151645
+        ],
+        "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+        "tokenizer_files_sha256": {
+          "chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+          "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "tokenizers": "0.23.3",
+        "transformers": "5.22.1"
+      },
+      "tokenizer_provenance_sha256": "79634828ecfd0d8b12350df79aa9fb78bd048eb178db182407d4e425b471ba47",
+      "turns": 418,
+      "warnings": []
+    }
+  ],
+  "schema_version": 1,
+  "tokenizers": {
+    "qwen3-14b": {
+      "eos_token_ids": [
+        151645
+      ],
+      "model_ref": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "tokenizer_files_sha256": {
+        "config.json": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "tokenizers": "0.23.3",
+      "transformers": "5.22.1"
+    },
+    "tacit-4b": {
+      "eos_token_ids": [
+        151645
+      ],
+      "model_ref": "morriszjm/Tacit-4B@af3fa1dc3cd98f937ab2ccedd4df8613fce5f1e5",
+      "tokenizer_files_sha256": {
+        "chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+        "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "tokenizers": "0.23.3",
+      "transformers": "5.22.1"
+    }
+  }
+}
